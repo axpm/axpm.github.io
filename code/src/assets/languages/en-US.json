@@ -4,7 +4,8 @@
     "experience": "Experience",
     "studies": "Education & Certifications",
     "languages_tools": "Languages & Tools",
-    "proyects": "Projects"
+    "proyects": "Projects",
+    "contact": "Contact"
   },
   "frontpage": {
     "profile_alt": "Alejandro Prieto Macías",
@@ -159,8 +160,8 @@
         "identifier": "project-1",
         "title": "Sports Retail — Multi-Agent AI Project",
         "content": "AI initiative at Mática Partners (2025 - Present) in the sports retail sector applying LLMs and autonomous agents to extract real-time actionable insights from commercial data. Features a RAG pipeline within a multi-agent framework, a specialized agent for autonomous Databricks querying, and orchestration via ADK, LangGraph, and A2A with observability through Arize Phoenix and Langfuse.",
-        "img_path": "assets/images/example.webp",
-        "img_alt": "Sports Retail Multi-Agent AI Project",
+        "img_path": "assets/images/project-agents.svg",
+        "img_alt": "Original illustration of a network of artificial intelligence agents",
         "btn": "More info"
       },
       {
@@ -168,8 +169,8 @@
         "identifier": "project-2",
         "title": "Cloud Data Platform Migration",
         "content": "Data engineering project at Mática Partners (2021 - 2025) migrating from a stack based on Redshift, Airflow, and BigQuery to Databricks, PySpark, and a Data Lake on S3, along with end-to-end ingestion pipelines, features, and KPIs.",
-        "img_path": "assets/images/example.webp",
-        "img_alt": "Cloud Data Platform Migration",
+        "img_path": "assets/images/project-dataplatform.svg",
+        "img_alt": "Original illustration of a layered data architecture",
         "btn": "More info"
       },
       {
@@ -177,8 +178,8 @@
         "identifier": "project-3",
         "title": "Degree's Thesis: Physical Interaction with Virtual Objects",
         "content": "B.S. thesis at University Carlos III Madrid (2021). Design of a tool for the physical interaction with virtual objects using open-source software, JavaScript, and Arduino. Available at github.com/axpm/threejs-VR-Tangible.",
-        "img_path": "assets/images/example.webp",
-        "img_alt": "Degree's Thesis — Physical Interaction with Virtual Objects",
+        "img_path": "assets/images/project-spatial.svg",
+        "img_alt": "Original illustration of a three-dimensional object in virtual space",
         "btn": "More info"
       },
       {
@@ -186,8 +187,8 @@
         "identifier": "project-4",
         "title": "COVID-19 Detection using AI (CSIC)",
         "content": "Extracurricular project carried out in collaboration with CSIC in Madrid (March 2020) focused on COVID-19 detection using artificial intelligence.",
-        "img_path": "assets/images/example.webp",
-        "img_alt": "COVID-19 Detection Project with CSIC",
+        "img_path": "assets/images/project-research.svg",
+        "img_alt": "Original illustration of a scientific research signal",
         "btn": "More info"
       }
     ],

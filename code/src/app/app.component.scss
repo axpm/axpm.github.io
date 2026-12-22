@@ -1,0 +1,37 @@
+.main_page {
+  width: 100%;
+  overflow: hidden;
+}
+
+.signal-strip {
+  overflow: hidden;
+  padding: 1.4rem 0;
+  background: #191817;
+  color: #fffdf7;
+  white-space: nowrap;
+
+  &__track {
+    display: flex;
+    width: max-content;
+    animation: ticker-scroll 35s linear infinite;
+  }
+
+  span {
+    padding-right: 2rem;
+    font-size: 1.2rem;
+    font-weight: 900;
+    letter-spacing: .16em;
+  }
+
+  i { padding: 0 1.5rem; color: #e51f26; font-style: normal; }
+
+  &:hover .signal-strip__track { animation-play-state: paused; }
+}
+
+@keyframes ticker-scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-strip__track { animation: none; }
+}

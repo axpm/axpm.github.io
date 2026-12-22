@@ -1,26 +1,52 @@
 <section class="frontpage" id="frontpage" aria-labelledby="frontpage-title">
-    <div class="frontpage__eyebrow"><span></span> {{text.role}}</div>
+  <div class="frontpage__masthead">
+    <span>{{language === 'en-US' ? 'Independent portfolio · Madrid' : 'Portfolio independiente · Madrid'}}</span>
+    <span class="frontpage__status"><i></i>{{language === 'en-US' ? 'Building what comes next' : 'Construyendo lo que viene'}}</span>
+  </div>
 
-    <img src="assets/icons/user.svg" [alt]="text.profile_alt" class="frontpage__profile">
+  <div class="frontpage__layout">
+    <div class="frontpage__copy">
+      <p class="frontpage__eyebrow"><span>01</span> {{language === 'en-US' ? 'AI, DATA & ENGINEERING' : 'IA, DATOS E INGENIERÍA'}}</p>
+      <h1 id="frontpage-title" class="frontpage__username">
+        {{language === 'en-US' ? 'Make data' : 'Dar forma'}}<span *ngIf="language === 'en-US'">,</span><br>
+        <span>{{language === 'en-US' ? 'make sense.' : 'a los datos.'}}</span>
+      </h1>
+      <p class="frontpage__role">{{text.role}}</p>
+      <p class="frontpage__aboutme">{{text.about_me}}</p>
 
-    <h1 id="frontpage-title" class="frontpage__username h1-font">{{text.name}}</h1>
-    <h2 class="frontpage__role h2-font">{{text.role}}</h2>
+      <div class="frontpage__actions">
+        <a class="frontpage__primary-link" href="#proyects">
+          {{language === 'en-US' ? 'Explore selected work' : 'Ver proyectos seleccionados'}} <span aria-hidden="true">↗</span>
+        </a>
+        <a class="frontpage__secondary-link" href="mailto:prietomaciasalejandro@gmail.com">
+          {{language === 'en-US' ? 'Get in touch' : 'Hablemos'}}
+        </a>
+      </div>
 
-
-    <p class="frontpage__aboutme p-font">
-        {{text.about_me}}
-    </p>
-
-
-    <div class="frontpage__rrss">
-
-      <app-button class="frontpage__rrss-linkedin" [text]="text.linkedin_alt" [type]="'icon'" [color]="text.linkedin_color" [img]="text.linkedin_img" [link]="text.linkedin" [move]="true"></app-button>
-
-      <app-button class="frontpage__rrss-github" [text]="text.github_alt" [type]="'icon'" [color]="text.github_color" [img]="text.github_img" [link]="text.github" [move]="true"></app-button>
-
-      <app-button class="frontpage__rrss-email" [text]="text.email_alt" [type]="'icon'" [color]="text.email_color" [img]="text.email_img" [link]="text.email" [move]="true"></app-button>
-
+      <div class="frontpage__socials" [attr.aria-label]="language === 'en-US' ? 'Social links' : 'Redes sociales'">
+        <a [href]="text.linkedin" target="_blank" rel="noopener noreferrer">{{text.linkedin_alt}} <span aria-hidden="true">↗</span></a>
+        <a [href]="text.github" target="_blank" rel="noopener noreferrer">{{text.github_alt}} <span aria-hidden="true">↗</span></a>
+        <a [href]="text.email">{{text.email_alt}} <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
 
-    <a class="frontpage__scroll" href="#experience">{{language === 'en-US' ? 'Explore my work' : 'Descubre mi trabajo'}} <span aria-hidden="true">↓</span></a>
-  </section>
+    <figure class="frontpage__poster">
+      <div class="frontpage__poster-head">
+        <span>AP—01</span>
+        <span>{{language === 'en-US' ? 'FIELD NOTES / 2025—26' : 'CUADERNO DE CAMPO / 2025—26'}}</span>
+      </div>
+      <p class="frontpage__poster-word">FORM<span>.</span></p>
+      <p class="frontpage__poster-caption">{{language === 'en-US' ? 'CONTEMPORARY DATA PRACTICE' : 'PRÁCTICA CONTEMPORÁNEA DE DATOS'}}</p>
+      <img src="assets/images/hero-collage.svg" [alt]="language === 'en-US' ? 'Original red and black abstract collage inspired by contemporary art posters' : 'Collage abstracto original en rojo y negro inspirado en carteles de arte contemporáneo'" class="frontpage__poster-art">
+      <figcaption class="frontpage__poster-foot">
+        <span>{{language === 'en-US' ? 'STRUCTURE / SIGNAL / POSSIBILITY' : 'ESTRUCTURA / SEÑAL / POSIBILIDAD'}}</span>
+        <span>40°25′N 03°42′W</span>
+      </figcaption>
+      <span class="frontpage__poster-stamp" aria-hidden="true">AP</span>
+    </figure>
+  </div>
+
+  <a class="frontpage__scroll" href="#experience">
+    {{language === 'en-US' ? 'Scroll to explore' : 'Desplázate para explorar'}} <span aria-hidden="true">↓</span>
+  </a>
+</section>

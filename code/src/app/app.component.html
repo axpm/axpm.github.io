@@ -1,13 +1,19 @@
 <div class="main_page">
   <app-menu [language]="language"></app-menu>
   <app-language-selector [current_language]="language" (change_language)="selectLanguage($event)"></app-language-selector>
-  <app-frontpage [language]="language"></app-frontpage>
-  <app-experience-section [language]="language"></app-experience-section>
-  <app-info-section [language]="language"></app-info-section>
-  <!-- <app-proyect-section [language]="language"></app-proyect-section> -->
-  <app-proyect-section [language]="language" (openProject)="selectedProjectId = $event"></app-proyect-section>
+  <main>
+    <app-frontpage [language]="language"></app-frontpage>
+    <div class="signal-strip" aria-hidden="true">
+      <div class="signal-strip__track">
+        <span>LLM <i>✳</i> RAG <i>✳</i> CLOUD DATA <i>✳</i> AGENT SYSTEMS <i>✳</i> PYTHON <i>✳</i> </span>
+        <span>LLM <i>✳</i> RAG <i>✳</i> CLOUD DATA <i>✳</i> AGENT SYSTEMS <i>✳</i> PYTHON <i>✳</i> </span>
+      </div>
+    </div>
+    <app-experience-section [language]="language"></app-experience-section>
+    <app-info-section [language]="language"></app-info-section>
+    <app-proyect-section [language]="language" (openProject)="selectedProjectId = $event"></app-proyect-section>
+  </main>
   <app-proyect-detail [language]="language" [projectId]="selectedProjectId" (close)="selectedProjectId = null"></app-proyect-detail>
-  <!-- <app-contact-section [language]="language"></app-contact-section> -->
   <app-footer [language]="language"></app-footer>
 </div>
 

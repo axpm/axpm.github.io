@@ -9,7 +9,7 @@ import language_en from "../../assets/languages/en-US.json";
 })
 export class ProyectSectionComponent implements OnInit, OnChanges {
 
-  @Input() language?: String;
+  @Input() language?: string;
   @Output() openProject = new EventEmitter<string>();
 
   text = language_es.proyect_section;

@@ -1,30 +1,98 @@
 @import "src/styles";
 
-.footer{
-    display: flex;
-    flex-flow: row wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 2rem;
-    width: 100%;
-    padding: 3rem clamp(2rem, 7vw, 10rem);
-    background: $color-secondary-dark;
+.footer {
+  background: $color-secondary-dark;
+  color: $color-white;
+
+  &__cta {
+    position: relative;
+    min-height: 40rem;
+    padding: clamp(5rem, 9vw, 11rem) clamp(2rem, 12vw, 17rem);
+    overflow: hidden;
+    background: $color-secondary;
     color: $color-white;
 
-    &__rrss{
-        width: auto;
-        display: flex;
-        align-items: center;
-        gap: 1rem;
+    > p { margin-bottom: 1.8rem; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+
+    h2 {
+      position: relative;
+      z-index: 1;
+      max-width: 90rem;
+      font-size: clamp(4.4rem, 8vw, 10rem);
+      font-weight: 950;
+      line-height: .88;
+      letter-spacing: -.075em;
+      text-transform: uppercase;
     }
 
-    &__creators{
-        flex-flow: row wrap;
-        text-transform: uppercase;
-        font-size: 1.2rem;
+    h2 span { display: block; }
+  }
 
-        a { color: $color-white; }
-    }
+  &__contact-link {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 3rem;
+    padding: 1.5rem 2rem;
+    background: $color-secondary-dark;
+    color: $color-white;
+    font-size: 1.3rem;
+    font-weight: 900;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background .2s ease, transform .2s ease;
 
-    @media (max-width: 600px) { justify-content: center; text-align: center; }
+    span { font-size: 1.8rem; }
+    &:hover { transform: translateY(-.3rem); background: $color-white; color: $color-secondary-dark; }
+  }
+
+  &__glyph {
+    position: absolute;
+    right: 8%;
+    bottom: -24rem;
+    color: rgba(25, 24, 23, .12);
+    font-size: clamp(35rem, 58vw, 75rem);
+    font-weight: 950;
+    line-height: .8;
+    letter-spacing: -.12em;
+    pointer-events: none;
+  }
+
+  &__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 2.5rem clamp(2rem, 7vw, 10rem);
+  }
+
+  &__monogram { color: $color-white; font-size: 2.8rem; font-weight: 950; letter-spacing: -.1em; text-decoration: none; }
+  &__monogram span { color: $color-secondary; }
+
+  &__rrss { display: flex; gap: .5rem; }
+
+  &__creators {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+    color: rgba(255, 253, 247, .55);
+    font-size: 1rem;
+    text-transform: uppercase;
+
+    a { color: $color-white; text-decoration: none; }
+    a:hover { color: $color-secondary; }
+  }
+
+  &__back-top { color: $color-white; font-size: 1.1rem; font-weight: 800; text-decoration: none; text-transform: uppercase; }
+  &__back-top:hover { color: $color-secondary; }
+
+  @media (max-width: 600px) {
+    &__cta { min-height: 34rem; padding: 6rem 2.4rem; }
+    &__glyph { right: -18%; bottom: -13rem; }
+    &__bottom { justify-content: center; text-align: center; }
+    &__creators { justify-content: center; }
+  }
 }

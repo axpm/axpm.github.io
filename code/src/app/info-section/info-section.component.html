@@ -1,7 +1,8 @@
 <section class="info-section" id="languages_tools" aria-labelledby="info-title">
     <div class="info-section__intro">
-        <p>{{language === 'en-US' ? 'A toolkit for thoughtful technology' : 'Herramientas para crear tecnología con propósito'}}</p>
-        <h2 id="info-title" class="h1-font">{{language === 'en-US' ? 'What I work with' : 'Lo que hago'}}</h2>
+        <p>{{language === 'en-US' ? '03 / THE TOOLKIT' : '03 / LAS HERRAMIENTAS'}}</p>
+        <h2 id="info-title" class="h1-font">{{language === 'en-US' ? 'From raw signal to real-world value.' : 'De la señal al impacto real.'}}</h2>
+        <span>{{language === 'en-US' ? 'The right tool is the one that makes a useful idea work.' : 'La mejor herramienta es la que convierte una buena idea en algo útil.'}}</span>
     </div>
     <div class="info-section__card info-section__card-languages">
         <h3 class="info-section__card-text h1-font">{{text.title_languages}}</h3>
@@ -19,7 +20,7 @@
         <h3 class="info-section__card-text h1-font info-section__card-text-tools">{{text.title_tools}}</h3>
         <ul class="info-section__card-list">
             <li *ngFor="let tool of text.tools" class="info-section__card-list-element p-font">
-                <span><strong>{{tool.name}}:</strong>&nbsp;{{tool.items}}</span>
+                <span><strong>{{tool.name}}</strong><span>{{tool.items}}</span></span>
             </li>
 
         </ul>

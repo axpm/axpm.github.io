@@ -1,25 +1,29 @@
-<footer class="footer">
+<footer class="footer" id="contact">
+  <div class="footer__cta">
+    <p>{{language === 'en-US' ? '05 / YOUR TURN' : '05 / TU TURNO'}}</p>
+    <h2>
+      <span>{{language === 'en-US' ? 'Have a good' : '¿Tienes un buen'}}</span>
+      <span>{{language === 'en-US' ? 'problem to solve?' : 'reto entre manos?'}}</span>
+    </h2>
+    <a class="footer__contact-link" [href]="text.email">
+      {{language === 'en-US' ? 'Let’s talk' : 'Hablemos'}} <span aria-hidden="true">↗</span>
+    </a>
+    <span class="footer__glyph" aria-hidden="true">?</span>
+  </div>
 
+  <div class="footer__bottom">
+    <a class="footer__monogram" href="#frontpage" [attr.aria-label]="language === 'en-US' ? 'Back to top' : 'Volver arriba'">AP<span>.</span></a>
     <div class="footer__rrss">
       <app-button [text]="text.linkedin_alt" [type]="'icon'" [color]="text.linkedin_color" [img]="text.linkedin_img" [link]="text.linkedin"></app-button>
-
       <app-button [text]="text.github_alt" [type]="'icon'" [color]="text.github_color" [img]="text.github_img" [link]="text.github"></app-button>
-
       <app-button [text]="text.email_alt" [type]="'icon'" [color]="text.email_color" [img]="text.email_img" [link]="text.email"></app-button>
     </div>
-
     <div class="footer__creators">
-        <p class="creators-text p-font"> {{text.creator}} </p>
-
-        <a target="_blank" href={{text.creator_Alba_Link}} class="p-font footer__creators-Alba btn">
-            {{text.creator_Alba}}
-        </a>
-        <a target="_blank" href={{text.creator_Ale_Link}} class="footer__creators-Ale btn p-font">
-            {{text.creator_Ale}}
-        </a>
-        <a target="_blank" href={{text.creator_Alex_Link}} class="footer__creators-Alex btn p-font">
-            {{text.creator_Alex}}
-        </a>
+      <span>{{text.creator}}</span>
+      <a target="_blank" href="{{text.creator_Alba_Link}}" rel="noopener noreferrer">{{text.creator_Alba}}</a>
+      <a target="_blank" href="{{text.creator_Ale_Link}}" rel="noopener noreferrer">{{text.creator_Ale}}</a>
+      <a target="_blank" href="{{text.creator_Alex_Link}}" rel="noopener noreferrer">{{text.creator_Alex}}</a>
     </div>
-
+    <a class="footer__back-top" href="#frontpage">{{language === 'en-US' ? 'Back to top ↑' : 'Volver arriba ↑'}}</a>
+  </div>
 </footer>

@@ -1,6 +1,11 @@
 <section class="experience-section" aria-labelledby="experience-title">
+    <header class="experience-section__intro">
+        <p>{{language === 'en-US' ? '02 / THE PRACTICE' : '02 / LA PRÁCTICA'}}</p>
+        <h2 id="experience-title" class="h1-font">{{language === 'en-US' ? 'Curiosity, put to work.' : 'Curiosidad, en acción.'}}</h2>
+        <span>{{language === 'en-US' ? 'A path across data engineering, cloud platforms and applied AI.' : 'Un recorrido por la ingeniería de datos, las plataformas cloud y la inteligencia artificial aplicada.'}}</span>
+    </header>
     <div class="experience-section__jobs" id="experience">
-        <h2 id="experience-title" class="experience-section__jobs-title h1-font">{{text.title_experience}}</h2>
+        <h3 class="experience-section__subheading">{{text.title_experience}} <span>01</span></h3>
         <div class="experience-section__jobs-content">
 
             <div *ngFor="let experience of text.experiences; let i = index" class="experience-section__jobs-content__box">
@@ -20,7 +25,7 @@
     </div>
 
     <div class="experience-section__studies" id="studies">
-        <h2 class="experience-section__studies-title h1-font">{{text.title_studies}}</h2>
+        <h3 class="experience-section__subheading">{{text.title_studies}} <span>02</span></h3>
         <div class="experience-section__studies-content">
 
             <div *ngFor="let study of text.studies; let i = index" class="experience-section__studies-content__box">

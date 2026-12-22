@@ -14,6 +14,7 @@ export class ProyectComponent {
   @Input() btn?: String;
   @Input() id?: string;
   @Input() index = 1;
+  @Input() language?: string;
   @Output() openProject = new EventEmitter<string>();
 
 }

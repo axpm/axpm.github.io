@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Research signal</title>
+  <desc id="desc">A scientific scan field with red signal waves, black data marks and a highlighted point.</desc>
+  <rect width="900" height="620" fill="#191817"/>
+  <g stroke="#fffdf7" stroke-opacity=".2">
+    <path d="M60 80h780M60 160h780M60 240h780M60 320h780M60 400h780M60 480h780M60 560h780"/>
+    <path d="M100 40v540M200 40v540M300 40v540M400 40v540M500 40v540M600 40v540M700 40v540M800 40v540"/>
+  </g>
+  <path d="M70 334c82-3 81-28 137-28s66 43 126 42 56-120 117-120 68 176 126 176 54-125 115-125 62 51 139 50" fill="none" stroke="#e51f26" stroke-width="21"/>
+  <path d="M70 334c82-3 81-28 137-28s66 43 126 42 56-120 117-120 68 176 126 176 54-125 115-125 62 51 139 50" fill="none" stroke="#fffdf7" stroke-width="4" stroke-dasharray="3 18"/>
+  <circle cx="450" cy="228" r="61" fill="#e51f26" stroke="#fffdf7" stroke-width="8"/>
+  <circle cx="450" cy="228" r="18" fill="#191817"/>
+  <path d="M450 96v70m0 124v214M318 228H112m338 0h338" stroke="#fffdf7" stroke-width="4" stroke-dasharray="10 12"/>
+  <g fill="#e51f26">
+    <rect x="88" y="90" width="152" height="14"/><rect x="88" y="120" width="92" height="9"/>
+    <rect x="655" y="495" width="152" height="14"/><rect x="715" y="525" width="92" height="9"/>
+  </g>
+  <path d="M70 570h760" stroke="#e51f26" stroke-width="5"/>
+</svg>

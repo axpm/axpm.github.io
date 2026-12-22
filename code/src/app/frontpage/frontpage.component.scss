@@ -1,107 +1,203 @@
 @import "src/styles";
 
 .frontpage {
+  position: relative;
+  width: 100%;
+  padding: 2.4rem clamp(2rem, 7vw, 10rem) 3rem;
+  background:
+    radial-gradient(ellipse at 94% 12%, rgba(229, 31, 38, .08), transparent 27%),
+    $color-principal;
+  color: $color-text-alternative;
 
-    position: relative;
+  &__masthead, &__poster-head, &__poster-foot {
     display: flex;
-    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+  }
+
+  &__masthead {
+    min-height: 4rem;
+    border-bottom: .1rem solid $color-principal-dark;
+    color: $color-text-gray;
+  }
+
+  &__status { display: inline-flex; align-items: center; gap: .8rem; }
+  &__status i { width: .8rem; height: .8rem; border-radius: 50%; background: $color-secondary; box-shadow: 0 0 0 .4rem rgba(229, 31, 38, .12); }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(32rem, .95fr);
+    align-items: center;
+    gap: clamp(4rem, 8vw, 12rem);
+    width: min(140rem, 100%);
+    margin: 0 auto;
+    padding: clamp(6rem, 9vw, 12rem) 0 7rem;
+  }
+
+  &__copy { max-width: 68rem; }
+
+  &__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2.2rem;
+    font-size: 1.2rem;
+    font-weight: 900;
+    letter-spacing: .15em;
+
+    span { color: $color-secondary; }
+  }
+
+  &__username {
+    margin-bottom: 2.5rem;
+    font-size: clamp(6rem, 9vw, 12.8rem);
+    font-weight: 950;
+    line-height: .78;
+    letter-spacing: -.09em;
+    text-transform: uppercase;
+
+    span { color: $color-secondary; }
+  }
+
+  &__role {
+    margin-bottom: 1.4rem;
+    font-size: clamp(1.8rem, 2vw, 2.4rem);
+    font-weight: 800;
+    line-height: 1.3;
+  }
+
+  &__aboutme {
+    max-width: 58rem;
+    color: $color-text-gray;
+    font-size: 1.6rem;
+    line-height: 1.75;
+  }
+
+  &__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.4rem 2.4rem; margin-top: 3.2rem; }
+
+  &__primary-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.4rem 1.8rem;
+    background: $color-secondary;
+    color: $color-white;
+    font-size: 1.3rem;
+    font-weight: 900;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background .2s ease, transform .2s ease;
+
+    span { font-size: 1.8rem; }
+    &:hover { transform: translateY(-.3rem); background: $color-secondary-dark; }
+  }
+
+  &__secondary-link {
+    padding: 1rem 0;
+    border-bottom: .1rem solid $color-text-alternative;
+    color: $color-text-alternative;
+    font-size: 1.3rem;
+    font-weight: 900;
+    text-decoration: none;
+    text-transform: uppercase;
+    &:hover { border-color: $color-secondary; color: $color-secondary; }
+  }
+
+  &__socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 4rem;
+    padding-top: 1.8rem;
+    border-top: .1rem solid $color-principal-dark;
+
+    a { color: $color-text-gray; font-size: 1.2rem; font-weight: 800; text-decoration: none; text-transform: uppercase; }
+    span { padding-left: .3rem; color: $color-secondary; }
+    a:hover { color: $color-text-alternative; }
+  }
+
+  &__poster {
+    position: relative;
+    align-self: stretch;
+    min-height: 53rem;
+    padding: 2rem;
+    background: $color-principal-light;
+    box-shadow: 1.2rem 1.2rem 0 $color-secondary-dark;
+    transform: rotate(1.2deg);
+    transition: transform .35s ease, box-shadow .35s ease;
+    animation: poster-entry .9s cubic-bezier(.2, .8, .2, 1) .15s both;
+
+    &:hover { transform: rotate(0) translateY(-.5rem); box-shadow: 1.7rem 1.7rem 0 $color-secondary-dark; }
+  }
+
+  @keyframes poster-entry {
+    from { opacity: 0; transform: translateY(2rem) rotate(3deg); }
+    to { opacity: 1; transform: translateY(0) rotate(1.2deg); }
+  }
+
+  &__poster-head, &__poster-foot { font-size: .95rem; }
+  &__poster-head { padding-bottom: 1rem; border-bottom: .1rem solid $color-text-alternative; }
+  &__poster-word { margin: 1.4rem 0 0; font-size: clamp(6.5rem, 10vw, 13rem); font-weight: 1000; line-height: .76; letter-spacing: -.1em; }
+  &__poster-word span { color: $color-secondary; }
+  &__poster-caption { margin: .8rem 0 1.2rem; font-size: clamp(1.1rem, 1.5vw, 1.6rem); font-weight: 900; letter-spacing: .025em; }
+  &__poster-art { display: block; width: 100%; height: clamp(22rem, 32vw, 42rem); object-fit: cover; background: $color-secondary; }
+  &__poster-foot { padding-top: 1rem; }
+  &__poster-stamp {
+    position: absolute;
+    right: 3rem;
+    bottom: 5rem;
+    display: grid;
+    width: 5rem;
+    height: 5rem;
+    place-items: center;
+    border: .2rem solid $color-secondary;
+    border-radius: 50%;
+    color: $color-secondary;
+    font-size: 1.5rem;
+    font-weight: 900;
+    transform: rotate(12deg);
+  }
+
+  &__scroll {
+    display: flex;
     align-items: center;
     justify-content: center;
-    min-height: min(88rem, 100svh);
-    width: 100%;
-    padding: 13rem 2.4rem 8rem;
-    margin: auto;
-    background:
-        radial-gradient(ellipse at 85% 24%, rgba(229, 31, 38, .08), transparent 30%),
-        $color-principal;
-    color: $color-text-alternative;
+    gap: 1.2rem;
+    padding: 1.5rem;
+    border-top: .1rem solid $color-principal-dark;
+    color: $color-text-gray;
+    font-size: 1.1rem;
+    font-weight: 900;
+    letter-spacing: .15em;
+    text-decoration: none;
+    text-transform: uppercase;
 
-    &__eyebrow {
-        position: absolute;
-        top: 4rem;
-        left: clamp(2.4rem, 8vw, 12rem);
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-        font-size: 1.3rem;
-        font-weight: 800;
-        letter-spacing: .14em;
-        text-transform: uppercase;
+    span { color: $color-secondary; font-size: 1.8rem; transition: transform .2s ease; }
+    &:hover span { transform: translateY(.3rem); }
+  }
 
-        span {
-            width: 1rem;
-            height: 1rem;
-            border-radius: 50%;
-            background: $color-secondary;
-            box-shadow: 0 0 0 .5rem rgba(229, 31, 38, .13);
-        }
-    }
+  @media (max-width: 850px) {
+    &__layout { grid-template-columns: 1fr; gap: 5rem; padding: 7rem 0 5rem; }
+    &__copy { max-width: 70rem; }
+    &__poster { width: min(58rem, 90%); min-height: auto; justify-self: center; }
+    &__poster-art { height: clamp(24rem, 60vw, 38rem); }
+  }
 
-    &__profile{
-        width: clamp(8rem, 12vw, 13rem);
-        height: clamp(8rem, 12vw, 13rem);
-        padding: 2rem;
-        margin: 0 0 3rem;
-        border: .2rem solid $color-text-alternative;
-        border-radius: 50%;
-        background: $color-principal-light;
-        filter: grayscale(1);
-    }
-
-    &__username{
-        max-width: 100rem;
-        margin: 0 0 1.5rem;
-        text-align: center;
-        text-transform: uppercase;
-    }
-
-    &__role{
-        margin-bottom: 2.5rem;
-        text-align: center;
-        font-weight: 500;
-    }
-
-    &__aboutme{
-        width: min(72rem, 100%);
-        text-align: center;
-        color: $color-text-gray;
-    }
-
-		&__rrss{
-			width: min(32rem, 100%);
-			text-align: center;
-
-			display: flex;
-			flex-direction: row;
-			justify-content: space-around;
-			margin-top: 2rem;
-			margin-bottom: 2rem;
-
-			&>* {
-				width: 5rem;
-				height: auto;
-			}
-
-    }
-
-    &__scroll {
-        display: inline-flex;
-        align-items: center;
-        gap: 1rem;
-        margin-top: 2rem;
-        color: $color-text-alternative;
-        font-size: 1.4rem;
-        font-weight: 800;
-        text-decoration: none;
-        text-transform: uppercase;
-        letter-spacing: .1em;
-
-        span { color: $color-secondary; font-size: 2rem; }
-        &:hover span { transform: translateY(.4rem); }
-        span { transition: transform .2s ease; }
-    }
-
-    @media (max-width: 600px) {
-        &__eyebrow { left: 8rem; right: 8rem; justify-content: center; text-align: center; }
-    }
+  @media (max-width: 520px) {
+    padding: 1.8rem 1.8rem 2rem;
+    &__masthead { justify-content: center; font-size: .8rem; }
+    &__masthead > span:first-child { display: none; }
+    &__layout { gap: 4rem; padding: 7rem 0 4rem; }
+    &__username { font-size: clamp(5.4rem, 17vw, 8rem); }
+    &__aboutme { font-size: 1.5rem; }
+    &__poster { width: 94%; padding: 1.4rem; box-shadow: .8rem .8rem 0 $color-secondary-dark; }
+    &__poster-word { font-size: clamp(6.8rem, 22vw, 10rem); }
+    &__poster-head, &__poster-foot { font-size: .75rem; }
+    &__poster-stamp { width: 4rem; height: 4rem; right: 2rem; bottom: 4.2rem; }
+  }
 }

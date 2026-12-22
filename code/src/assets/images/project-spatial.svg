@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Spatial interface</title>
+  <desc id="desc">A three-dimensional red and black object floating inside a geometric virtual space.</desc>
+  <rect width="900" height="620" fill="#e9e4d9"/>
+  <path d="M0 0h900v620H0z" fill="url(#dots)"/>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#191817" opacity=".3"/>
+    </pattern>
+  </defs>
+  <path d="m450 68 282 164v195L450 590 168 427V232z" fill="#191817"/>
+  <path d="m450 68 282 164-282 164-282-164z" fill="#fffdf7"/>
+  <path d="m168 232 282 164v194L168 427z" fill="#e51f26"/>
+  <path d="m450 396 282-164v195L450 590z" fill="#c9141d"/>
+  <path d="m450 136 171 98-171 99-171-99z" fill="#e51f26" stroke="#191817" stroke-width="10"/>
+  <path d="m450 333 171-99v121l-171 98-171-98V234z" fill="#191817"/>
+  <path d="m450 333 91 53v67l-91 53-91-53v-67z" fill="#fffdf7"/>
+  <path d="m450 333 91 53-91 54-91-54z" fill="#e51f26"/>
+  <g fill="none" stroke="#191817" stroke-width="6">
+    <path d="M74 126h76m-38-38v76m640 332h76m-38-38v76M705 84h44m-22-22v44"/>
+    <circle cx="112" cy="482" r="38"/>
+  </g>
+</svg>

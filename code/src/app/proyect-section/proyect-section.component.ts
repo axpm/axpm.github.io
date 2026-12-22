@@ -1,4 +1,4 @@
-import { Component, OnInit, Input, OnChanges, SimpleChanges } from '@angular/core';
+import { Component, OnInit, Input, OnChanges, SimpleChanges, EventEmitter, Output } from '@angular/core';
 import language_es from "../../assets/languages/es-ES.json";
 import language_en from "../../assets/languages/en-US.json";
 
@@ -10,6 +10,7 @@ import language_en from "../../assets/languages/en-US.json";
 export class ProyectSectionComponent implements OnInit, OnChanges {
 
   @Input() language?: String;
+  @Output() openProject = new EventEmitter<string>();
 
   text = language_es.proyect_section;
 

@@ -14,7 +14,7 @@
 }
 
 .move-up {
-  animation: moveInBottom .5s ease-out .75;
+  animation: moveInBottom .5s ease-out .2s both;
 }
 
 .button {
@@ -172,7 +172,8 @@
     font-size: 2rem;
     text-align: center;
     color: black;
-    background-color: $color-principal;
+    background-color: $color-secondary;
+    color: $color-white;
     border: none;
     border-radius: .4rem;
     transition: .2s;
@@ -184,7 +185,7 @@
     }
 
     &:hover {
-      background-color: $color-secondary;
+      background-color: $color-secondary-dark;
 
       span {
         margin-left: 1.5rem;

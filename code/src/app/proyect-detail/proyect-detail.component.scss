@@ -2,84 +2,54 @@
 
 .proyect-detail {
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 100;
-    width: 100vw;
-    height: 100vh;
-
+    inset: 0;
+    z-index: 120;
     display: flex;
     justify-content: center;
     align-items: center;
-
-    background: rgba(1,1,1,0.75);
+    padding: 2.4rem;
+    background: rgba(25, 24, 23, .76);
+    backdrop-filter: blur(.8rem);
+    animation: modal-fade-in .2s ease both;
     
     &-content{
-        background-color: $color-secondary-light;
+        background-color: $color-principal-light;
         position: relative;
-        margin-top: 3rem;
-        margin-bottom: -10rem;
-        margin-right: auto;
-        margin-left: auto;
+        width: min(80rem, 100%);
+        max-height: min(82rem, calc(100svh - 4.8rem));
+        padding: clamp(2.4rem, 6vw, 6rem);
+        border-radius: .6rem;
+        overflow-y: auto;
+        box-shadow: 0 3rem 8rem rgba(0, 0, 0, .3);
+        animation: modal-rise-in .3s cubic-bezier(.2, .8, .2, 1) both;
 
-        padding-bottom: -10rem;
- 
-        width: 80vw;
-        min-height: 95vh;
-        max-height: 100%;
-        height: auto;
-        
-        border-radius: 1rem;
-        
-        display: flex;
-        
-        overflow-y: scroll !important;
+        &__close {
+            position: absolute;
+            top: 1.6rem;
+            right: 1.6rem;
+            z-index: 1;
+            display: grid;
+            width: 4.4rem;
+            height: 4.4rem;
+            place-items: center;
+            border: .1rem solid $color-principal-dark;
+            border-radius: 50%;
+            background: $color-principal-light;
+            color: $color-text-alternative;
+            font-size: 3rem;
+            line-height: 1;
+            cursor: pointer;
+            transition: background .2s ease, color .2s ease;
 
-
-        &__button{
-            position: fixed;
+            &:hover { background: $color-secondary; color: $color-white; }
         }
 
-        &__container{
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding-top: 10rem;
-            padding-bottom: 10rem;
-
-            @include respond(phone){
-                min-width: 0;
-                width: 100%;
-
-                margin-right: auto;
-                margin-left: auto;
-            }
-
-            &-title{
-                color: $color-text-alternative;
-                align-items: center;
-            }
-            
-            &-text{
-                margin-top: 3rem;
-                margin-bottom: 10rem;
-                align-items: center;
-                
-                width: 80%;
-                height: auto;
-    
-                color: $color-text-alternative;
-            }
-
-            &-img{
-                overflow: inherit;
-                max-height: 50rem;
-                width: auto;
-            }
-        }
-
-
+        &__eyebrow { margin: 0 5rem 2rem 0; color: $color-secondary; font-size: 1.3rem; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+        &__image { display: block; width: 100%; max-height: 38rem; margin-bottom: 3rem; object-fit: cover; background: $color-principal; }
+        &__title { max-width: 68rem; margin-bottom: 2rem; font-size: clamp(3rem, 5vw, 5rem); text-transform: uppercase; }
+        &__text { color: $color-text-gray; }
     }
 }
+
+@keyframes modal-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modal-rise-in { from { opacity: 0; transform: translateY(1.5rem) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }

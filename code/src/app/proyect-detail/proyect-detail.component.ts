@@ -1,4 +1,4 @@
-import { Component, OnInit, Input, OnChanges, SimpleChanges } from '@angular/core';
+import { Component, ElementRef, HostListener, Input, OnChanges, OnDestroy, Output, EventEmitter, SimpleChanges, ViewChild } from '@angular/core';
 import language_es from "../../assets/languages/es-ES.json";
 import language_en from "../../assets/languages/en-US.json";
 
@@ -7,141 +7,65 @@ import language_en from "../../assets/languages/en-US.json";
   templateUrl: './proyect-detail.component.html',
   styleUrls: ['./proyect-detail.component.scss']
 })
-export class ProyectDetailComponent implements OnInit {
+export class ProyectDetailComponent implements OnChanges, OnDestroy {
 
-  @Input() language?: String;
-  @Input() btn?: String;
-  @Input() text_content?: String;
-  @Input() text_title?: String;
-  @Input() img?: String;
-  @Input() img_alt?: String;
+  @Input() language?: string;
+  @Input() projectId: string | null = null;
+  @Output() close = new EventEmitter<void>();
+  private dialogCloseButton?: ElementRef<HTMLButtonElement>;
+
+  @ViewChild('closeButton')
+  set closeButton(element: ElementRef<HTMLButtonElement> | undefined) {
+    this.dialogCloseButton = element;
+    if (element && this.projectId) {
+      element.nativeElement.focus();
+    }
+  }
 
   text = language_es.proyect_section;
-  isVisible = false;
+  private restoreFocusTo: HTMLElement | null = null;
 
-  selectedProject = "";
-
-  constructor() { }
-
-  ngOnInit(): void {
-    this.selectLanguage();
-    // setTimeout(() => { this.addListeners(); }, 500);
-    this.isVisible = false;
-    this.btn = this.text.button_close;
+  get selectedProject() {
+    return this.text.proyects.find(project => project.identifier === this.projectId);
   }
 
-  ngOnChanges(changes: SimpleChanges) {
-    this.selectLanguage();
-    setTimeout(() => { 
-      this.removeListeners();
-      this.addListeners(); 
-    }, 500);
-
-  }
-  
-  selectLanguage() {
-    if (this.language == "es-ES") {
-      this.text = language_es.proyect_section;   
-    } else if (this.language == "en-US") {
-      this.text = language_en.proyect_section;
+  ngOnChanges(changes: SimpleChanges): void {
+    if (changes['language']) {
+      this.text = this.language === 'en-US' ? language_en.proyect_section : language_es.proyect_section;
     }
-    this.updateText();
-  }
 
-  updateText(){
-    this.text.proyects.forEach(p => {
-      if (p.identifier == this.selectedProject) {
-        
-        this.text_content = p.content;
-        this.img = p.img_path;
-        this.img_alt = p.img_alt;
-        this.text_title = p.title;
+    if (changes['projectId']) {
+      if (this.projectId && !changes['projectId'].previousValue) {
+        this.restoreFocusTo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       }
-    });
-    this.btn = this.text.button_close;
-  }
-
-  showPopUp(event:Event){
-    this.isVisible = true;
-    if (event){
-      this.selectedProject = this.changeProject(event);
-      this.updateText();
-      
-    }
-    
-          // console.log(this.selectedProject);
-    
-    const body = document.querySelector('body');
-    if(body){
-      body.classList.add('avoidScroll');
-    }
-
-    // let x = window.scrollX;
-    // let y = window.scrollY;
-    // window.onscroll = function () { window.scrollTo(x, y); };
-  }
-
-  changeProject(event: Event){
-    const eventTarget = (event.target as Element);
-    let result = " ";
-    this.text.proyects.forEach(element => {
-      const targetId = eventTarget.closest('.section')?.id;
-      eventTarget.closest('.section')?.id;
-      if (element.identifier == targetId){
-        // result = element.content;
-        result = element.identifier;
+      document.body.classList.toggle('avoidScroll', Boolean(this.projectId));
+      if (!this.projectId) {
+        this.restoreFocusTo?.focus();
+        this.restoreFocusTo = null;
       }
-    });
-    return result;
-  }
-  
-  closePopUp(event: Event) {
-    this.isVisible = false;
-    const body = document.querySelector('body');
-    if (body) {
-      body.classList.remove('avoidScroll');
     }
   }
 
-  removeListeners(){
-    const buttons = document.querySelectorAll(".button");
-
-    let projectsId: string[];
-    projectsId = [];
-    this.text.proyects.forEach(element => {
-      projectsId.push(element.identifier)
-    });
-
-    buttons.forEach((but) => {
-      let c_project = but.closest('.section')?.id;
-      if (c_project && projectsId.includes(c_project)) {
-        but.removeEventListener("click", (event) => {
-          this.showPopUp(event);
-        });
-      }
-    })
+  ngOnDestroy(): void {
+    document.body.classList.remove('avoidScroll');
   }
 
-  addListeners() {
-    const buttons = document.querySelectorAll(".button");
-
-    let projectsId: string[];
-    projectsId = [];
-    this.text.proyects.forEach(element => {
-      projectsId.push(element.identifier)
-    });
-    
-    buttons.forEach((but) =>{
-      let c_project = but.closest('.section')?.id;
-      if (c_project && projectsId.includes(c_project)){
-        but.addEventListener("click", (event)=>{this.showPopUp(event) });
-      }
-    })
-
+  @HostListener('document:keydown.escape')
+  closeOnEscape(): void {
+    if (this.projectId) {
+      this.closePopUp();
+    }
   }
 
+  @HostListener('document:keydown.tab', ['$event'])
+  keepFocusInDialog(event: KeyboardEvent): void {
+    if (this.projectId) {
+      event.preventDefault();
+      this.dialogCloseButton?.nativeElement.focus();
+    }
+  }
 
-
+  closePopUp(): void {
+    this.close.emit();
+  }
 }
-
-

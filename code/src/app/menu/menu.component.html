@@ -1,13 +1,16 @@
 <div class="menu">
-  <input type="checkbox" class="menu-checkbox" id="menu-toggle">
-  <label for="menu-toggle" class="menu-label" (click)="changeVisibility()">
-    <span class="menu-icon">&nbsp;</span>
-  </label>
-  <ul [ngClass]="{'menu__hide-list': !display_menu && show_list, 'menu__show-list': display_menu && show_list, 'menu__no-list': !show_list}" class="menu__list">
-    <li class="menu__list-element h3-font"><label (click)="changeVisibility()" (click)="changeWindowLocation('#frontpage')" for="menu-toggle">{{text.frontpage}}</label></li>
-    <li class="menu__list-element h3-font"><label (click)="changeVisibility()" (click)="changeWindowLocation('#experience')" for="menu-toggle">{{text.experience}}</label></li>
-    <li class="menu__list-element h3-font"><label (click)="changeVisibility()" (click)="changeWindowLocation('#studies')" for="menu-toggle">{{text.studies}}</label></li>
-    <li class="menu__list-element h3-font"><label (click)="changeVisibility()" (click)="changeWindowLocation('#languages_tools')" for="menu-toggle">{{text.languages_tools}}</label></li>
-    <li class="menu__list-element h3-font"><label (click)="changeVisibility()" (click)="changeWindowLocation('#proyects')" for="menu-toggle">{{text.proyects}}</label></li>
-  </ul>
+  <button class="menu__toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="isOpen" aria-controls="site-navigation" [attr.aria-label]="isOpen ? closeLabel : openLabel">
+    <span class="menu-icon" [class.menu-icon--open]="isOpen" aria-hidden="true"></span>
+  </button>
+  <button *ngIf="isOpen" type="button" class="menu__backdrop" (click)="closeMenu()" [attr.aria-label]="closeLabel"></button>
+  <nav id="site-navigation" class="menu__panel" [class.menu__panel--open]="isOpen" [attr.aria-hidden]="!isOpen">
+    <a class="menu__brand" href="#frontpage" (click)="closeMenu()">AP<span>.</span></a>
+    <ul class="menu__list">
+      <li><a href="#frontpage" (click)="closeMenu()">{{text.frontpage}}</a></li>
+      <li><a href="#experience" (click)="closeMenu()">{{text.experience}}</a></li>
+      <li><a href="#studies" (click)="closeMenu()">{{text.studies}}</a></li>
+      <li><a href="#languages_tools" (click)="closeMenu()">{{text.languages_tools}}</a></li>
+      <li><a href="#proyects" (click)="closeMenu()">{{text.proyects}}</a></li>
+    </ul>
+  </nav>
 </div>

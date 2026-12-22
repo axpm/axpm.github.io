@@ -1,8 +1,9 @@
-<div class="frontpage" id="frontpage">
+<section class="frontpage" id="frontpage" aria-labelledby="frontpage-title">
+    <div class="frontpage__eyebrow"><span></span> {{text.role}}</div>
 
-    <img src="assets/icons/user.svg" alt={{text.profile_alt}} class="frontpage__profile">
+    <img src="assets/icons/user.svg" [alt]="text.profile_alt" class="frontpage__profile">
 
-    <h1 class="frontpage__username h1-font">{{text.name}}</h1>
+    <h1 id="frontpage-title" class="frontpage__username h1-font">{{text.name}}</h1>
     <h2 class="frontpage__role h2-font">{{text.role}}</h2>
 
 
@@ -21,4 +22,5 @@
 
     </div>
 
-  </div>
+    <a class="frontpage__scroll" href="#experience">{{language === 'en-US' ? 'Explore my work' : 'Descubre mi trabajo'}} <span aria-hidden="true">↓</span></a>
+  </section>

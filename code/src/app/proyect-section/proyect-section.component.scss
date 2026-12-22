@@ -1,37 +1,25 @@
 @import "src/styles";
 
 .proyect-section {
-    display: flex;
-    justify-content: space-around;
-    min-height: 100vh;
-    background-color: $color-secondary-dark;
-    padding: 10rem 3rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 9rem clamp(2rem, 7vw, 10rem);
+    background: $color-secondary-dark;
+    color: $color-white;
 
-    @include respond(tab-land){
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+    &__intro {
+      grid-column: 1 / -1;
+      max-width: 78rem;
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+
+      p { margin-bottom: 1rem; color: $color-secondary; font-size: 1.3rem; font-weight: 800; letter-spacing: .14em; }
     }
 
-    // @include respond(phone){
-        
-    // }
-
-    & > * {
-      margin: 3rem;
-      flex-grow: 1;
-
-      @include respond(tab-land){
-        width: 70%;
-      }
-
-      @include respond(tab-port){
-        width: 80%;
-      }
-
-      @include respond(phone){
-        width: 90%;
-      }
-
+    @media (max-width: 760px) {
+      grid-template-columns: 1fr;
+      padding-top: 6rem;
+      padding-bottom: 6rem;
     }
 }

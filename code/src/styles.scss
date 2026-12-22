@@ -1,17 +1,17 @@
 @import "mediaQueryManager.scss";
 
-/* Colours */
-$color-principal: #7de7f5;
-$color-principal-light: #b3eef6;
-$color-principal-dark: #29cfcf;
-$color-secondary: #ce3a3a;
-$color-secondary-light: #f17979;
-$color-secondary-dark: #a13434;
-$color-black: #000;
-$color-white: #ffffff;
-$color-text: #ffffff;
-$color-text-alternative: #111;
-$color-text-gray: #777;
+/* Editorial palette inspired by the exhibition poster reference. */
+$color-principal: #f5f1e8;
+$color-principal-light: #fffdf7;
+$color-principal-dark: #e8e0d2;
+$color-secondary: #e51f26;
+$color-secondary-light: #f6e9e3;
+$color-secondary-dark: #191817;
+$color-black: #191817;
+$color-white: #fffdf7;
+$color-text: #fffdf7;
+$color-text-alternative: #191817;
+$color-text-gray: #77716b;
 
 $filter-color-svg: invert(23%) sepia(70%) saturate(901%) hue-rotate(139deg) brightness(97%) contrast(91%); // sacarlo de aquí --> https://codepen.io/sosuke/pen/Pjoqqp
 
@@ -31,6 +31,7 @@ $drop-shadow-btn-svg: drop-shadow(.5rem .5rem 1rem rgba(0, 0, 0, .5));
 html{
   font-size: 62.5%; /* default font size is 16, so with this we have 10px of default*/
   scroll-behavior: smooth;
+  scroll-padding-top: 9rem;
 
 	
 	@include respond(tab-land) { // width < 1200?
@@ -59,27 +60,52 @@ body{
     // margin: 2.5rem;
     // margin-bottom: 0;
 
-    padding: 3rem;
-    padding-bottom: 0;
-
+    padding: 0;
     width: 100%;
-    
-    @include respond(tab-port) {
-        padding: 0;
-        // margin: 0;
-    }
+    min-width: 32rem;
+    background: $color-principal;
+    color: $color-text-alternative;
+    overflow-x: hidden;
 
     /* font-size: 16px; */
 }
 /* Cambiar el color al seleccionar algo en la web */
 ::selection {
-    background-color: $color-principal;
+    background-color: $color-secondary;
     color: $color-white;
 }
 .avoidScroll{
-    overflow-x: hidden;
-    // overflow-y: scroll !important;
-    overflow-y: hidden !important;
+    overflow: hidden;
+}
+
+.main_page {
+    width: 100%;
+    overflow: hidden;
+}
+
+:focus-visible {
+    outline: .3rem solid $color-secondary;
+    outline-offset: .4rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .frontpage__profile,
+    .frontpage__username,
+    .frontpage__role,
+    .frontpage__aboutme,
+    .frontpage__rrss {
+        animation: rise-in .7s both;
+    }
+
+    .frontpage__username { animation-delay: .08s; }
+    .frontpage__role { animation-delay: .16s; }
+    .frontpage__aboutme { animation-delay: .24s; }
+    .frontpage__rrss { animation-delay: .32s; }
+}
+
+@keyframes rise-in {
+    from { opacity: 0; transform: translateY(2rem); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
 .btn{
@@ -108,7 +134,7 @@ body{
 
     &:hover {
         top: -0.1rem;
-        box-shadow: 0 1rem 4rem $color-secondary-light;
+        box-shadow: 0 1rem 4rem rgba(25, 24, 23, .16);
     }
 
     &-svg:hover, &-svg>img:hover{
@@ -156,16 +182,22 @@ body{
 }
 
 .h1-font{
-    font-size: 6rem;
+    font-size: clamp(3.8rem, 7vw, 7.2rem);
+    line-height: .98;
+    letter-spacing: -.055em;
+    font-weight: 900;
 }
 .h2-font{
-    font-size: 3rem;
+    font-size: clamp(2.2rem, 3vw, 3.2rem);
+    line-height: 1.15;
 }
 .h3-font{
-    font-size: 2.5rem;
+    font-size: clamp(2rem, 2.5vw, 2.6rem);
+    line-height: 1.2;
 }
 .p-font{
-    font-size: 2rem;
+    font-size: clamp(1.6rem, 1.7vw, 1.8rem);
+    line-height: 1.65;
 }
 .u-margin-bottom-large{
     margin-bottom: 3rem;
@@ -177,4 +209,14 @@ body{
     margin-bottom: 0.1rem;
 }
 
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
 

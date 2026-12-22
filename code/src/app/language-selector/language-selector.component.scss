@@ -1,15 +1,28 @@
 @import "src/styles";
 
 .language-selector {
-  position: sticky;
-  top: 0;
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  z-index: 111;
+
+  &__button {
+    display: grid;
+    width: 5.2rem;
+    height: 5.2rem;
+    place-items: center;
+    border: .1rem solid $color-principal-dark;
+    border-radius: 50%;
+    background: $color-principal-light;
+    cursor: pointer;
+    transition: transform .2s ease;
+
+    &:hover { transform: translateY(-.2rem) rotate(6deg); }
+  }
 
   &__flag {
-    width: 3rem;
-    position: absolute;
-    right: 2rem;
-    top: 2rem;
-
-    cursor: pointer;
+    width: 2.5rem;
+    height: 2.5rem;
+    object-fit: contain;
   }
 }

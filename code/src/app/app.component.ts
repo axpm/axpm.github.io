@@ -8,6 +8,7 @@ import { Component } from '@angular/core';
 export class AppComponent {
   title = 'Alejandro Prieto Macías | AI & Data Engineer';
   language = "es-ES";
+  selectedProjectId: string | null = null;
 
   selectLanguage(language: string) {
     this.language = language;

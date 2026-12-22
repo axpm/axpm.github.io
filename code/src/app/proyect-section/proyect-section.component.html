@@ -1,6 +1,10 @@
-<div class="proyect-section" id="proyects">
-  <!-- <app-proyect *ngFor="let proyect of text.proyects; let i = index" [title]="proyect.title" [content]="proyect.content" [img]="proyect.img_path" [img_alt]="proyect.img_alt" [btn]="proyect.btn" [id]="proyect.id" (idOut)="sendId($event)"></app-proyect> -->
+<section class="proyect-section" id="proyects" aria-labelledby="projects-title">
+  <header class="proyect-section__intro">
+    <p>{{language === 'en-US' ? 'Selected work' : 'Una selección de proyectos'}}</p>
+    <h2 id="projects-title" class="h1-font">{{language === 'en-US' ? 'Projects & experiments' : 'Proyectos y experimentos'}}</h2>
+  </header>
   <app-proyect *ngFor="let proyect of text.proyects; let i = index" [title]="proyect.title" [content]="proyect.content"
-    [img]="proyect.img_path" [img_alt]="proyect.img_alt" [btn]="proyect.btn" [id]="proyect.identifier">
+    [img]="proyect.img_path" [img_alt]="proyect.img_alt" [btn]="proyect.btn" [id]="proyect.identifier" [index]="i + 1"
+    (openProject)="openProject.emit($event)">
   </app-proyect>
-</div>
+</section>

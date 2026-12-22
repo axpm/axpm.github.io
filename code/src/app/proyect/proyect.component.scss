@@ -1,62 +1,66 @@
 @import "src/styles";
 
 .section {
-    padding: 21rem 3rem 3rem 3rem;
-    background-color: $color-secondary-light;
-
     position: relative;
     display: flex;
     flex-direction: column;
-    text-align: center;
-    justify-content: center;
-
+    min-height: 48rem;
+    padding: 24rem 3rem 3rem;
+    border: .1rem solid rgba(255, 253, 247, .16);
     border-radius: .4rem;
+    background: $color-white;
+    color: $color-text-alternative;
     overflow: hidden;
-    box-shadow: 0 3rem 6rem rgba(255, 255, 255, .1);
-    cursor: pointer;
-    transition: .2s;
-
-    max-width: 60rem;
+    transition: transform .3s ease, box-shadow .3s ease;
 
     &:hover {
       transform: translateY(-.5rem);
-      box-shadow: 0 4rem 8rem rgba(255, 255, 255, .2);
+      box-shadow: 0 2rem 4rem rgba(0, 0, 0, .22);
     }
 
-    &__title {
-        font-size: 3rem;
-        font-weight: 500;
-        margin-bottom: 1.5rem;
-    }
-
+    &__index { margin: 0 0 .8rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .14em; }
+    &__title { margin-bottom: 1rem; font-size: 2.5rem; font-weight: 900; line-height: 1.1; }
     &__description {
-        text-align: justify;
+        margin-bottom: 2rem;
+        color: $color-text-gray;
         font-size: 1.5rem;
-        letter-spacing: .1rem;
-        line-height: 1.7;
-        margin-bottom: 2.5rem;
-        /* Cortar el contenido en 13 líneas*/
+        line-height: 1.6;
         display: -webkit-box;
         -webkit-box-orient: vertical;
-        -webkit-line-clamp: 13;
+        -webkit-line-clamp: 4;
         overflow: hidden;
-
-        @include respond(tab-port){
-           -webkit-line-clamp: 8;
-        }
-
-        @include respond(phone){
-            -webkit-line-clamp: 5;
-        }
     }
 
     &__image {
         position: absolute;
         top: 0;
         left: 0;
-        display: block;
         width: 100%;
-        height: 18rem;
+        height: 21rem;
         object-fit: cover;
+        background: $color-principal;
+        filter: grayscale(1) contrast(1.3);
+        mix-blend-mode: multiply;
+    }
+
+    &__open {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: auto;
+        padding: 1.2rem 1.5rem;
+        border: 0;
+        background: $color-secondary;
+        color: $color-white;
+        font: inherit;
+        font-size: 1.4rem;
+        font-weight: 800;
+        cursor: pointer;
+        transition: background .2s ease;
+
+        span { font-size: 1.8rem; transition: transform .2s ease; }
+        &:hover { background: $color-secondary-dark; }
+        &:hover span { transform: translate( .2rem, -.2rem); }
     }
 }

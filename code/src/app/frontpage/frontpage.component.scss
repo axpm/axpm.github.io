@@ -2,85 +2,106 @@
 
 .frontpage {
 
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    height: 80rem; // Revisar en función de cómo unamos las secciones y sobre todo en dispositivos móviles
-    // width: 70vw;
-    // width: 100vw;
+    justify-content: center;
+    min-height: min(88rem, 100svh);
     width: 100%;
+    padding: 13rem 2.4rem 8rem;
     margin: auto;
-
-	background-color: $color-principal;
+    background:
+        radial-gradient(ellipse at 85% 24%, rgba(229, 31, 38, .08), transparent 30%),
+        $color-principal;
     color: $color-text-alternative;
 
-    @include respond(tab-land) {
-			height: 90rem;
-		}
+    &__eyebrow {
+        position: absolute;
+        top: 4rem;
+        left: clamp(2.4rem, 8vw, 12rem);
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-size: 1.3rem;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
 
-    @include respond(tab-port) {
-			height: 90rem;
-		}
-
-		@include respond(phone) {
-			height: 110rem;
-		}
-
-
+        span {
+            width: 1rem;
+            height: 1rem;
+            border-radius: 50%;
+            background: $color-secondary;
+            box-shadow: 0 0 0 .5rem rgba(229, 31, 38, .13);
+        }
+    }
 
     &__profile{
-        margin: 15rem 0 3rem 0;
-        height: 10rem;
-        width: auto;
-
-        filter: $filter-color-svg;
+        width: clamp(8rem, 12vw, 13rem);
+        height: clamp(8rem, 12vw, 13rem);
+        padding: 2rem;
+        margin: 0 0 3rem;
+        border: .2rem solid $color-text-alternative;
+        border-radius: 50%;
+        background: $color-principal-light;
+        filter: grayscale(1);
     }
 
     &__username{
-        // font-size: 6rem;
-        margin: 2rem 0 1rem 0;
+        max-width: 100rem;
+        margin: 0 0 1.5rem;
         text-align: center;
+        text-transform: uppercase;
     }
 
     &__role{
-        // font-size: 3rem;
-        margin-bottom: 3rem;
+        margin-bottom: 2.5rem;
         text-align: center;
+        font-weight: 500;
     }
 
     &__aboutme{
-        width: 70vw;
-        // font-size: 2rem;
-
-        text-align:justify; // opcional
+        width: min(72rem, 100%);
+        text-align: center;
+        color: $color-text-gray;
     }
 
 		&__rrss{
-			width: 30%;
+			width: min(32rem, 100%);
 			text-align: center;
 
 			display: flex;
 			flex-direction: row;
 			justify-content: space-around;
-			margin-top: 4rem ;
-			margin-bottom: 4rem;
-
-			@include respond(tab-port) {
-				width: 60%;
-			}
-
-			@include respond(phone) {
-				width: 80%;
-			}
+			margin-top: 2rem;
+			margin-bottom: 2rem;
 
 			&>* {
-				position: relative;
-				left: -2.4rem;
-				width: 3rem;
+				width: 5rem;
 				height: auto;
 			}
 
     }
 
+    &__scroll {
+        display: inline-flex;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 2rem;
+        color: $color-text-alternative;
+        font-size: 1.4rem;
+        font-weight: 800;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: .1em;
+
+        span { color: $color-secondary; font-size: 2rem; }
+        &:hover span { transform: translateY(.4rem); }
+        span { transition: transform .2s ease; }
+    }
+
+    @media (max-width: 600px) {
+        &__eyebrow { left: 8rem; right: 8rem; justify-content: center; text-align: center; }
+    }
 }

@@ -1,28 +1,19 @@
-import { Component, OnInit, Input, Output, EventEmitter } from '@angular/core';
+import { Component, Input, Output, EventEmitter } from '@angular/core';
 
 @Component({
   selector: 'app-proyect',
   templateUrl: './proyect.component.html',
   styleUrls: ['./proyect.component.scss']
 })
-export class ProyectComponent implements OnInit {
+export class ProyectComponent {
 
   @Input() title?: String;
   @Input() content?: String;
   @Input() img?: String;
   @Input() img_alt?: String;
   @Input() btn?: String;
-  @Input() id?: String;
-
-  // @Output() idOut = new EventEmitter<string>();
-
-  // sendId(idProyect: string) {
-  //   this.idOut.emit(idProyect);
-  // }
-
-  constructor() { }
-
-  ngOnInit(): void {    
-  }
+  @Input() id?: string;
+  @Input() index = 1;
+  @Output() openProject = new EventEmitter<string>();
 
 }

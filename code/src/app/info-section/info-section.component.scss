@@ -1,66 +1,50 @@
 @import "src/styles";
 
 .info-section {
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-evenly;
-    padding: 5rem 0 5rem 0;
-
-
-    // min-height: 100vh;
-    // max-height: 100%;
-    height: 120%;
-
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 2rem;
+    padding: 9rem clamp(2rem, 7vw, 10rem);
     width: 100%;
-    margin: auto;
+    background: $color-secondary;
 
-    background-color: $color-secondary-light;
+    &__intro {
+        grid-column: 1 / -1;
+        max-width: 72rem;
+        color: $color-white;
+        text-transform: uppercase;
 
-    @include respond(tab-land) {
-       flex-direction: column;
-       align-items: center;
-       justify-content: center;
+        p { margin-bottom: 1rem; font-size: 1.3rem; font-weight: 800; letter-spacing: .14em; }
     }
 
-    
-
     &__card{
-        background-color: $color-secondary-dark;
-        padding: 3rem;
-        margin: 1.5rem;
-        
-        min-width: 50rem;
-        max-width: 60rem;
-        
-        border-radius: 1rem;
-        
-        @include respond(tab-port){
-            width: 80%;
-        }
-
-        @include respond(tab-land){
-            min-width: 0;
-            width: 70%;
-        }
-        
-        @include respond(phone){
-            &-text-tools{
-                font-size: 5rem !important;
-            }
-        }
+        padding: clamp(2rem, 4vw, 4rem);
+        border-radius: .4rem;
+        background: $color-principal;
 
         &-list{
             list-style: none;
-            padding: 3rem;
-            background-color: $color-principal;
-            border-radius: 1rem;
+            padding: 2rem 0 0;
 
             &-element{
-                margin: 1rem;
-                color: $color-text-alternative;
                 display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 1rem;
+                margin: 1.2rem 0;
+                color: $color-text-alternative;
             }
         }
+    }
+
+    &__card-text { font-size: clamp(2.8rem, 4vw, 4.2rem); text-transform: uppercase; }
+    &__stars { white-space: nowrap; color: $color-secondary; font-size: 1.6rem; letter-spacing: .12em; }
+    &__stars-muted { color: $color-principal-dark; }
+
+    @media (max-width: 760px) {
+        grid-template-columns: 1fr;
+        padding-top: 6rem;
+        padding-bottom: 6rem;
     }
 }

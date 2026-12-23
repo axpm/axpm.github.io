@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="tile">
+      <rect width="64" height="64" rx="12"/>
+    </clipPath>
+    <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0V8" fill="none" stroke="#fffdf7" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#191817"/>
+    <rect width="64" height="64" fill="url(#grid)"/>
+    <path d="M-6 48 48-6h28L22 70H-6z" fill="#e51f26"/>
+    <path d="m-3 29 32-32h13L-3 42z" fill="#fffdf7"/>
+    <circle cx="45" cy="45" r="11" fill="#fffdf7"/>
+    <circle cx="45" cy="45" r="5" fill="#e51f26"/>
+  </g>
+</svg>

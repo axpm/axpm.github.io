@@ -1,32 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
-  <title id="title">Agent network</title>
-  <desc id="desc">A vivid red network diagram connecting autonomous agents around a central signal.</desc>
-  <rect width="900" height="620" fill="#e51f26"/>
-  <path d="M0 0h900v620H0z" fill="url(#grid)"/>
-  <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0v40" fill="none" stroke="#191817" stroke-opacity=".12"/>
-    </pattern>
-  </defs>
-  <g fill="none" stroke="#191817" stroke-width="11">
-    <path d="M450 310 170 145m280 165 560-165M450 310 150 500m300-190 580 200M450 310 450 60m0 250 0 290"/>
-    <path d="M170 145 150 500m580-355 150 390" stroke-width="5" stroke-dasharray="12 14"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <rect width="1200" height="360" fill="#F1EEE7"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360M900 0V360M1050 0V360" stroke="#E1DCD1"/>
+  <g stroke="#9A958D" stroke-width="3">
+    <path d="m320 180 170-85 220 0 170 85-170 85H490z"/>
+    <path d="m490 95 0 170m220-170v170m170-85H320"/>
   </g>
-  <g fill="#fffdf7" stroke="#191817" stroke-width="10">
-    <circle cx="450" cy="310" r="112"/>
-    <circle cx="170" cy="145" r="53"/>
-    <circle cx="730" cy="145" r="53"/>
-    <circle cx="150" cy="500" r="53"/>
-    <circle cx="750" cy="500" r="53"/>
-    <circle cx="450" cy="60" r="35"/>
-    <circle cx="450" cy="570" r="35"/>
-  </g>
-  <circle cx="450" cy="310" r="64" fill="#191817"/>
-  <path d="m433 279 72 31-72 31z" fill="#e51f26"/>
-  <g fill="#191817">
-    <rect x="133" y="128" width="74" height="13" rx="6"/>
-    <rect x="713" y="128" width="74" height="13" rx="6"/>
-    <rect x="113" y="483" width="74" height="13" rx="6"/>
-    <rect x="713" y="483" width="74" height="13" rx="6"/>
-  </g>
+  <circle cx="320" cy="180" r="18" fill="#FFFDF7" stroke="#9A958D" stroke-width="4"/>
+  <circle cx="490" cy="95" r="18" fill="#FFFDF7" stroke="#9A958D" stroke-width="4"/>
+  <circle cx="710" cy="95" r="18" fill="#FFFDF7" stroke="#9A958D" stroke-width="4"/>
+  <circle cx="880" cy="180" r="18" fill="#E51F26"/>
+  <circle cx="710" cy="265" r="18" fill="#FFFDF7" stroke="#9A958D" stroke-width="4"/>
+  <circle cx="490" cy="265" r="18" fill="#FFFDF7" stroke="#9A958D" stroke-width="4"/>
 </svg>

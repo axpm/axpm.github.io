@@ -13,17 +13,17 @@
     width: 5.2rem;
     height: 5.2rem;
     place-items: center;
-    border: .1rem solid rgba(255, 253, 247, .25);
+    border: .1rem solid rgba(255, 253, 247, .2);
     border-radius: 50%;
     background: $color-secondary-dark;
     color: $color-white;
     cursor: pointer;
-    transition: background .2s ease, box-shadow .2s ease;
+    transition: background .16s ease;
 
-    &:active { transform: scale(.96); }
+    &:active { transform: scale(.97); }
 
     @media (hover: hover) {
-      &:hover { background: $color-secondary; box-shadow: 0 .5rem 1.5rem rgba(25, 24, 23, .18); }
+      &:hover { background: $color-secondary; }
     }
   }
 
@@ -32,27 +32,22 @@
     &,
     &::before,
     &::after {
-      transition: all .25s ease;
+      display: inline-block;
       width: 2rem;
       height: .2rem;
       background-color: $color-white;
-      display: inline-block;
+      transition: transform .2s ease, top .2s ease, background-color .2s ease;
     }
 
     &::before,
     &::after {
-      content: "";
       position: absolute;
       left: 0;
+      content: "";
     }
 
-    &::before {
-      top: -.7rem;
-    }
-    &::after {
-      top: .7rem;
-    }
-
+    &::before { top: -.7rem; }
+    &::after { top: .7rem; }
     &--open { background: transparent; }
     &--open::before { top: 0; transform: rotate(45deg); }
     &--open::after { top: 0; transform: rotate(-45deg); }
@@ -65,13 +60,14 @@
     display: flex;
     width: min(38rem, 100vw);
     flex-direction: column;
-    padding: 10rem 4rem 4rem;
-    background: $color-secondary-dark;
-    color: $color-white;
-    box-shadow: 2rem 0 6rem rgba(0, 0, 0, .2);
+    padding: 10rem 3.5rem 3rem;
+    border-right: .1rem solid $color-principal-dark;
+    background: $color-principal-light;
+    color: $color-text-alternative;
+    box-shadow: 1.2rem 0 4rem rgba(25, 24, 23, .12);
     transform: translateX(-105%);
     visibility: hidden;
-    transition: transform .35s cubic-bezier(.2, .8, .2, 1), visibility .35s;
+    transition: transform .3s cubic-bezier(.2, .8, .2, 1), visibility .3s;
 
     &--open { transform: translateX(0); visibility: visible; }
   }
@@ -81,14 +77,15 @@
     inset: 0;
     z-index: 0;
     border: 0;
-    background: rgba(25, 24, 23, .38);
+    background: rgba(25, 24, 23, .35);
     cursor: pointer;
-    animation: menu-fade-in .25s ease both;
+    animation: menu-fade-in .2s ease both;
   }
 
   &__brand {
-    margin-bottom: 4rem;
-    color: $color-white;
+    width: fit-content;
+    margin-bottom: 2rem;
+    color: $color-text-alternative;
     font-size: 3.2rem;
     font-weight: 900;
     text-decoration: none;
@@ -97,25 +94,36 @@
     span { color: $color-secondary; }
   }
 
+  &__name { font-size: 1.7rem; font-weight: 800; }
+  &__caption { margin-top: .35rem; color: $color-text-gray; font-size: 1.25rem; }
   &__list {
     display: grid;
-    gap: 1rem;
+    gap: .2rem;
+    margin-top: 3.5rem;
     list-style: none;
 
     a {
       display: block;
-      padding: 1.4rem 1.2rem;
-      border-bottom: .1rem solid rgba(255, 253, 247, .16);
-      color: $color-white;
-      font-size: 2rem;
+      padding: 1.25rem .2rem;
+      border-bottom: .1rem solid $color-principal-dark;
+      color: $color-text-alternative;
+      font-size: 1.7rem;
       font-weight: 700;
       text-decoration: none;
-      transition: color .2s ease, padding .2s ease;
+      transition: color .16s ease;
 
-      &:hover { padding-left: 2rem; color: $color-secondary; }
+      &:hover { color: $color-secondary; }
     }
   }
 
+  &__footer {
+    margin-top: auto;
+    padding-top: 2rem;
+    color: $color-text-gray;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+  }
 }
 
 @keyframes menu-fade-in { from { opacity: 0; } to { opacity: 1; } }

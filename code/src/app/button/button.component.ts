@@ -1,26 +1,22 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-button',
   templateUrl: './button.component.html',
   styleUrls: ['./button.component.scss']
 })
-export class ButtonComponent implements OnInit {
+export class ButtonComponent {
 
-  @Input() text?: String;
+  @Input() text?: string;
 
   @Input() type = "default";
-  @Input() link? : String;
-  @Input() img? : String;
-  @Input() color? : String;
+  @Input() link?: string;
+  @Input() img?: string;
+  @Input() color?: string;
 
   @Input() move = false;
 
-  // @Input() id? : String;
-
-  constructor() { }
-
-  ngOnInit(): void {
+  get isExternalLink(): boolean {
+    return Boolean(this.link && /^https?:\/\//i.test(this.link));
   }
-
 }

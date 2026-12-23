@@ -1,204 +1,47 @@
 @import "src/styles";
 
-@keyframes moveInBottom {
-  0% {
-    opacity: 0;
-    transform: translateY(2.5rem);
-
-  }
-
-  100%{
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.move-up {
-  animation: moveInBottom .5s ease-out .2s both;
-}
-
 .button {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
 
-  &__basic {
-    display: inline-block;
+  &.move-up { animation: button-entry .4s ease-out both; }
 
-    padding:0.35em 1.2em;
-    border:0.1em solid $color-white;
-    border-radius:0.12em;
-    box-sizing: border-box;
-    text-decoration:none;
-    font-family:'Roboto',sans-serif;
-    font-weight:300;
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .9rem 1.2rem;
+    border: .1rem solid $color-principal-dark;
+    border-radius: .6rem;
+    background: $color-principal-light;
     color: $color-text-alternative;
-    text-align:center;
-    transition: all 0.2s;
+    font-size: 1.3rem;
+    font-weight: 700;
+    transition: border-color .16s ease, color .16s ease;
 
-    cursor: pointer;
-
-    &:hover {
-      color:#000000;
-      background-color:#FFFFFF;
-    }
-  }
-
-
-  &__elevate {
-
-    // display: inline-block;
-    text-align: center;
-    text-decoration: none;
-    padding: 1rem 2rem;
-    border-radius: 10rem;
-    transition: all .2s;
-    border: none;
-    cursor: pointer;
-
-    position: relative;
-
-    background-color: $color-white;
-    color: $color-text-alternative;
-
-    &::after {
-      content: ""; /* Es un atributo obligatorio */
-
-      display: inline-block;
-      height: 100%;
-      width: 100%;
-      border-radius: 10rem;
-
-      position: absolute;
-      top: 0;
-      left: 0;
-
-      z-index: -1;
-      background-color: $color-white;
-      transition: all .4s;
-    }
-
-    &:hover {
-      transform: translateY(-1rem);
-      box-shadow: 0.2rem 1rem 2rem rgba(0,0,0,0.2);
-
-      &::after {
-        transform: scaleX(1.4) scaleY(1.6);
-        opacity: 0;
-      }
-    }
-
-    &:active {
-      transform: translateY(-0.1rem);
-      box-shadow: 0.1rem 0.5rem 1rem rgba(0,0,0,0.4);
-    }
+    span { color: $color-secondary; transition: transform .16s ease; }
+    &:hover { border-color: $color-secondary; color: $color-secondary; }
+    &:hover span { transform: translate(.15rem, -.15rem); }
   }
 
   &__icon {
-    position: relative;
-    background-color: $color-white;
+    display: grid;
+    width: 4.4rem;
+    height: 4.4rem;
+    place-items: center;
+    border: .1rem solid rgba(255, 253, 247, .25);
     border-radius: 50%;
-    padding: 15px;
-    margin: 10px;
-    width: 50px;
-    height: 50px;
-    font-size: 18px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
-    cursor: pointer;
-    transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    background: transparent;
+    transition: background .16s ease, border-color .16s ease;
 
-    color: var(--color);
-    // color: $color-black;
-
-    &:hover {
-      background-color: var(--color);
-    }
-
-    &:hover &-span > img {
-      filter: invert(100%);
-    }
-
-    &:hover &-tooltip{
-      top: -45px;
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-    }
-
-    &:hover &-tooltip, &:hover span {
-      text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
-    }
-
-    &-tooltip {
-      position: absolute;
-      top: 0;
-      font-size: 14px;
-      background-color: $color-white;
-      padding: 5px 8px;
-      border-radius: 5px;
-      box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-
-      &::before {
-        position: absolute;
-        content: "";
-        height: 8px;
-        width: 8px;
-        background-color: $color-white;
-        bottom: -3px;
-        left: 50%;
-        transform: translate(-50%) rotate(45deg);
-        transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-      }
-    }
-
-    &-span {
-      display: flex;
-
-      & > img {
-        transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-        width: 2rem;
-      }
-    }
+    img { width: 1.8rem; height: 1.8rem; filter: brightness(0) invert(1); }
+    &:hover { border-color: var(--color); background: var(--color); }
+    &:hover img { filter: brightness(0) invert(1); }
   }
-
-  &__explore {
-    display: block;
-    width: 100%;
-    padding: 1.5rem;
-    font-size: 2rem;
-    text-align: center;
-    color: black;
-    background-color: $color-secondary;
-    color: $color-white;
-    border: none;
-    border-radius: .4rem;
-    transition: .2s;
-    cursor: pointer;
-
-    & > span {
-      margin-left: 1rem;
-      transition: .2s;
-    }
-
-    &:hover {
-      background-color: $color-secondary-dark;
-
-      span {
-        margin-left: 1.5rem;
-      }
-    }
-  }
-
 }
 
-.linkedin {
-  color: rgb(14, 118, 168);
-
-  &:hover {
-    background-color: rgb(14, 118, 168);
-  }
+@keyframes button-entry {
+  from { opacity: 0; transform: translateY(.8rem); }
+  to { opacity: 1; transform: translateY(0); }
 }

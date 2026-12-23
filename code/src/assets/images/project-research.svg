@@ -1,19 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
-  <title id="title">Research signal</title>
-  <desc id="desc">A scientific scan field with red signal waves, black data marks and a highlighted point.</desc>
-  <rect width="900" height="620" fill="#191817"/>
-  <g stroke="#fffdf7" stroke-opacity=".2">
-    <path d="M60 80h780M60 160h780M60 240h780M60 320h780M60 400h780M60 480h780M60 560h780"/>
-    <path d="M100 40v540M200 40v540M300 40v540M400 40v540M500 40v540M600 40v540M700 40v540M800 40v540"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <rect width="1200" height="360" fill="#F1EEE7"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360M900 0V360M1050 0V360" stroke="#E1DCD1"/>
+  <path d="M235 270h730" stroke="#9A958D" stroke-width="3"/>
+  <path d="m270 230 145-44 145 24 145-94 145 54 145-90" stroke="#8E8982" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m705 116 145 54 145-90" stroke="#E51F26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#FFFDF7" stroke="#8E8982" stroke-width="4">
+    <circle cx="270" cy="230" r="9"/>
+    <circle cx="415" cy="186" r="9"/>
+    <circle cx="560" cy="210" r="9"/>
   </g>
-  <path d="M70 334c82-3 81-28 137-28s66 43 126 42 56-120 117-120 68 176 126 176 54-125 115-125 62 51 139 50" fill="none" stroke="#e51f26" stroke-width="21"/>
-  <path d="M70 334c82-3 81-28 137-28s66 43 126 42 56-120 117-120 68 176 126 176 54-125 115-125 62 51 139 50" fill="none" stroke="#fffdf7" stroke-width="4" stroke-dasharray="3 18"/>
-  <circle cx="450" cy="228" r="61" fill="#e51f26" stroke="#fffdf7" stroke-width="8"/>
-  <circle cx="450" cy="228" r="18" fill="#191817"/>
-  <path d="M450 96v70m0 124v214M318 228H112m338 0h338" stroke="#fffdf7" stroke-width="4" stroke-dasharray="10 12"/>
-  <g fill="#e51f26">
-    <rect x="88" y="90" width="152" height="14"/><rect x="88" y="120" width="92" height="9"/>
-    <rect x="655" y="495" width="152" height="14"/><rect x="715" y="525" width="92" height="9"/>
-  </g>
-  <path d="M70 570h760" stroke="#e51f26" stroke-width="5"/>
+  <circle cx="705" cy="116" r="10" fill="#E51F26"/>
+  <circle cx="850" cy="170" r="9" fill="#FFFDF7" stroke="#E51F26" stroke-width="4"/>
+  <circle cx="995" cy="80" r="10" fill="#E51F26"/>
 </svg>

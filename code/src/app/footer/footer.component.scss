@@ -6,23 +6,22 @@
 
   &__cta {
     position: relative;
-    min-height: 40rem;
-    padding: clamp(5rem, 9vw, 11rem) clamp(2rem, 12vw, 17rem);
+    min-height: 32rem;
+    padding: clamp(5rem, 8vw, 9rem) clamp(2rem, 12vw, 17rem);
     overflow: hidden;
-    background: $color-secondary;
-    color: $color-white;
+    background: $color-principal;
+    color: $color-text-alternative;
 
-    > p { margin-bottom: 1.8rem; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+    > p { margin-bottom: 1.8rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
 
     h2 {
       position: relative;
       z-index: 1;
       max-width: 90rem;
-      font-size: clamp(4.4rem, 8vw, 10rem);
-      font-weight: 950;
-      line-height: .88;
-      letter-spacing: -.075em;
-      text-transform: uppercase;
+      font-size: clamp(4rem, 7vw, 8rem);
+      font-weight: 900;
+      line-height: .95;
+      letter-spacing: -.065em;
     }
 
     h2 span { display: block; }
@@ -34,26 +33,26 @@
     display: inline-flex;
     align-items: center;
     gap: 2rem;
-    margin-top: 3rem;
-    padding: 1.5rem 2rem;
-    background: $color-secondary-dark;
-    color: $color-white;
+    margin-top: 2.5rem;
+    padding: 1.2rem 0;
+    border-bottom: .1rem solid $color-principal-dark;
+    color: $color-text-alternative;
     font-size: 1.3rem;
     font-weight: 900;
     text-decoration: none;
-    text-transform: uppercase;
-    transition: background .2s ease, transform .2s ease;
+    transition: color .16s ease;
 
-    span { font-size: 1.8rem; }
-    &:hover { transform: translateY(-.3rem); background: $color-white; color: $color-secondary-dark; }
+    span { color: $color-secondary; font-size: 1.8rem; transition: transform .16s ease; }
+    &:hover { color: $color-secondary; }
+    &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
   &__glyph {
     position: absolute;
     right: 8%;
-    bottom: -24rem;
-    color: rgba(25, 24, 23, .12);
-    font-size: clamp(35rem, 58vw, 75rem);
+    bottom: -14rem;
+    color: rgba(229, 31, 38, .07);
+    font-size: clamp(25rem, 42vw, 55rem);
     font-weight: 950;
     line-height: .8;
     letter-spacing: -.12em;
@@ -87,11 +86,11 @@
   }
 
   &__back-top { color: $color-white; font-size: 1.1rem; font-weight: 800; text-decoration: none; text-transform: uppercase; }
-  &__back-top:hover { color: $color-secondary; }
+  &__back-top:hover { color: #f28a8e; }
 
   @media (max-width: 600px) {
-    &__cta { min-height: 34rem; padding: 6rem 2.4rem; }
-    &__glyph { right: -18%; bottom: -13rem; }
+    &__cta { min-height: 30rem; padding: 6rem 2.4rem; }
+    &__glyph { right: -18%; bottom: -8rem; }
     &__bottom { justify-content: center; text-align: center; }
     &__creators { justify-content: center; }
   }

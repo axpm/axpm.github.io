@@ -5,6 +5,8 @@
   <button *ngIf="isOpen" type="button" class="menu__backdrop" (click)="closeMenu()" [attr.aria-label]="closeLabel"></button>
   <nav id="site-navigation" class="menu__panel" [class.menu__panel--open]="isOpen" [attr.aria-hidden]="!isOpen">
     <a class="menu__brand" href="#frontpage" (click)="closeMenu()">AP<span>.</span></a>
+    <p class="menu__name">Alejandro Prieto Macías</p>
+    <p class="menu__caption">{{language === 'en-US' ? 'AI & Data Engineer · Madrid' : 'Ingeniero de IA y Datos · Madrid'}}</p>
     <ul class="menu__list">
       <li><a href="#frontpage" (click)="closeMenu()">{{text.frontpage}}</a></li>
       <li><a href="#experience" (click)="closeMenu()">{{text.experience}}</a></li>
@@ -13,5 +15,6 @@
       <li><a href="#proyects" (click)="closeMenu()">{{text.proyects}}</a></li>
       <li><a href="#contact" (click)="closeMenu()">{{text.contact}}</a></li>
     </ul>
+    <span class="menu__footer">{{language === 'en-US' ? 'PERSONAL CV' : 'CURRÍCULUM PERSONAL'}}</span>
   </nav>
 </div>

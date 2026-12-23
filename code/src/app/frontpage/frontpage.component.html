@@ -1,52 +1,65 @@
 <section class="frontpage" id="frontpage" aria-labelledby="frontpage-title">
   <div class="frontpage__masthead">
-    <span>{{language === 'en-US' ? 'Independent portfolio · Madrid' : 'Portfolio independiente · Madrid'}}</span>
-    <span class="frontpage__status"><i></i>{{language === 'en-US' ? 'Building what comes next' : 'Construyendo lo que viene'}}</span>
+    <span>{{language === 'en-US' ? 'PERSONAL CV' : 'CURRÍCULUM PERSONAL'}}</span>
+    <span>MADRID, {{language === 'en-US' ? 'SPAIN' : 'ESPAÑA'}}</span>
   </div>
 
   <div class="frontpage__layout">
     <div class="frontpage__copy">
-      <p class="frontpage__eyebrow"><span>01</span> {{language === 'en-US' ? 'AI, DATA & ENGINEERING' : 'IA, DATOS E INGENIERÍA'}}</p>
-      <h1 id="frontpage-title" class="frontpage__username">
-        {{language === 'en-US' ? 'Make data' : 'Dar forma'}}<span *ngIf="language === 'en-US'">,</span><br>
-        <span>{{language === 'en-US' ? 'make sense.' : 'a los datos.'}}</span>
-      </h1>
+      <p class="frontpage__eyebrow"><span>01</span> {{language === 'en-US' ? 'PROFILE' : 'PERFIL'}}</p>
+      <h1 id="frontpage-title" class="frontpage__username">{{text.name}}</h1>
       <p class="frontpage__role">{{text.role}}</p>
       <p class="frontpage__aboutme">{{text.about_me}}</p>
 
       <div class="frontpage__actions">
         <a class="frontpage__primary-link" href="#proyects">
-          {{language === 'en-US' ? 'Explore selected work' : 'Ver proyectos seleccionados'}} <span aria-hidden="true">↗</span>
+          {{language === 'en-US' ? 'View selected projects' : 'Ver proyectos seleccionados'}} <span aria-hidden="true">↗</span>
         </a>
-        <a class="frontpage__secondary-link" href="mailto:prietomaciasalejandro@gmail.com">
-          {{language === 'en-US' ? 'Get in touch' : 'Hablemos'}}
+        <a class="frontpage__secondary-link" [href]="text.email">
+          {{language === 'en-US' ? 'Email me' : 'Escríbeme'}}
         </a>
       </div>
 
       <div class="frontpage__socials" [attr.aria-label]="language === 'en-US' ? 'Social links' : 'Redes sociales'">
         <a [href]="text.linkedin" target="_blank" rel="noopener noreferrer">{{text.linkedin_alt}} <span aria-hidden="true">↗</span></a>
         <a [href]="text.github" target="_blank" rel="noopener noreferrer">{{text.github_alt}} <span aria-hidden="true">↗</span></a>
-        <a [href]="text.email">{{text.email_alt}} <span aria-hidden="true">↗</span></a>
       </div>
     </div>
 
-    <figure class="frontpage__poster">
-      <div class="frontpage__poster-head">
-        <span>AP—01</span>
-        <span>{{language === 'en-US' ? 'FIELD NOTES / 2025—26' : 'CUADERNO DE CAMPO / 2025—26'}}</span>
+    <aside class="frontpage__profile" [attr.aria-label]="language === 'en-US' ? 'Professional profile' : 'Perfil profesional'">
+      <div class="frontpage__visual" aria-hidden="true">
+        <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">
+          <rect width="600" height="240" fill="#191817"/>
+          <circle cx="520" cy="-15" r="150" fill="#e51f26"/>
+          <path d="M0 60H600M0 120H600M0 180H600M100 0V240M200 0V240M300 0V240M400 0V240M500 0V240" stroke="#fffdf7" stroke-opacity=".12"/>
+          <path d="M0 188C93 176 132 111 222 134s130 67 222-17 110-44 156-64" fill="none" stroke="#fffdf7" stroke-width="4"/>
+          <path class="frontpage__orbit" d="M74 186c56-14 85-62 140-59" fill="none" stroke="#e51f26" stroke-width="8" stroke-linecap="round"/>
+          <circle class="frontpage__signal" cx="214" cy="129" r="8" fill="#fffdf7"/>
+          <text x="36" y="87" fill="#fffdf7" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="-5">AP</text>
+          <circle cx="111" cy="74" r="5" fill="#e51f26"/>
+        </svg>
       </div>
-      <p class="frontpage__poster-word">FORM<span>.</span></p>
-      <p class="frontpage__poster-caption">{{language === 'en-US' ? 'CONTEMPORARY DATA PRACTICE' : 'PRÁCTICA CONTEMPORÁNEA DE DATOS'}}</p>
-      <img src="assets/images/hero-collage.svg" [alt]="language === 'en-US' ? 'Original red and black abstract collage inspired by contemporary art posters' : 'Collage abstracto original en rojo y negro inspirado en carteles de arte contemporáneo'" class="frontpage__poster-art">
-      <figcaption class="frontpage__poster-foot">
-        <span>{{language === 'en-US' ? 'STRUCTURE / SIGNAL / POSSIBILITY' : 'ESTRUCTURA / SEÑAL / POSIBILIDAD'}}</span>
-        <span>40°25′N 03°42′W</span>
-      </figcaption>
-      <span class="frontpage__poster-stamp" aria-hidden="true">AP</span>
-    </figure>
+      <p class="frontpage__profile-label">{{language === 'en-US' ? 'CURRENT POSITION' : 'PUESTO ACTUAL'}}</p>
+      <h2>{{language === 'en-US' ? 'AI & Data Engineer' : 'Ingeniero de IA y Datos'}}</h2>
+      <p class="frontpage__profile-company">Mática Partners</p>
+      <div class="frontpage__profile-divider"></div>
+      <dl>
+        <div>
+          <dt>{{language === 'en-US' ? 'Based in' : 'Ubicación'}}</dt>
+          <dd>{{language === 'en-US' ? 'Madrid, Spain' : 'Madrid, España'}}</dd>
+        </div>
+        <div>
+          <dt>{{language === 'en-US' ? 'Focus' : 'Especialidad'}}</dt>
+          <dd>{{language === 'en-US' ? 'Applied AI · Data Engineering' : 'IA aplicada · Ingeniería de datos'}}</dd>
+        </div>
+      </dl>
+      <a class="frontpage__profile-link" href="#experience">
+        {{language === 'en-US' ? 'Professional experience' : 'Experiencia profesional'}} <span aria-hidden="true">↓</span>
+      </a>
+    </aside>
   </div>
 
   <a class="frontpage__scroll" href="#experience">
-    {{language === 'en-US' ? 'Scroll to explore' : 'Desplázate para explorar'}} <span aria-hidden="true">↓</span>
+    {{language === 'en-US' ? 'Explore my CV' : 'Explora mi CV'}} <span aria-hidden="true">↓</span>
   </a>
 </section>

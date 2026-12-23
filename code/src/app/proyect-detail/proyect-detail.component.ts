@@ -60,8 +60,26 @@ export class ProyectDetailComponent implements OnChanges, OnDestroy {
   @HostListener('document:keydown.tab', ['$event'])
   keepFocusInDialog(event: KeyboardEvent): void {
     if (this.projectId) {
-      event.preventDefault();
-      this.dialogCloseButton?.nativeElement.focus();
+      const dialog = document.querySelector<HTMLElement>('.proyect-detail-content');
+      const focusableElements = dialog?.querySelectorAll<HTMLElement>(
+        'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      );
+
+      if (!focusableElements?.length) {
+        event.preventDefault();
+        this.dialogCloseButton?.nativeElement.focus();
+        return;
+      }
+
+      const firstElement = focusableElements[0];
+      const lastElement = focusableElements[focusableElements.length - 1];
+      if (event.shiftKey && document.activeElement === firstElement) {
+        event.preventDefault();
+        lastElement.focus();
+      } else if (!event.shiftKey && document.activeElement === lastElement) {
+        event.preventDefault();
+        firstElement.focus();
+      }
     }
   }
 

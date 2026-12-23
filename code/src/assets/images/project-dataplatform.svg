@@ -1,23 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
-  <title id="title">Data lake architecture</title>
-  <desc id="desc">A layered architectural collage showing data streams becoming a structured lake.</desc>
-  <rect width="900" height="620" fill="#f4efe5"/>
-  <path d="M0 440 900 300v320H0z" fill="#e51f26"/>
-  <g fill="#191817">
-    <path d="M75 109h162v162H75zM270 109h162v162H270zM465 109h162v162H465zM660 109h162v162H660z"/>
-    <path d="m75 109 81-56 81 56-81 56zm195 0 81-56 81 56-81 56zm195 0 81-56 81 56-81 56zm195 0 81-56 81 56-81 56z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <rect width="1200" height="360" fill="#F1EEE7"/>
+  <path d="M0 90H1200M0 180H1200M0 270H1200M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360M900 0V360M1050 0V360" stroke="#E1DCD1"/>
+  <g stroke="#9A958D" stroke-width="3">
+    <rect x="270" y="70" width="660" height="52" rx="12" fill="#FFFDF7"/>
+    <rect x="340" y="154" width="520" height="52" rx="12" fill="#FFFDF7"/>
+    <rect x="420" y="238" width="360" height="52" rx="12" fill="#FFFDF7"/>
+    <path d="M600 122v24m0 60v24"/>
   </g>
-  <g fill="#fffdf7">
-    <path d="M113 147h86v10h-86zm0 28h64v10h-64zm0 28h76v10h-76z"/>
-    <path d="M308 147h86v10h-86zm0 28h64v10h-64zm0 28h76v10h-76z"/>
-    <path d="M503 147h86v10h-86zm0 28h64v10h-64zm0 28h76v10h-76z"/>
-    <path d="M698 147h86v10h-86zm0 28h64v10h-64zm0 28h76v10h-76z"/>
-  </g>
-  <g fill="none" stroke="#191817" stroke-width="8">
-    <path d="M156 285v85m195-85v85m195-85v85m195-85v85"/>
-    <path d="m135 348 21 23 21-23m153 0 21 23 21-23m153 0 21 23 21-23m153 0 21 23 21-23"/>
-  </g>
-  <path d="M0 462c105-67 178 38 273-17s172 31 270-15 194 18 357-40v230H0z" fill="#191817"/>
-  <path d="M0 514c108-65 182 38 279-13s180 36 277-11 201 22 344-34" fill="none" stroke="#fffdf7" stroke-width="7" stroke-dasharray="16 13"/>
-  <g fill="#e51f26" stroke="#191817" stroke-width="7"><circle cx="160" cy="489" r="18"/><circle cx="390" cy="475" r="18"/><circle cx="627" cy="460" r="18"/><circle cx="800" cy="429" r="18"/></g>
+  <path d="m588 140 12 12 12-12m-12 72 12 12 12-12" stroke="#E51F26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="320" cy="96" r="7" fill="#E51F26"/>
+  <circle cx="390" cy="180" r="7" fill="#E51F26"/>
+  <circle cx="470" cy="264" r="7" fill="#E51F26"/>
 </svg>

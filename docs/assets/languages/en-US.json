@@ -1,6 +1,6 @@
 {
   "menu": {
-    "frontpage": "Main Page",
+    "frontpage": "Home",
     "experience": "Experience",
     "studies": "Education & Certifications",
     "languages_tools": "Languages & Tools",
@@ -11,7 +11,7 @@
     "profile_alt": "Alejandro Prieto Macías",
     "name": "Alejandro Prieto Macías",
     "role": "AI & Data Engineer · Mática Partners",
-    "about_me": "B.S. in Computer Science and Engineering from Universidad Carlos III de Madrid, based in Madrid, Spain. Currently working at Mática Partners as an AI & Data Engineer, leading AI initiatives with LLMs, RAG architectures, and autonomous agents. Previously worked as a Data Engineer building end-to-end data pipelines and cloud migrations across AWS, Google Cloud, and Databricks.",
+    "about_me": "Computer Science and Engineering graduate from Universidad Carlos III de Madrid, based in Madrid, Spain. I work at Mática Partners as an AI & Data Engineer, developing solutions with LLMs, RAG architectures, and autonomous agents. Previously, I worked as a Data Engineer building data pipelines and contributing to cloud migrations across AWS, Google Cloud, and Databricks.",
     "linkedin": "https://www.linkedin.com/in/Alejandro-Prieto-Macias/",
     "linkedin_alt": "LinkedIn",
     "linkedin_img": "assets/icons/linkedin.svg",
@@ -31,7 +31,7 @@
       {
         "title": "Mática Partners SL — AI & Data Engineer",
         "content": "Madrid, Spain (Hybrid). Led an AI initiative in the sports retail industry applying LLMs and autonomous agents to extract real-time actionable insights from commercial data. Architected and implemented a RAG pipeline within a multi-agent framework, developed a specialized agent to autonomously query Databricks for commercial data analysis, and built orchestrated AI agent pipelines (ADK, LangGraph, A2A) with full observability via Arize Phoenix and Langfuse. Tools: ADK, LangGraph, A2A, Arize Phoenix, Langfuse, Databricks Genie, Python, Databricks, and Docker.",
-        "more_info": "More info",
+        "more_info": "Mática Partners",
         "more_info_link": "https://www.matica.ai",
         "color": "rgb(100, 100, 0)",
         "date": "2025 - Present"
@@ -39,7 +39,7 @@
       {
         "title": "Mática Partners SL — Data Engineer",
         "content": "Madrid, Spain (Hybrid). Designed and implemented end-to-end processing flows and ingestion pipelines from multiple sources; built features and KPIs; managed cloud storage. Migration project from a stack based on Redshift, Airflow, and BigQuery to Databricks, PySpark, and Data Lake on S3. Sectors: Communication, Education, and Sports Retail. Tools: AWS, Google Cloud, Python, PySpark, Docker, Databricks, Airflow, Tableau, Superset, and Clickhouse.",
-        "more_info": "More info",
+        "more_info": "Mática Partners",
         "more_info_link": "https://www.matica.ai",
         "color": "rgb(100, 100, 50)",
         "date": "Sept. 2021 - 2025"
@@ -162,7 +162,8 @@
         "content": "AI initiative at Mática Partners (2025 - Present) in the sports retail sector applying LLMs and autonomous agents to extract real-time actionable insights from commercial data. Features a RAG pipeline within a multi-agent framework, a specialized agent for autonomous Databricks querying, and orchestration via ADK, LangGraph, and A2A with observability through Arize Phoenix and Langfuse.",
         "img_path": "assets/images/project-agents.svg",
         "img_alt": "Original illustration of a network of artificial intelligence agents",
-        "btn": "More info"
+        "btn": "View details",
+        "link": ""
       },
       {
         "id": "project-2",
@@ -171,7 +172,8 @@
         "content": "Data engineering project at Mática Partners (2021 - 2025) migrating from a stack based on Redshift, Airflow, and BigQuery to Databricks, PySpark, and a Data Lake on S3, along with end-to-end ingestion pipelines, features, and KPIs.",
         "img_path": "assets/images/project-dataplatform.svg",
         "img_alt": "Original illustration of a layered data architecture",
-        "btn": "More info"
+        "btn": "View details",
+        "link": ""
       },
       {
         "id": "project-3",
@@ -180,7 +182,8 @@
         "content": "B.S. thesis at University Carlos III Madrid (2021). Design of a tool for the physical interaction with virtual objects using open-source software, JavaScript, and Arduino. Available at github.com/axpm/threejs-VR-Tangible.",
         "img_path": "assets/images/project-spatial.svg",
         "img_alt": "Original illustration of a three-dimensional object in virtual space",
-        "btn": "More info"
+        "btn": "View details",
+        "link": "https://github.com/axpm/threejs-VR-Tangible"
       },
       {
         "id": "project-4",
@@ -189,7 +192,8 @@
         "content": "Extracurricular project carried out in collaboration with CSIC in Madrid (March 2020) focused on COVID-19 detection using artificial intelligence.",
         "img_path": "assets/images/project-research.svg",
         "img_alt": "Original illustration of a scientific research signal",
-        "btn": "More info"
+        "btn": "View details",
+        "link": ""
       }
     ],
     "button_close": "Close"

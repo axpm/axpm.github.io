@@ -6,23 +6,31 @@
   right: 2rem;
   z-index: 111;
 
-  &__button {
-    display: grid;
-    width: 5.2rem;
-    height: 5.2rem;
-    place-items: center;
+  &__group {
+    display: flex;
+    gap: .2rem;
+    padding: .35rem;
     border: .1rem solid $color-principal-dark;
-    border-radius: 50%;
+    border-radius: 99rem;
     background: $color-principal-light;
-    cursor: pointer;
-    transition: transform .2s ease;
-
-    &:hover { transform: translateY(-.2rem) rotate(6deg); }
+    box-shadow: 0 .4rem 1.4rem rgba(25, 24, 23, .08);
   }
 
-  &__flag {
-    width: 2.5rem;
-    height: 2.5rem;
-    object-fit: contain;
+  &__button {
+    min-width: 3.8rem;
+    min-height: 3.4rem;
+    padding: .4rem .8rem;
+    border: 0;
+    border-radius: 99rem;
+    background: transparent;
+    color: $color-text-gray;
+    font-size: 1.15rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: color .16s ease, background .16s ease;
+
+    &:hover { color: $color-text-alternative; }
+    &--active { background: $color-secondary-dark; color: $color-white; }
+    &--active:hover { color: $color-white; }
   }
 }

@@ -7,28 +7,26 @@
     gap: 2.4rem;
     padding: 10rem clamp(2rem, 7vw, 10rem);
     width: 100%;
-    background:
-        radial-gradient(circle at 90% 15%, rgba(229, 31, 38, .14), transparent 25%),
-        $color-secondary-dark;
+    background: $color-principal;
 
     &__intro {
         grid-column: 1 / -1;
         max-width: 88rem;
         margin-bottom: 1rem;
-        color: $color-white;
-        text-transform: uppercase;
+        color: $color-text-alternative;
 
         p { margin-bottom: 1.3rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
         h2 { margin-bottom: 1.5rem; }
-        > span { display: block; max-width: 60rem; color: rgba(255, 253, 247, .65); font-size: 1.6rem; line-height: 1.7; text-transform: none; }
+        > span { display: block; max-width: 60rem; color: $color-text-gray; font-size: 1.6rem; line-height: 1.7; }
     }
 
     &__card{
         min-width: 0;
         padding: clamp(2rem, 4vw, 4rem);
-        border: .1rem solid rgba(25, 24, 23, .12);
-        background: $color-principal;
-        box-shadow: .8rem .8rem 0 rgba(229, 31, 38, .9);
+        border: .1rem solid $color-principal-dark;
+        border-radius: 1rem;
+        background: $color-principal-light;
+        box-shadow: 0 .6rem 2rem rgba(25, 24, 23, .05);
 
         &-list{
             list-style: none;

@@ -3,11 +3,12 @@
   <app-language-selector [current_language]="language" (change_language)="selectLanguage($event)"></app-language-selector>
   <main>
     <app-frontpage [language]="language"></app-frontpage>
-    <div class="signal-strip" aria-hidden="true">
-      <div class="signal-strip__track">
-        <span>LLM <i>✳</i> RAG <i>✳</i> CLOUD DATA <i>✳</i> AGENT SYSTEMS <i>✳</i> PYTHON <i>✳</i> </span>
-        <span>LLM <i>✳</i> RAG <i>✳</i> CLOUD DATA <i>✳</i> AGENT SYSTEMS <i>✳</i> PYTHON <i>✳</i> </span>
-      </div>
+    <div class="skills-strip" [attr.aria-label]="language === 'en-US' ? 'Areas of expertise' : 'Áreas de especialidad'">
+      <span>{{language === 'en-US' ? 'SPECIALTIES' : 'ESPECIALIDADES'}}</span>
+      <i>{{language === 'en-US' ? 'Applied AI' : 'IA aplicada'}}</i><b aria-hidden="true">·</b>
+      <i>{{language === 'en-US' ? 'Data Engineering' : 'Ingeniería de datos'}}</i><b aria-hidden="true">·</b>
+      <i>{{language === 'en-US' ? 'Cloud Platforms' : 'Plataformas cloud'}}</i><b aria-hidden="true">·</b>
+      <i>Python</i>
     </div>
     <app-experience-section [language]="language"></app-experience-section>
     <app-info-section [language]="language"></app-info-section>

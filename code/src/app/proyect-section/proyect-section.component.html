@@ -1,8 +1,8 @@
 <section class="proyect-section" id="proyects" aria-labelledby="projects-title">
   <header class="proyect-section__intro">
-    <p>{{language === 'en-US' ? '04 / SELECTED WORK' : '04 / PROYECTOS SELECCIONADOS'}}</p>
-    <h2 id="projects-title" class="h1-font">{{language === 'en-US' ? 'Ideas made tangible.' : 'Ideas que toman forma.'}}</h2>
-    <span>{{language === 'en-US' ? 'A few problems worth solving — and the systems built to solve them.' : 'Algunos retos interesantes y los sistemas creados para resolverlos.'}}</span>
+    <p>{{language === 'en-US' ? '04 / PROJECTS' : '04 / PROYECTOS'}}</p>
+    <h2 id="projects-title" class="h1-font">{{language === 'en-US' ? 'Selected projects' : 'Proyectos seleccionados'}}</h2>
+    <span>{{language === 'en-US' ? 'Academic and professional projects from my experience.' : 'Proyectos académicos y profesionales de mi trayectoria.'}}</span>
   </header>
   <app-proyect *ngFor="let proyect of text.proyects; let i = index" [title]="proyect.title" [content]="proyect.content"
     [img]="proyect.img_path" [img_alt]="proyect.img_alt" [btn]="proyect.btn" [id]="proyect.identifier" [index]="i + 1"

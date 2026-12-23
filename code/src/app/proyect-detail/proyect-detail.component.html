@@ -1,5 +1,6 @@
 <div *ngIf="selectedProject as project" class="proyect-detail" (click)="closePopUp()">
     <section
+        #dialog
         class="proyect-detail-content"
         role="dialog"
         aria-modal="true"
@@ -13,5 +14,8 @@
         <img [src]="project.img_path" [alt]="project.img_alt" class="proyect-detail-content__image">
         <h2 id="project-dialog-title" class="proyect-detail-content__title h1-font">{{project.title}}</h2>
         <p class="proyect-detail-content__text p-font">{{project.content}}</p>
+        <a *ngIf="project.link" class="proyect-detail-content__link" [href]="project.link" target="_blank" rel="noopener noreferrer">
+            {{language === 'en-US' ? 'View source code' : 'Ver código fuente'}} <span aria-hidden="true">↗</span>
+        </a>
     </section>
 </div>

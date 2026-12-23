@@ -1,4 +1,4 @@
-<article class="section" [id]="id">
+<article #projectCard class="section" [class.section--visible]="isVisible" [id]="id">
     <img [src]="img" [alt]="img_alt" class="section__image">
     <p class="section__index">{{language === 'en-US' ? 'PROJECT' : 'PROYECTO'}} {{index < 10 ? '0' + index : index}}</p>
     <h3 class="section__title">{{title}}</h3>

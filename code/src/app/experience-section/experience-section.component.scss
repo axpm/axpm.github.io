@@ -38,12 +38,11 @@
                 border: .1rem solid $color-principal-dark;
                 border-radius: .4rem;
                 background: $color-principal;
-                transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+                transition: border-color .18s ease, box-shadow .18s ease;
 
                 &:hover {
-                  transform: translateY(-.5rem);
                   border-color: $color-secondary;
-                  box-shadow: 0 1.8rem 4rem rgba(25, 24, 23, .08);
+                  box-shadow: 0 .8rem 2.4rem rgba(25, 24, 23, .06);
                 }
 
                 h3 { padding-right: 3.5rem; font-weight: 800; }

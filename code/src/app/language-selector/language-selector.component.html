@@ -1,6 +1,8 @@
 <div class="language-selector">
-  <button type="button" class="language-selector__button" (click)="changeLanguage(current_language === 'en-US' ? 'es-ES' : 'en-US')" [attr.aria-label]="current_language === 'en-US' ? 'Cambiar a español' : 'Switch to English'">
-    <img *ngIf="current_language == 'en-US'" src="../../assets/icons/spain.svg" alt="" class="language-selector__flag">
-    <img *ngIf="current_language == 'es-ES'" src="../../assets/icons/united-states-of-america.svg" alt="" class="language-selector__flag">
-  </button>
+  <div class="language-selector__group" role="group" [attr.aria-label]="current_language === 'en-US' ? 'Select language' : 'Seleccionar idioma'">
+    <button type="button" class="language-selector__button" [class.language-selector__button--active]="current_language === 'es-ES'"
+      [attr.aria-pressed]="current_language === 'es-ES'" (click)="changeLanguage('es-ES')">ES</button>
+    <button type="button" class="language-selector__button" [class.language-selector__button--active]="current_language === 'en-US'"
+      [attr.aria-pressed]="current_language === 'en-US'" (click)="changeLanguage('en-US')">EN</button>
+  </div>
 </div>

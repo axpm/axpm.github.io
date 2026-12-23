@@ -47,8 +47,9 @@
   &__username {
     max-width: 80rem;
     margin-bottom: 2rem;
+    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
     font-size: clamp(5rem, 8.4vw, 11rem);
-    font-weight: 900;
+    font-weight: 400;
     line-height: .91;
     letter-spacing: -.065em;
     text-transform: uppercase;
@@ -61,8 +62,7 @@
     font-size: clamp(1.9rem, 2.3vw, 2.6rem);
     font-weight: 700;
     line-height: 1.3;
-    font-family: Georgia, "Times New Roman", serif;
-    font-style: italic;
+    font-family: "Space Grotesk", Arial, sans-serif;
   }
 
   &__aboutme {
@@ -128,7 +128,7 @@
   }
 
   &__visual {
-    height: 15rem;
+    aspect-ratio: 16 / 9;
     margin: -1rem -1rem 2.8rem;
     overflow: hidden;
     border-radius: .2rem;

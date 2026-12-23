@@ -1,18 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <clipPath id="tile">
-      <rect width="64" height="64" rx="12"/>
-    </clipPath>
-    <pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse">
-      <path d="M8 0H0V8" fill="none" stroke="#fffdf7" stroke-opacity=".12"/>
-    </pattern>
-  </defs>
-  <g clip-path="url(#tile)">
-    <rect width="64" height="64" fill="#191817"/>
-    <rect width="64" height="64" fill="url(#grid)"/>
-    <path d="m-6 48 54-54h28L22 70H-6z" fill="#e51f26"/>
-    <path d="m-3 29 32-32h13L-3 42z" fill="#fffdf7"/>
-    <rect x="5" y="22" width="54" height="24" rx="2" fill="#191817" fill-opacity=".94"/>
-    <text x="8" y="43" fill="#fffdf7" font-family="Arial Black, Arial, sans-serif" font-size="17" font-weight="900" letter-spacing="-1.8">APM</text>
-  </g>
+  <rect width="64" height="64" rx="12" fill="#191817"/>
+  <path d="M0 13 12 0h10L0 24zm64 38L50 64H38l26-27zM0 49l10-9 9 9-10 9zm64-35-9 9-9-9 9-9z" fill="#e51f26"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#e51f26" stroke-width="5"/>
+  <circle cx="32" cy="32" r="16" fill="none" stroke="#e51f26" stroke-width="3" stroke-dasharray="18 5 9 6"/>
+  <circle cx="32" cy="32" r="9" fill="#e51f26"/>
+  <text x="32" y="35" fill="#191817" font-family="Arial Black, Arial, sans-serif" font-size="6.8" font-weight="900" text-anchor="middle">APM</text>
 </svg>

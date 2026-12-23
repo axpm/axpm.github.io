@@ -54,7 +54,7 @@ body{
     box-sizing: border-box;
     font-weight: 400;
     line-height: 1.7;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Space Grotesk", Arial, sans-serif;
     font-synthesis: none;
     padding: 0;
     width: 100%;
@@ -63,6 +63,28 @@ body{
     color: $color-text-alternative;
     overflow-x: hidden;
 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
+    font-weight: 400;
+}
+
+.frontpage__masthead,
+.frontpage__eyebrow,
+.frontpage__profile-label,
+.frontpage__profile dt,
+.frontpage__scroll,
+.experience-section__intro > p,
+.experience-section__jobs-content__box__index,
+.experience-section__jobs-content__box__date,
+.experience-section__subheading span,
+.info-section__intro > p,
+.proyect-section__intro > p,
+.section__index,
+.footer__cta > p,
+.skills-strip__label {
+    font-family: "IBM Plex Mono", "Courier New", monospace;
 }
 ::selection {
     background-color: $color-secondary;
@@ -160,13 +182,13 @@ body{
     line-height: .98;
     letter-spacing: -.055em;
     font-weight: 900;
-    font-family: "Arial Black", Arial, sans-serif;
+    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
     text-wrap: balance;
 }
 .h2-font{
     font-size: clamp(2.2rem, 3vw, 3.2rem);
     line-height: 1.15;
-    font-family: "Arial Black", Arial, sans-serif;
+    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
     letter-spacing: -.045em;
 }
 .h3-font{

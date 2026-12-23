@@ -1,15 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
   <rect width="1200" height="360" fill="#e51f26"/>
-  <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360" stroke="#191817" stroke-opacity=".16"/>
-  <rect x="155" y="70" width="890" height="64" fill="#191817"/>
-  <rect x="225" y="148" width="750" height="64" fill="#191817"/>
-  <rect x="310" y="226" width="580" height="64" fill="#191817"/>
-  <path d="M600 134v12m0 66v14" stroke="#fffdf7" stroke-width="7"/>
-  <path d="m585 140 15 15 15-15m-30 72 15 15 15-15" stroke="#fffdf7" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
-  <circle cx="195" cy="102" r="12" fill="#e51f26"/>
-  <circle cx="265" cy="180" r="12" fill="#e51f26"/>
-  <circle cx="350" cy="258" r="12" fill="#e51f26"/>
-  <path d="M245 102h670M315 180h540M400 258h400" stroke="#fffdf7" stroke-opacity=".75" stroke-width="8"/>
-  <path d="M1045 0h155v360h-155z" fill="#fffdf7"/>
-  <path d="M1080 84h80m-80 45h50m-50 45h80m-80 45h50m-50 45h80" stroke="#191817" stroke-width="10"/>
+  <path d="M0 40h742l-62 62H0zm201 84h838l-62 63H201zm-96 88h794l-64 63H105zm270 87h825l-72 61H375z" fill="#191817"/>
+  <path d="M0 111h640m-375 84h607m-767 84h757m75 86h263" stroke="#e51f26" stroke-width="9" stroke-dasharray="37 12 112 16"/>
+  <path d="m791 0-74 74h96l71-74zm286 91-62 61h115l70-61zm-57 189-69 69h132l74-69z" fill="#191817"/>
+  <path d="M942 0h21v93h-21zm-78 105h21v92h-21zm-93 99h21v93h-21z" fill="#e51f26"/>
+  <path d="m62 310 60-58 53 58-53 50zm977-202 46-45 47 45-47 47z" fill="#e51f26"/>
 </svg>

@@ -30,9 +30,17 @@
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
-              "src/assets"
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "assets",
+                "ignore": [
+                  "fonts/**/*.ttf"
+                ]
+              }
             ],
             "styles": [
+              "src/fonts.scss",
               "src/styles.scss"
             ],
             "scripts": []
@@ -97,9 +105,17 @@
             "karmaConfig": "karma.conf.js",
             "inlineStyleLanguage": "scss",
             "assets": [
-              "src/assets"
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "assets",
+                "ignore": [
+                  "fonts/**/*.ttf"
+                ]
+              }
             ],
             "styles": [
+              "src/fonts.scss",
               "src/styles.scss"
             ],
             "scripts": []

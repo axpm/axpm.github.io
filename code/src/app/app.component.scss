@@ -4,24 +4,40 @@
 }
 
 .skills-strip {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1.2rem;
-  padding: 1.5rem 2rem;
-  border-top: .1rem solid #e8e0d2;
-  border-bottom: .1rem solid #e8e0d2;
-  background: #f5f1e8;
+  overflow: hidden;
+  padding: 1.2rem 0 1.8rem;
+  background: #e51f26;
   color: #191817;
 
-  span { color: #77716b; font-size: 1rem; font-weight: 800; letter-spacing: .12em; }
-  i { font-size: 1.3rem; font-style: normal; font-weight: 700; }
-  b { color: #e51f26; font-size: 1.5rem; }
+  &__label {
+    display: block;
+    padding: 0 clamp(2rem, 7vw, 10rem);
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: .16em;
+  }
+
+  &__viewport { overflow: hidden; }
+  &__track { display: flex; width: max-content; animation: skills-marquee 28s linear infinite; }
+  &__track > span {
+    flex: none;
+    padding-right: .25em;
+    font-family: Impact, "Arial Black", Arial, sans-serif;
+    font-size: clamp(3.8rem, 7vw, 8rem);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -.035em;
+    white-space: nowrap;
+  }
+  i { padding: 0 .2em; font-size: .6em; font-style: normal; }
+
+  &:hover &__track { animation-play-state: paused; }
 }
 
-@media (max-width: 520px) {
-  .skills-strip { gap: .8rem; }
-  .skills-strip span { width: 100%; text-align: center; }
-  .skills-strip i { font-size: 1.15rem; }
+@keyframes skills-marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-strip__track { animation: none; }
 }

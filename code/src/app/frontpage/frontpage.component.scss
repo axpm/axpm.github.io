@@ -3,8 +3,8 @@
 .frontpage {
   width: 100%;
   padding: 2.4rem clamp(2rem, 7vw, 10rem) 2rem;
-  background: $color-principal-light;
-  color: $color-text-alternative;
+  background: $color-secondary-dark;
+  color: $color-white;
 
   &__masthead {
     display: flex;
@@ -12,8 +12,8 @@
     justify-content: space-between;
     min-height: 4rem;
     padding-right: 12rem;
-    border-bottom: .1rem solid $color-principal-dark;
-    color: $color-text-gray;
+    border-bottom: .1rem solid $color-secondary;
+    color: rgba(255, 253, 247, .72);
     font-size: 1.1rem;
     font-weight: 800;
     letter-spacing: .12em;
@@ -36,7 +36,7 @@
     align-items: center;
     gap: 1rem;
     margin-bottom: 2rem;
-    color: $color-text-gray;
+    color: rgba(255, 253, 247, .68);
     font-size: 1.2rem;
     font-weight: 800;
     letter-spacing: .15em;
@@ -50,21 +50,24 @@
     font-size: clamp(5rem, 8.4vw, 11rem);
     font-weight: 900;
     line-height: .91;
-    letter-spacing: -.075em;
+    letter-spacing: -.065em;
+    text-transform: uppercase;
     text-wrap: balance;
   }
 
   &__role {
     margin-bottom: 1.4rem;
-    color: $color-secondary-dark;
+    color: $color-secondary;
     font-size: clamp(1.9rem, 2.3vw, 2.6rem);
     font-weight: 700;
     line-height: 1.3;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
   }
 
   &__aboutme {
     max-width: 66rem;
-    color: $color-text-gray;
+    color: rgba(255, 253, 247, .72);
     font-size: 1.65rem;
     line-height: 1.8;
   }
@@ -76,24 +79,24 @@
     align-items: center;
     gap: 1.5rem;
     padding: 1.35rem 1.8rem;
-    border: .1rem solid $color-secondary;
-    border-radius: .6rem;
-    background: $color-secondary;
-    color: $color-white;
+    border: .1rem solid $color-white;
+    border-radius: .3rem;
+    background: $color-white;
+    color: $color-black;
     font-size: 1.35rem;
     font-weight: 800;
     text-decoration: none;
     transition: background .18s ease, border-color .18s ease;
 
     span { transition: transform .18s ease; }
-    &:hover { border-color: $color-secondary-dark; background: $color-secondary-dark; }
+    &:hover { border-color: $color-secondary; background: $color-secondary; }
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
   &__secondary-link {
     padding: 1rem 0;
-    border-bottom: .1rem solid $color-principal-dark;
-    color: $color-text-alternative;
+    border-bottom: .1rem solid $color-secondary;
+    color: $color-white;
     font-size: 1.35rem;
     font-weight: 700;
     text-decoration: none;
@@ -107,19 +110,20 @@
     gap: 2rem;
     margin-top: 3.5rem;
     padding-top: 1.8rem;
-    border-top: .1rem solid $color-principal-dark;
+    border-top: .1rem solid rgba(255, 253, 247, .24);
 
-    a { color: $color-text-gray; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+    a { color: rgba(255, 253, 247, .72); font-size: 1.25rem; font-weight: 700; text-decoration: none; }
     span { padding-left: .3rem; color: $color-secondary; }
-    a:hover { color: $color-text-alternative; }
+    a:hover { color: $color-white; }
   }
 
   &__profile {
     padding: clamp(2.4rem, 4vw, 4rem);
-    border: .1rem solid $color-principal-dark;
-    border-radius: 1.2rem;
-    background: $color-principal;
-    box-shadow: 0 1.8rem 5rem rgba(25, 24, 23, .06);
+    border: .2rem solid $color-secondary;
+    border-radius: .4rem;
+    background: $color-secondary;
+    color: $color-black;
+    box-shadow: .8rem .8rem 0 $color-white;
     animation: profile-entry .55s ease-out both;
   }
 
@@ -127,7 +131,7 @@
     height: 15rem;
     margin: -1rem -1rem 2.8rem;
     overflow: hidden;
-    border-radius: .8rem;
+    border-radius: .2rem;
     background: $color-secondary-dark;
 
     svg { display: block; width: 100%; height: 100%; }
@@ -143,18 +147,18 @@
 
   &__profile-label {
     margin-bottom: .8rem;
-    color: $color-text-gray;
+    color: rgba(25, 24, 23, .68);
     font-size: 1.05rem;
     font-weight: 800;
     letter-spacing: .13em;
   }
 
   &__profile h2 { font-size: clamp(2rem, 2.5vw, 2.6rem); line-height: 1.2; letter-spacing: -.04em; }
-  &__profile-company { margin-top: .5rem; color: $color-text-gray; font-size: 1.5rem; }
-  &__profile-divider { height: .1rem; margin: 2.4rem 0; background: $color-principal-dark; }
+  &__profile-company { margin-top: .5rem; color: rgba(25, 24, 23, .72); font-size: 1.5rem; }
+  &__profile-divider { height: .1rem; margin: 2.4rem 0; background: rgba(25, 24, 23, .32); }
   &__profile dl { display: grid; gap: 1.8rem; }
   &__profile dl > div { display: grid; gap: .4rem; }
-  &__profile dt { color: $color-text-gray; font-size: 1.2rem; }
+  &__profile dt { color: rgba(25, 24, 23, .68); font-size: 1.2rem; }
   &__profile dd { font-size: 1.45rem; font-weight: 700; line-height: 1.5; }
 
   &__profile-link {
@@ -163,8 +167,8 @@
     justify-content: space-between;
     margin-top: 3rem;
     padding-top: 1.6rem;
-    border-top: .1rem solid $color-principal-dark;
-    color: $color-text-alternative;
+    border-top: .1rem solid rgba(25, 24, 23, .32);
+    color: $color-black;
     font-size: 1.3rem;
     font-weight: 800;
     text-decoration: none;
@@ -179,8 +183,8 @@
     justify-content: center;
     gap: 1rem;
     padding: 1.3rem;
-    border-top: .1rem solid $color-principal-dark;
-    color: $color-text-gray;
+    border-top: .1rem solid rgba(255, 253, 247, .24);
+    color: rgba(255, 253, 247, .68);
     font-size: 1.1rem;
     font-weight: 800;
     letter-spacing: .12em;
@@ -197,7 +201,7 @@
 
   @media (max-width: 520px) {
     padding: 1.8rem 1.8rem 2rem;
-    &__masthead { padding-left: 7rem; font-size: .9rem; }
+    &__masthead { padding-left: 7rem; padding-right: 0; font-size: .9rem; }
     &__masthead span:last-child { display: none; }
     &__layout { gap: 4rem; padding: 6rem 0 4rem; }
     &__username { font-size: clamp(4.8rem, 14vw, 7rem); }

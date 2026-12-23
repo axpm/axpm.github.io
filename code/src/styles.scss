@@ -159,11 +159,14 @@ body{
     line-height: .98;
     letter-spacing: -.055em;
     font-weight: 900;
+    font-family: "Arial Black", Arial, sans-serif;
     text-wrap: balance;
 }
 .h2-font{
     font-size: clamp(2.2rem, 3vw, 3.2rem);
     line-height: 1.15;
+    font-family: "Arial Black", Arial, sans-serif;
+    letter-spacing: -.045em;
 }
 .h3-font{
     font-size: clamp(2rem, 2.5vw, 2.6rem);

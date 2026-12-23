@@ -7,26 +7,27 @@
     gap: 2.4rem;
     padding: 10rem clamp(2rem, 7vw, 10rem);
     width: 100%;
-    background: $color-principal;
+    background: $color-secondary-dark;
 
     &__intro {
         grid-column: 1 / -1;
         max-width: 88rem;
         margin-bottom: 1rem;
-        color: $color-text-alternative;
+        color: $color-white;
 
         p { margin-bottom: 1.3rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
         h2 { margin-bottom: 1.5rem; }
-        > span { display: block; max-width: 60rem; color: $color-text-gray; font-size: 1.6rem; line-height: 1.7; }
+        > span { display: block; max-width: 60rem; color: rgba(255, 253, 247, .72); font-size: 1.6rem; line-height: 1.7; }
     }
 
     &__card{
         min-width: 0;
         padding: clamp(2rem, 4vw, 4rem);
-        border: .1rem solid $color-principal-dark;
-        border-radius: 1rem;
-        background: $color-principal-light;
-        box-shadow: 0 .6rem 2rem rgba(25, 24, 23, .05);
+        border: .1rem solid $color-secondary;
+        border-radius: .3rem;
+        background: $color-secondary;
+        color: $color-black;
+        box-shadow: .7rem .7rem 0 rgba(255, 253, 247, .18);
 
         &-list{
             list-style: none;
@@ -38,7 +39,7 @@
                 justify-content: space-between;
                 gap: 1rem;
                 margin: 1.2rem 0;
-                color: $color-text-alternative;
+                color: $color-black;
             }
 
             &-element > span:first-child {
@@ -48,14 +49,14 @@
             }
 
             &-element strong {
-                color: $color-secondary;
+                color: $color-black;
                 font-size: 1.15rem;
                 letter-spacing: .08em;
                 text-transform: uppercase;
             }
 
             &-element strong + span {
-                color: $color-text-gray;
+                color: rgba(25, 24, 23, .76);
                 font-size: 1.35rem;
                 line-height: 1.55;
             }
@@ -63,8 +64,8 @@
     }
 
     &__card-text { font-size: clamp(2.8rem, 4vw, 4.2rem); text-transform: uppercase; }
-    &__stars { white-space: nowrap; color: $color-secondary; font-size: 1.6rem; letter-spacing: .12em; }
-    &__stars-muted { color: $color-principal-dark; }
+    &__stars { white-space: nowrap; color: $color-black; font-size: 1.6rem; letter-spacing: .12em; }
+    &__stars-muted { color: rgba(25, 24, 23, .3); }
 
     @media (max-width: 760px) {
         grid-template-columns: 1fr;

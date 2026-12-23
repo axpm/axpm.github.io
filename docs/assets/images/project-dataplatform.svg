@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
-  <rect width="1200" height="360" fill="#F1EEE7"/>
-  <path d="M0 90H1200M0 180H1200M0 270H1200M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360M900 0V360M1050 0V360" stroke="#E1DCD1"/>
-  <g stroke="#9A958D" stroke-width="3">
-    <rect x="270" y="70" width="660" height="52" rx="12" fill="#FFFDF7"/>
-    <rect x="340" y="154" width="520" height="52" rx="12" fill="#FFFDF7"/>
-    <rect x="420" y="238" width="360" height="52" rx="12" fill="#FFFDF7"/>
-    <path d="M600 122v24m0 60v24"/>
-  </g>
-  <path d="m588 140 12 12 12-12m-12 72 12 12 12-12" stroke="#E51F26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="320" cy="96" r="7" fill="#E51F26"/>
-  <circle cx="390" cy="180" r="7" fill="#E51F26"/>
-  <circle cx="470" cy="264" r="7" fill="#E51F26"/>
+  <rect width="1200" height="360" fill="#e51f26"/>
+  <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360" stroke="#191817" stroke-opacity=".16"/>
+  <rect x="155" y="70" width="890" height="64" fill="#191817"/>
+  <rect x="225" y="148" width="750" height="64" fill="#191817"/>
+  <rect x="310" y="226" width="580" height="64" fill="#191817"/>
+  <path d="M600 134v12m0 66v14" stroke="#fffdf7" stroke-width="7"/>
+  <path d="m585 140 15 15 15-15m-30 72 15 15 15-15" stroke="#fffdf7" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="195" cy="102" r="12" fill="#e51f26"/>
+  <circle cx="265" cy="180" r="12" fill="#e51f26"/>
+  <circle cx="350" cy="258" r="12" fill="#e51f26"/>
+  <path d="M245 102h670M315 180h540M400 258h400" stroke="#fffdf7" stroke-opacity=".75" stroke-width="8"/>
+  <path d="M1045 0h155v360h-155z" fill="#fffdf7"/>
+  <path d="M1080 84h80m-80 45h50m-50 45h80m-80 45h50m-50 45h80" stroke="#191817" stroke-width="10"/>
 </svg>

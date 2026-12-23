@@ -3,12 +3,14 @@
   <app-language-selector [current_language]="language" (change_language)="selectLanguage($event)"></app-language-selector>
   <main>
     <app-frontpage [language]="language"></app-frontpage>
-    <div class="skills-strip" [attr.aria-label]="language === 'en-US' ? 'Areas of expertise' : 'Áreas de especialidad'">
-      <span>{{language === 'en-US' ? 'SPECIALTIES' : 'ESPECIALIDADES'}}</span>
-      <i>{{language === 'en-US' ? 'Applied AI' : 'IA aplicada'}}</i><b aria-hidden="true">·</b>
-      <i>{{language === 'en-US' ? 'Data Engineering' : 'Ingeniería de datos'}}</i><b aria-hidden="true">·</b>
-      <i>{{language === 'en-US' ? 'Cloud Platforms' : 'Plataformas cloud'}}</i><b aria-hidden="true">·</b>
-      <i>Python</i>
+    <div class="skills-strip" [attr.aria-label]="language === 'en-US' ? 'Areas of expertise: applied AI, data engineering, cloud platforms and Python' : 'Áreas de especialidad: IA aplicada, ingeniería de datos, plataformas cloud y Python'">
+      <span class="skills-strip__label">{{language === 'en-US' ? 'AREAS OF WORK' : 'ÁREAS DE TRABAJO'}}</span>
+      <div class="skills-strip__viewport" aria-hidden="true">
+        <div class="skills-strip__track">
+          <span>{{language === 'en-US' ? 'APPLIED AI' : 'IA APLICADA'}} <i>✳</i> {{language === 'en-US' ? 'DATA ENGINEERING' : 'INGENIERÍA DE DATOS'}} <i>✳</i> {{language === 'en-US' ? 'CLOUD PLATFORMS' : 'PLATAFORMAS CLOUD'}} <i>✳</i> PYTHON <i>✳</i> </span>
+          <span>{{language === 'en-US' ? 'APPLIED AI' : 'IA APLICADA'}} <i>✳</i> {{language === 'en-US' ? 'DATA ENGINEERING' : 'INGENIERÍA DE DATOS'}} <i>✳</i> {{language === 'en-US' ? 'CLOUD PLATFORMS' : 'PLATAFORMAS CLOUD'}} <i>✳</i> PYTHON <i>✳</i> </span>
+        </div>
+      </div>
     </div>
     <app-experience-section [language]="language"></app-experience-section>
     <app-info-section [language]="language"></app-info-section>

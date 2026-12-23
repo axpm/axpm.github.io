@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
-  <rect width="1200" height="360" fill="#F1EEE7"/>
-  <path d="M0 90H1200M0 180H1200M0 270H1200M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360M900 0V360M1050 0V360" stroke="#E1DCD1"/>
-  <path d="M235 270h730" stroke="#9A958D" stroke-width="3"/>
-  <path d="m270 230 145-44 145 24 145-94 145 54 145-90" stroke="#8E8982" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m705 116 145 54 145-90" stroke="#E51F26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#FFFDF7" stroke="#8E8982" stroke-width="4">
-    <circle cx="270" cy="230" r="9"/>
-    <circle cx="415" cy="186" r="9"/>
-    <circle cx="560" cy="210" r="9"/>
+  <rect width="1200" height="360" fill="#191817"/>
+  <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360" stroke="#fffdf7" stroke-opacity=".12"/>
+  <path d="M170 276h790" stroke="#fffdf7" stroke-opacity=".75" stroke-width="4"/>
+  <path d="m190 230 145-70 145 44 145-126 145 66 145-94" stroke="#e51f26" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="m625 78 145 66 145-94" stroke="#fffdf7" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <g fill="#fffdf7">
+    <rect x="178" y="218" width="24" height="24"/>
+    <rect x="323" y="148" width="24" height="24"/>
+    <rect x="468" y="192" width="24" height="24"/>
+    <rect x="613" y="66" width="24" height="24"/>
+    <rect x="758" y="132" width="24" height="24"/>
+    <rect x="903" y="38" width="24" height="24"/>
   </g>
-  <circle cx="705" cy="116" r="10" fill="#E51F26"/>
-  <circle cx="850" cy="170" r="9" fill="#FFFDF7" stroke="#E51F26" stroke-width="4"/>
-  <circle cx="995" cy="80" r="10" fill="#E51F26"/>
+  <path d="M1000 0h200v360h-200z" fill="#e51f26"/>
+  <path d="M1040 112h120m-120 50h80m-80 50h120" stroke="#191817" stroke-width="12"/>
 </svg>

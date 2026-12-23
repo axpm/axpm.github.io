@@ -9,10 +9,10 @@
     min-height: 32rem;
     padding: clamp(5rem, 8vw, 9rem) clamp(2rem, 12vw, 17rem);
     overflow: hidden;
-    background: $color-principal;
-    color: $color-text-alternative;
+    background: $color-secondary;
+    color: $color-black;
 
-    > p { margin-bottom: 1.8rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+    > p { margin-bottom: 1.8rem; color: $color-black; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
 
     h2 {
       position: relative;
@@ -35,15 +35,15 @@
     gap: 2rem;
     margin-top: 2.5rem;
     padding: 1.2rem 0;
-    border-bottom: .1rem solid $color-principal-dark;
-    color: $color-text-alternative;
+    border-bottom: .1rem solid rgba(25, 24, 23, .55);
+    color: $color-black;
     font-size: 1.3rem;
     font-weight: 900;
     text-decoration: none;
     transition: color .16s ease;
 
-    span { color: $color-secondary; font-size: 1.8rem; transition: transform .16s ease; }
-    &:hover { color: $color-secondary; }
+    span { color: $color-black; font-size: 1.8rem; transition: transform .16s ease; }
+    &:hover { color: $color-white; }
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
@@ -51,7 +51,7 @@
     position: absolute;
     right: 8%;
     bottom: -14rem;
-    color: rgba(229, 31, 38, .07);
+    color: rgba(25, 24, 23, .12);
     font-size: clamp(25rem, 42vw, 55rem);
     font-weight: 950;
     line-height: .8;

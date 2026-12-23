@@ -5,8 +5,8 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2.4rem;
     padding: 10rem clamp(2rem, 7vw, 10rem);
-    background: $color-principal;
-    color: $color-text-alternative;
+    background: $color-secondary-dark;
+    color: $color-white;
 
     &__intro {
       grid-column: 1 / -1;
@@ -16,7 +16,7 @@
 
       p { margin-bottom: 1.3rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
       h2 { margin-bottom: 1.5rem; }
-      span { display: block; max-width: 56rem; color: $color-text-gray; font-size: 1.6rem; line-height: 1.7; }
+      span { display: block; max-width: 56rem; color: rgba(255, 253, 247, .72); font-size: 1.6rem; line-height: 1.7; }
     }
 
     @media (max-width: 760px) {

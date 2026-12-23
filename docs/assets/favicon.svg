@@ -10,9 +10,9 @@
   <g clip-path="url(#tile)">
     <rect width="64" height="64" fill="#191817"/>
     <rect width="64" height="64" fill="url(#grid)"/>
-    <path d="M-6 48 48-6h28L22 70H-6z" fill="#e51f26"/>
+    <path d="m-6 48 54-54h28L22 70H-6z" fill="#e51f26"/>
     <path d="m-3 29 32-32h13L-3 42z" fill="#fffdf7"/>
-    <circle cx="45" cy="45" r="11" fill="#fffdf7"/>
-    <circle cx="45" cy="45" r="5" fill="#e51f26"/>
+    <rect x="5" y="22" width="54" height="24" rx="2" fill="#191817" fill-opacity=".94"/>
+    <text x="8" y="43" fill="#fffdf7" font-family="Arial Black, Arial, sans-serif" font-size="17" font-weight="900" letter-spacing="-1.8">APM</text>
   </g>
 </svg>

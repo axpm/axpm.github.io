@@ -6,13 +6,25 @@
 
   &__cta {
     position: relative;
+    isolation: isolate;
     min-height: 32rem;
     padding: clamp(5rem, 8vw, 9rem) clamp(2rem, 12vw, 17rem);
     overflow: hidden;
     background: $color-secondary;
     color: $color-black;
 
-    > p { margin-bottom: 1.8rem; color: $color-black; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+    &::before {
+      position: absolute;
+      inset: 0 0 0 auto;
+      z-index: -1;
+      width: min(48%, 66rem);
+      background: url("../../assets/images/apm-abstract-forms.svg") center / cover no-repeat;
+      content: "";
+      opacity: .38;
+      pointer-events: none;
+    }
+
+    > p { position: relative; z-index: 1; margin-bottom: 1.8rem; color: $color-white; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
 
     h2 {
       position: relative;
@@ -35,14 +47,14 @@
     gap: 2rem;
     margin-top: 2.5rem;
     padding: 1.2rem 0;
-    border-bottom: .1rem solid rgba(25, 24, 23, .55);
-    color: $color-black;
+    border-bottom: .1rem solid rgba(255, 253, 247, .72);
+    color: $color-white;
     font-size: 1.3rem;
     font-weight: 900;
     text-decoration: none;
     transition: color .16s ease;
 
-    span { color: $color-black; font-size: 1.8rem; transition: transform .16s ease; }
+    span { color: $color-white; font-size: 1.8rem; transition: transform .16s ease; }
     &:hover { color: $color-white; }
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
@@ -52,7 +64,7 @@
     right: 8%;
     bottom: -14rem;
     color: rgba(25, 24, 23, .12);
-    font-size: clamp(25rem, 42vw, 55rem);
+    font-size: clamp(19rem, 34vw, 45rem);
     font-weight: 950;
     line-height: .8;
     letter-spacing: -.12em;
@@ -68,7 +80,7 @@
     padding: 2.5rem clamp(2rem, 7vw, 10rem);
   }
 
-  &__monogram { color: $color-white; font-size: 2.8rem; font-weight: 950; letter-spacing: -.1em; text-decoration: none; }
+  &__monogram { color: $color-white; font-size: 2.8rem; font-weight: 950; letter-spacing: -.08em; text-decoration: none; }
   &__monogram span { color: $color-secondary; }
 
   &__rrss { display: flex; gap: .5rem; }
@@ -90,7 +102,8 @@
 
   @media (max-width: 600px) {
     &__cta { min-height: 30rem; padding: 6rem 2.4rem; }
-    &__glyph { right: -18%; bottom: -8rem; }
+    &__cta::before { inset: auto -10% 0 auto; width: 72%; height: 42%; opacity: .2; }
+    &__glyph { right: -24%; bottom: -6rem; }
     &__bottom { justify-content: center; text-align: center; }
     &__creators { justify-content: center; }
   }

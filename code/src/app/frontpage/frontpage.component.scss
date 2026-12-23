@@ -41,7 +41,7 @@
     font-weight: 800;
     letter-spacing: .15em;
 
-    span { color: $color-secondary; }
+    span { color: $color-secondary-contrast; }
   }
 
   &__username {
@@ -89,7 +89,7 @@
     transition: background .18s ease, border-color .18s ease;
 
     span { transition: transform .18s ease; }
-    &:hover { border-color: $color-secondary; background: $color-secondary; }
+    &:hover { border-color: $color-secondary; background: $color-secondary; color: $color-white; }
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
@@ -101,7 +101,7 @@
     font-weight: 700;
     text-decoration: none;
 
-    &:hover { border-color: $color-secondary; color: $color-secondary; }
+    &:hover { border-color: $color-white; color: $color-white; }
   }
 
   &__socials {
@@ -113,7 +113,7 @@
     border-top: .1rem solid rgba(255, 253, 247, .24);
 
     a { color: rgba(255, 253, 247, .72); font-size: 1.25rem; font-weight: 700; text-decoration: none; }
-    span { padding-left: .3rem; color: $color-secondary; }
+    span { padding-left: .3rem; color: $color-secondary-contrast; }
     a:hover { color: $color-white; }
   }
 
@@ -122,7 +122,7 @@
     border: .2rem solid $color-secondary;
     border-radius: .4rem;
     background: $color-secondary;
-    color: $color-black;
+    color: $color-white;
     box-shadow: .8rem .8rem 0 $color-white;
     animation: profile-entry .55s ease-out both;
   }
@@ -134,11 +134,8 @@
     border-radius: .2rem;
     background: $color-secondary-dark;
 
-    svg { display: block; width: 100%; height: 100%; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
   }
-
-  &__orbit { animation: signal-drift 7s ease-in-out infinite alternate; }
-  &__signal { animation: signal-pulse 2.8s ease-in-out infinite; }
 
   @keyframes profile-entry {
     from { opacity: 0; transform: translateY(1rem); }
@@ -147,18 +144,18 @@
 
   &__profile-label {
     margin-bottom: .8rem;
-    color: rgba(25, 24, 23, .68);
+    color: $color-white;
     font-size: 1.05rem;
     font-weight: 800;
     letter-spacing: .13em;
   }
 
   &__profile h2 { font-size: clamp(2rem, 2.5vw, 2.6rem); line-height: 1.2; letter-spacing: -.04em; }
-  &__profile-company { margin-top: .5rem; color: rgba(25, 24, 23, .72); font-size: 1.5rem; }
-  &__profile-divider { height: .1rem; margin: 2.4rem 0; background: rgba(25, 24, 23, .32); }
+  &__profile-company { margin-top: .5rem; color: $color-white; font-size: 1.5rem; }
+  &__profile-divider { height: .1rem; margin: 2.4rem 0; background: rgba(255, 253, 247, .42); }
   &__profile dl { display: grid; gap: 1.8rem; }
   &__profile dl > div { display: grid; gap: .4rem; }
-  &__profile dt { color: rgba(25, 24, 23, .68); font-size: 1.2rem; }
+  &__profile dt { color: $color-white; font-size: 1.2rem; }
   &__profile dd { font-size: 1.45rem; font-weight: 700; line-height: 1.5; }
 
   &__profile-link {
@@ -167,13 +164,13 @@
     justify-content: space-between;
     margin-top: 3rem;
     padding-top: 1.6rem;
-    border-top: .1rem solid rgba(25, 24, 23, .32);
-    color: $color-black;
+    border-top: .1rem solid rgba(255, 253, 247, .42);
+    color: $color-white;
     font-size: 1.3rem;
     font-weight: 800;
     text-decoration: none;
 
-    span { color: $color-secondary; transition: transform .18s ease; }
+    span { color: $color-white; transition: transform .18s ease; }
     &:hover span { transform: translateY(.2rem); }
   }
 
@@ -191,7 +188,7 @@
     text-decoration: none;
     text-transform: uppercase;
 
-    span { color: $color-secondary; }
+    span { color: $color-secondary-contrast; }
   }
 
   @media (max-width: 850px) {
@@ -208,17 +205,4 @@
     &__aboutme { font-size: 1.55rem; }
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    &__orbit, &__signal { animation: none; }
-  }
-}
-
-@keyframes signal-drift {
-  from { transform: translateX(-.5rem); }
-  to { transform: translateX(1.5rem); }
-}
-
-@keyframes signal-pulse {
-  0%, 100% { opacity: .55; }
-  50% { opacity: 1; }
 }

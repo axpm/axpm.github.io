@@ -5,6 +5,7 @@ $color-principal: #f5f1e8;
 $color-principal-light: #fffdf7;
 $color-principal-dark: #e8e0d2;
 $color-secondary: #e51f26;
+$color-secondary-contrast: #ff777b;
 $color-secondary-light: #f6e9e3;
 $color-secondary-dark: #191817;
 $color-black: #191817;
@@ -65,7 +66,7 @@ body{
 }
 ::selection {
     background-color: $color-secondary;
-    color: $color-white;
+    color: #fffdf7;
 }
 .avoidScroll{
     overflow: hidden;

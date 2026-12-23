@@ -15,7 +15,7 @@
         margin-bottom: 1rem;
         color: $color-white;
 
-        p { margin-bottom: 1.3rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+        p { margin-bottom: 1.3rem; color: $color-secondary-contrast; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
         h2 { margin-bottom: 1.5rem; }
         > span { display: block; max-width: 60rem; color: rgba(255, 253, 247, .72); font-size: 1.6rem; line-height: 1.7; }
     }
@@ -26,7 +26,7 @@
         border: .1rem solid $color-secondary;
         border-radius: .3rem;
         background: $color-secondary;
-        color: $color-black;
+        color: $color-white;
         box-shadow: .7rem .7rem 0 rgba(255, 253, 247, .18);
 
         &-list{
@@ -39,7 +39,7 @@
                 justify-content: space-between;
                 gap: 1rem;
                 margin: 1.2rem 0;
-                color: $color-black;
+                color: $color-white;
             }
 
             &-element > span:first-child {
@@ -49,14 +49,14 @@
             }
 
             &-element strong {
-                color: $color-black;
+                color: $color-white;
                 font-size: 1.15rem;
                 letter-spacing: .08em;
                 text-transform: uppercase;
             }
 
             &-element strong + span {
-                color: rgba(25, 24, 23, .76);
+                color: $color-white;
                 font-size: 1.35rem;
                 line-height: 1.55;
             }
@@ -64,8 +64,8 @@
     }
 
     &__card-text { font-size: clamp(2.8rem, 4vw, 4.2rem); text-transform: uppercase; }
-    &__stars { white-space: nowrap; color: $color-black; font-size: 1.6rem; letter-spacing: .12em; }
-    &__stars-muted { color: rgba(25, 24, 23, .3); }
+    &__stars { white-space: nowrap; color: $color-white; font-size: 1.6rem; letter-spacing: .12em; }
+    &__stars-muted { color: rgba(255, 253, 247, .72); }
 
     @media (max-width: 760px) {
         grid-template-columns: 1fr;

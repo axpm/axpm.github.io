@@ -124,6 +124,12 @@
     font-weight: 800;
     letter-spacing: .12em;
   }
+
+  @media (max-width: 900px) {
+    &__toggle { min-width: 44px; min-height: 44px; }
+    &__panel { overflow-y: auto; }
+    &__caption, &__footer { font-size: 1.4rem; }
+  }
 }
 
 @keyframes menu-fade-in { from { opacity: 0; } to { opacity: 1; } }

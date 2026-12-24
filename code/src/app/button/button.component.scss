@@ -39,6 +39,11 @@
     &:hover { border-color: var(--color); background: var(--color); }
     &:hover img { filter: brightness(0) invert(1); }
   }
+
+  @media (max-width: 900px) {
+    &__link { min-height: 44px; font-size: 1.5rem; }
+    &__icon { min-width: 44px; min-height: 44px; }
+  }
 }
 
 @keyframes button-entry {

@@ -33,4 +33,8 @@
     &--active { background: $color-secondary-dark; color: $color-white; }
     &--active:hover { color: $color-white; }
   }
+
+  @media (max-width: 900px) {
+    &__button { min-width: 44px; min-height: 44px; font-size: 1.4rem; }
+  }
 }

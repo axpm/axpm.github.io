@@ -65,6 +65,12 @@
             span { color: $color-secondary; }
             &:hover { border-color: $color-secondary; color: $color-secondary; }
         }
+
+        @media (max-width: 900px) {
+            &-content__close { min-width: 44px; min-height: 44px; }
+            &-content__eyebrow { font-size: 1.4rem; }
+            &-content__link { min-height: 44px; font-size: 1.5rem; }
+        }
     }
 }
 

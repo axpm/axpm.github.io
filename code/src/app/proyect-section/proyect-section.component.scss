@@ -19,6 +19,10 @@
       span { display: block; max-width: 56rem; color: rgba(255, 253, 247, .72); font-size: 1.6rem; line-height: 1.7; }
     }
 
+    @media (max-width: 900px) {
+      &__intro p { font-size: 1.4rem; }
+    }
+
     @media (max-width: 760px) {
       grid-template-columns: 1fr;
       gap: 2rem;

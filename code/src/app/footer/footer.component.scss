@@ -100,6 +100,20 @@
   &__back-top { color: $color-white; font-size: 1.1rem; font-weight: 800; text-decoration: none; text-transform: uppercase; }
   &__back-top:hover { color: #f28a8e; }
 
+  @media (max-width: 900px) {
+    &__cta > p, &__creators { font-size: 1.4rem; }
+    &__contact-link { min-height: 44px; font-size: 1.5rem; }
+    &__creators { align-items: center; }
+    &__creators a, &__back-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+    }
+    &__back-top { font-size: 1.4rem; }
+  }
+
   @media (max-width: 600px) {
     &__cta { min-height: 30rem; padding: 6rem 2.4rem; }
     &__cta::before { inset: auto -10% 0 auto; width: 72%; height: 42%; opacity: .2; }

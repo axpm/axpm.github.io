@@ -39,6 +39,10 @@
   to { transform: translateX(-50%); }
 }
 
+@media (max-width: 900px) {
+  .skills-strip__label { font-size: 1.4rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .skills-strip__track { animation: none; }
 }

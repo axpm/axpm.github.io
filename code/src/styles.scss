@@ -24,7 +24,11 @@ html{
 	  @include respond(tab-port) { // width < 900?
         font-size: 50%; //1 rem = 8px, 8/16 = 50%
     }
-    
+
+    @media (max-width: 900px) {
+        font-size: 62.5%;
+    }
+
     @include respond(big-desktop) {
         font-size: 75%; //1rem = 12, 12/16
     }
@@ -40,7 +44,6 @@ body{
     font-synthesis: none;
     padding: 0;
     width: 100%;
-    min-width: 32rem;
     background: $color-principal;
     color: $color-text-alternative;
     overflow-x: hidden;

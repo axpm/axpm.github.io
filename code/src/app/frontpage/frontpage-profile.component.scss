@@ -58,7 +58,13 @@
     &:hover span { transform: translateY(.2rem); }
   }
 
-  @media (max-width: 850px) {
+  @media (max-width: 900px) {
     &__profile { max-width: 60rem; }
+  }
+
+  @media (max-width: 900px) {
+    &__profile-label, &__profile dt { font-size: 1.4rem; }
+    &__profile-company, &__profile dd { font-size: 1.6rem; }
+    &__profile-link { min-height: 44px; font-size: 1.5rem; }
   }
 }

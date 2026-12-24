@@ -82,6 +82,12 @@
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
+  @media (max-width: 900px) {
+    &__index { font-size: 1.4rem; }
+    &__description { font-size: 1.6rem; }
+    &__open { min-height: 44px; font-size: 1.5rem; }
+  }
+
   @media (max-width: 760px) {
     min-height: 44rem;
     padding: 21rem 2.2rem 2.2rem;

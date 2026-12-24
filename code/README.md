@@ -36,6 +36,8 @@ Los colores y el gestor de puntos de ruptura compartidos están en `src/_tokens.
 
 La portada separa los estilos generales y los de la tarjeta de perfil en dos archivos. Angular aplica el presupuesto de estilos a cada archivo por separado; esta separación facilita su mantenimiento, pero no reduce por sí misma el CSS total descargado.
 
+En pantallas de hasta 900 px, conserva un tamaño legible para el texto y áreas táctiles de al menos 44 × 44 px en los controles. Comprueba también el menú y el diálogo de proyectos con el móvil en horizontal y vertical.
+
 Mantén los originales editables y utiliza versiones optimizadas para la web. La imagen de portada original PNG se transforma en WebP, manteniendo sus dimensiones; el PNG y la imagen de ejemplo no se copian en la compilación. Al sustituirla, regenera `src/assets/images/apm-poster-cover.webp` a partir del original, comprueba el resultado visualmente y mantén actualizados `width` y `height` en la plantilla. Para imágenes grandes, elige dimensiones acordes a su tamaño de presentación; usa carga diferida solo para imágenes fuera de la vista inicial.
 
 Referencias: [skills de Copilot](https://docs.github.com/copilot/how-tos/use-copilot-agents/coding-agent/create-skills) y [rendimiento de imágenes](https://web.dev/learn/performance/image-performance).

@@ -1,7 +1,7 @@
 <section class="frontpage" id="frontpage" aria-labelledby="frontpage-title">
   <div class="frontpage__masthead">
     <span>{{language === 'en-US' ? 'PERSONAL CV' : 'CURRÍCULUM PERSONAL'}}</span>
-    <span>MADRID, {{language === 'en-US' ? 'SPAIN' : 'ESPAÑA'}}</span>
+    <span>{{text.location | uppercase}}</span>
   </div>
 
   <div class="frontpage__layout">
@@ -28,20 +28,20 @@
 
     <aside class="frontpage__profile" [attr.aria-label]="language === 'en-US' ? 'Professional profile' : 'Perfil profesional'">
       <div class="frontpage__visual" aria-hidden="true">
-        <img src="assets/images/apm-poster-cover.png" alt="">
+        <img src="assets/images/apm-poster-cover.webp" width="1344" height="756" alt="">
       </div>
       <p class="frontpage__profile-label">{{language === 'en-US' ? 'CURRENT POSITION' : 'PUESTO ACTUAL'}}</p>
-      <h2>{{language === 'en-US' ? 'AI & Data Engineer' : 'Ingeniero de IA y Datos'}}</h2>
-      <p class="frontpage__profile-company">Mática Partners</p>
+      <h2>{{text.current_position}}</h2>
+      <p class="frontpage__profile-company">{{text.current_company}}</p>
       <div class="frontpage__profile-divider"></div>
       <dl>
         <div>
           <dt>{{language === 'en-US' ? 'Based in' : 'Ubicación'}}</dt>
-          <dd>{{language === 'en-US' ? 'Madrid, Spain' : 'Madrid, España'}}</dd>
+          <dd>{{text.location}}</dd>
         </div>
         <div>
           <dt>{{language === 'en-US' ? 'Focus' : 'Especialidad'}}</dt>
-          <dd>{{language === 'en-US' ? 'Applied AI · Data Engineering' : 'IA aplicada · Ingeniería de datos'}}</dd>
+          <dd>{{text.focus}}</dd>
         </div>
       </dl>
       <a class="frontpage__profile-link" href="#experience">

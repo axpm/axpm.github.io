@@ -1,6 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { ProyectSectionComponent } from './proyect-section.component';
+import { ProyectComponent } from '../proyect/proyect.component';
 
 describe('ProyectSectionComponent', () => {
   let component: ProyectSectionComponent;
@@ -8,7 +9,7 @@ describe('ProyectSectionComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ ProyectSectionComponent ]
+      declarations: [ ProyectSectionComponent, ProyectComponent ]
     })
     .compileComponents();
   });

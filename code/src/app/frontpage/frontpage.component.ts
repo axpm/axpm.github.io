@@ -6,7 +6,7 @@ import language_en from "../../assets/languages/en-US.json";
 @Component({
   selector: 'app-frontpage',
   templateUrl: './frontpage.component.html',
-  styleUrls: ['./frontpage.component.scss']
+  styleUrls: ['./frontpage.component.scss', './frontpage-profile.component.scss']
 })
 export class FrontpageComponent implements OnInit, OnChanges {
 

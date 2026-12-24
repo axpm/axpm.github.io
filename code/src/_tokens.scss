@@ -1,0 +1,17 @@
+@import "mediaQueryManager";
+
+$color-principal: #f5f1e8;
+$color-principal-light: #fffdf7;
+$color-principal-dark: #e8e0d2;
+$color-secondary: #e51f26;
+$color-secondary-contrast: #ff777b;
+$color-secondary-light: #f6e9e3;
+$color-secondary-dark: #191817;
+$color-black: #191817;
+$color-white: #fffdf7;
+$color-text: #fffdf7;
+$color-text-alternative: #191817;
+$color-text-gray: #77716b;
+
+$filter-color-svg: invert(23%) sepia(70%) saturate(901%) hue-rotate(139deg) brightness(97%) contrast(91%);
+$drop-shadow-btn-svg: drop-shadow(.5rem .5rem 1rem rgba(0, 0, 0, .5));

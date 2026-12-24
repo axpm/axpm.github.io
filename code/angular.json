@@ -35,7 +35,9 @@
                 "input": "src/assets",
                 "output": "assets",
                 "ignore": [
-                  "fonts/**/*.ttf"
+                  "fonts/**/*.ttf",
+                  "images/apm-poster-cover.png",
+                  "images/example.webp"
                 ]
               }
             ],

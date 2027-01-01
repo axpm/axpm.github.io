@@ -1,0 +1,90 @@
+@import "src/tokens";
+
+.frontpage {
+  &__profile {
+    padding: clamp(2.4rem, 4vw, 4rem);
+    border: .3rem solid $color-black;
+    border-radius: .4rem;
+    background: $color-principal-light;
+    color: $color-black;
+    box-shadow: .9rem .9rem 0 $color-black;
+    animation: profile-entry .55s ease-out both;
+  }
+
+  &__visual {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    margin: 0 0 2.8rem;
+    overflow: hidden;
+    border: .3rem solid $color-black;
+    border-radius: .2rem;
+    background: $color-yellow;
+
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  }
+
+  &__bubble {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    padding: .5rem 1.2rem;
+    border: .3rem solid $color-black;
+    border-radius: 1.6rem 1.6rem 1.6rem .2rem;
+    background: $color-white;
+    color: $color-black;
+    font-family: $font-display;
+    font-size: 1.9rem;
+    letter-spacing: .02em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    transform: rotate(4deg);
+  }
+
+  @keyframes profile-entry {
+    from { opacity: 0; transform: translateY(1rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  &__profile-label {
+    margin-bottom: .8rem;
+    color: $color-secondary;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+  }
+
+  &__profile h2 { font-size: clamp(2.8rem, 3.2vw, 3.6rem); line-height: 1.05; letter-spacing: .01em; }
+  &__profile-company { margin-top: .5rem; color: $color-black; font-size: 1.5rem; }
+  &__profile-divider { height: .3rem; margin: 2.4rem 0; background: $color-black; }
+  &__profile dl { display: grid; gap: 1.8rem; }
+  &__profile dl > div { display: grid; gap: .4rem; }
+  &__profile dt { color: $color-text-gray; font-size: 1.2rem; }
+  &__profile dd { font-size: 1.45rem; font-weight: 700; line-height: 1.5; }
+
+  &__profile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 3rem;
+    padding-top: 1.6rem;
+    border-top: .3rem solid $color-black;
+    color: $color-black;
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-decoration: none;
+
+    &:hover { color: $color-secondary; }
+    span { color: $color-secondary; transition: transform .18s ease; }
+    &:hover span { transform: translateY(.2rem); }
+  }
+
+  @media (max-width: 900px) {
+    &__profile { max-width: 60rem; }
+  }
+
+  @media (max-width: 900px) {
+    &__profile-label, &__profile dt { font-size: 1.4rem; }
+    &__profile-company, &__profile dd { font-size: 1.6rem; }
+    &__profile-link { min-height: 44px; font-size: 1.5rem; }
+  }
+}

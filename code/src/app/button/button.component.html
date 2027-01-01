@@ -1,0 +1,10 @@
+<a *ngIf="type === 'elevate_w_url' && link" class="button button__link" [class.move-up]="move" [href]="link"
+  [attr.target]="isExternalLink ? '_blank' : null" [attr.rel]="isExternalLink ? 'noopener noreferrer' : null">
+  {{text}} <span aria-hidden="true">↗</span>
+</a>
+
+<a *ngIf="type === 'icon' && link" class="button button__icon" [class.move-up]="move" [href]="link"
+  [attr.target]="isExternalLink ? '_blank' : null" [attr.rel]="isExternalLink ? 'noopener noreferrer' : null"
+  [attr.aria-label]="text" [title]="text" [style.--color]="color">
+  <img [src]="img" [alt]="text">
+</a>

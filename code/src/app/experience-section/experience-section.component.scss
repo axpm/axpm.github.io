@@ -1,0 +1,102 @@
+@import "src/tokens";
+
+.experience-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7rem;
+    width: 100%;
+    padding: 10rem clamp(2rem, 7vw, 10rem);
+    background: $color-principal-light;
+
+    &__intro {
+        width: min(120rem, 100%);
+
+        > p { display: inline-block; margin-bottom: 1.4rem; padding: .3rem 1rem; border: .3rem solid $color-black; background: $color-yellow; color: $color-black; font-size: 1.2rem; font-weight: 700; letter-spacing: .16em; transform: rotate(-1.5deg); }
+        h2 { max-width: 85rem; margin-bottom: 1.6rem; text-transform: uppercase; }
+        > span { display: block; max-width: 58rem; color: $color-text-gray; font-size: 1.6rem; line-height: 1.7; }
+    }
+
+    &__jobs, &__studies{
+        width: min(120rem, 100%);
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        
+        &-content{
+          display: flex;
+          flex-flow: row wrap;
+          align-items: stretch;
+          gap: 2rem;
+
+            &__box{
+                position: relative;
+                flex: 1 1 32rem;
+                min-width: 0;
+                padding: 3rem;
+                border: $border-ink;
+                border-radius: .4rem;
+                background: $color-principal-light;
+                box-shadow: $shadow-hard;
+                transition: transform .18s ease, box-shadow .18s ease;
+
+                &:nth-child(4n+1) { background: $color-yellow-soft; }
+                &:nth-child(4n+3) { background: $color-green-soft; }
+                &:nth-child(4n+4) { background: #ffc9c5; }
+
+                &:hover {
+                  transform: translate(-.2rem, -.2rem);
+                  box-shadow: .8rem .8rem 0 $color-black;
+                }
+
+                h3 { padding-right: 4.5rem; }
+                &__index { position: absolute; top: 2rem; right: 2rem; padding: .1rem .7rem; background: $color-black; color: $color-yellow; font-size: 1.3rem; font-weight: 700; }
+                &__text { color: $color-black; }
+                &__date {
+                  display: inline-block;
+                  margin-top: 2rem;
+                  padding: .3rem 1rem;
+                  border: .2rem solid $color-black;
+                  background: $color-white;
+                  color: $color-black;
+                  font-size: 1.3rem;
+                  font-weight: 700;
+                  letter-spacing: .08em;
+                  text-transform: uppercase;
+                  transform: rotate(-1.5deg);
+                }
+
+                &__button {
+                  margin-top: 2rem;
+                }
+            }
+
+        }
+    }
+
+    &__subheading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        padding-bottom: 1.4rem;
+        border-bottom: .3rem solid $color-black;
+        font-size: clamp(3.2rem, 4vw, 4.6rem);
+        letter-spacing: .01em;
+
+        span { color: $color-secondary; font-size: 1.4rem; letter-spacing: .1em; }
+    }
+
+    @media (max-width: 900px) {
+        &__intro > p, &__subheading span { font-size: 1.4rem; }
+        &__jobs-content__box__date, &__studies-content__box__date { font-size: 1.4rem; }
+    }
+
+    @media (max-width: 600px) {
+        gap: 5rem;
+        padding-top: 7rem;
+        padding-bottom: 7rem;
+
+        &__jobs-content__box, &__studies-content__box { padding: 2rem; }
+    }
+}

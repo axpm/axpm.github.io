@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#191817" stroke-opacity=".12" stroke-width="1.5"/></pattern></defs>
+<rect width="1200" height="360" fill="#ffe000"/><rect width="1200" height="360" fill="url(#g)"/>
+<g stroke="#191817" stroke-width="2.5">
+<path d="M600 180Q520 120 430 90M600 180Q520 250 470 270M600 180Q700 110 770 80M600 180Q720 240 790 250M430 90Q360 150 300 190M470 270Q380 250 300 190M790 250Q870 230 930 170M770 80Q870 90 930 170"/>
+<path d="M410 62L425 78M786 80H810M816 252L840 297" />
+</g>
+<g fill="#fffdf7" stroke="#191817" stroke-width="2.5">
+<rect x="300" y="40" width="110" height="44" rx="10"/><rect x="810" y="58" width="120" height="44" rx="10"/><rect x="840" y="275" width="120" height="44" rx="10"/>
+<circle cx="430" cy="90" r="22"/><circle cx="470" cy="270" r="18"/><circle cx="770" cy="80" r="16"/><circle cx="300" cy="190" r="14"/><circle cx="930" cy="170" r="14"/>
+</g>
+<g stroke="#191817" stroke-width="2.5"><path d="M318 56H384M318 68H360M828 74H904M828 86H870M858 291H934M858 303H900"/></g>
+<circle cx="790" cy="250" r="26" fill="#e51f26" stroke="#191817" stroke-width="2.5"/>
+<circle cx="600" cy="180" r="38" fill="#191817"/><circle cx="600" cy="180" r="22" stroke="#fffdf7" stroke-width="2.5"/><circle cx="600" cy="180" r="8" fill="#e51f26"/>
+</svg>

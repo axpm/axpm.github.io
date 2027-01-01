@@ -1,0 +1,135 @@
+@import "src/tokens";
+
+.menu {
+  position: fixed;
+  top: 2rem;
+  left: 2rem;
+  z-index: 110;
+
+  &__toggle {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    width: 5.2rem;
+    height: 5.2rem;
+    place-items: center;
+    border: .3rem solid $color-black;
+    border-radius: 50%;
+    background: $color-yellow;
+    color: $color-black;
+    cursor: pointer;
+    transition: background .16s ease;
+
+    &:active { transform: scale(.97); }
+
+    @media (hover: hover) {
+      &:hover { background: $color-secondary; }
+    }
+  }
+
+  &-icon {
+    position: relative;
+    &,
+    &::before,
+    &::after {
+      display: inline-block;
+      width: 2rem;
+      height: .2rem;
+      background-color: $color-black;
+      transition: transform .2s ease, top .2s ease, background-color .2s ease;
+    }
+
+    &::before,
+    &::after {
+      position: absolute;
+      left: 0;
+      content: "";
+    }
+
+    &::before { top: -.7rem; }
+    &::after { top: .7rem; }
+    &--open { background: transparent; }
+    &--open::before { top: 0; transform: rotate(45deg); }
+    &--open::after { top: 0; transform: rotate(-45deg); }
+  }
+
+  &__panel {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 1;
+    display: flex;
+    width: min(38rem, 100vw);
+    flex-direction: column;
+    padding: 10rem 3.5rem 3rem;
+    border-right: .3rem solid $color-black;
+    background: $color-principal-light;
+    color: $color-text-alternative;
+    box-shadow: 1.2rem 0 4rem rgba(25, 24, 23, .12);
+    transform: translateX(-105%);
+    visibility: hidden;
+    transition: transform .3s cubic-bezier(.2, .8, .2, 1), visibility .3s;
+
+    &--open { transform: translateX(0); visibility: visible; }
+  }
+
+  &__backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    border: 0;
+    background: rgba(25, 24, 23, .35);
+    cursor: pointer;
+    animation: menu-fade-in .2s ease both;
+  }
+
+  &__brand {
+    width: fit-content;
+    margin-bottom: 2rem;
+    color: $color-text-alternative;
+    font-family: $font-display;
+    font-size: 4rem;
+    text-decoration: none;
+    letter-spacing: .02em;
+
+    span { color: $color-secondary; }
+  }
+
+  &__name { font-size: 1.7rem; font-weight: 800; }
+  &__caption { margin-top: .35rem; color: $color-text-gray; font-size: 1.25rem; }
+  &__list {
+    display: grid;
+    gap: .2rem;
+    margin-top: 3.5rem;
+    list-style: none;
+
+    a {
+      display: block;
+      padding: 1.25rem .2rem;
+      border-bottom: .1rem solid $color-principal-dark;
+      color: $color-text-alternative;
+      font-size: 1.7rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: color .16s ease;
+
+      &:hover { color: $color-secondary; }
+    }
+  }
+
+  &__footer {
+    margin-top: auto;
+    padding-top: 2rem;
+    color: $color-text-gray;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+  }
+
+  @media (max-width: 900px) {
+    &__toggle { min-width: 44px; min-height: 44px; }
+    &__panel { overflow-y: auto; }
+    &__caption, &__footer { font-size: 1.4rem; }
+  }
+}
+
+@keyframes menu-fade-in { from { opacity: 0; } to { opacity: 1; } }

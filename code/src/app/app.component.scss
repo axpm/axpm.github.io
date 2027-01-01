@@ -1,0 +1,49 @@
+.main_page {
+  width: 100%;
+  overflow: hidden;
+}
+
+.skills-strip {
+  overflow: hidden;
+  padding: 1.2rem 0 1.8rem;
+  border-block: .3rem solid #191817;
+  background: #e51f26;
+  color: #191817;
+
+  &__label {
+    display: block;
+    padding: 0 clamp(2rem, 7vw, 10rem);
+    color: #fffdf7;
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: .16em;
+  }
+
+  &__viewport { overflow: hidden; }
+  &__track { display: flex; width: max-content; animation: skills-marquee 28s linear infinite; }
+  &__track > span {
+    flex: none;
+    padding-right: .25em;
+    font-family: "Anton", "Archivo Black", "Arial Narrow", Impact, sans-serif;
+    font-size: clamp(4.6rem, 8vw, 9.6rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: .01em;
+    white-space: nowrap;
+  }
+  i { padding: 0 .2em; color: #ffe000; font-size: .6em; font-style: normal; }
+
+  &:hover &__track { animation-play-state: paused; }
+}
+
+@keyframes skills-marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 900px) {
+  .skills-strip__label { font-size: 1.4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-strip__track { animation: none; }
+}

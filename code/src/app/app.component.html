@@ -1,0 +1,23 @@
+<div class="main_page">
+  <app-menu [language]="language"></app-menu>
+  <app-language-selector [current_language]="language" (change_language)="selectLanguage($event)"></app-language-selector>
+  <main>
+    <app-frontpage [language]="language"></app-frontpage>
+    <div class="skills-strip" [attr.aria-label]="language === 'en-US' ? 'Areas of expertise: applied AI, data engineering, cloud platforms and Python' : 'Áreas de especialidad: IA aplicada, ingeniería de datos, plataformas cloud y Python'">
+      <span class="skills-strip__label">{{language === 'en-US' ? 'AREAS OF WORK' : 'ÁREAS DE TRABAJO'}}</span>
+      <div class="skills-strip__viewport" aria-hidden="true">
+        <div class="skills-strip__track">
+          <span>{{language === 'en-US' ? 'APPLIED AI' : 'IA APLICADA'}} <i>✳</i> {{language === 'en-US' ? 'DATA ENGINEERING' : 'INGENIERÍA DE DATOS'}} <i>✳</i> {{language === 'en-US' ? 'CLOUD PLATFORMS' : 'PLATAFORMAS CLOUD'}} <i>✳</i> PYTHON <i>✳</i> </span>
+          <span>{{language === 'en-US' ? 'APPLIED AI' : 'IA APLICADA'}} <i>✳</i> {{language === 'en-US' ? 'DATA ENGINEERING' : 'INGENIERÍA DE DATOS'}} <i>✳</i> {{language === 'en-US' ? 'CLOUD PLATFORMS' : 'PLATAFORMAS CLOUD'}} <i>✳</i> PYTHON <i>✳</i> </span>
+        </div>
+      </div>
+    </div>
+    <app-experience-section [language]="language"></app-experience-section>
+    <app-info-section [language]="language"></app-info-section>
+    <app-proyect-section [language]="language" (openProject)="selectedProjectId = $event"></app-proyect-section>
+  </main>
+  <app-proyect-detail [language]="language" [projectId]="selectedProjectId" (close)="selectedProjectId = null"></app-proyect-detail>
+  <app-footer [language]="language"></app-footer>
+</div>
+
+<router-outlet></router-outlet>

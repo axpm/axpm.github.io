@@ -1,0 +1,96 @@
+@import "src/tokens";
+
+.section {
+  position: relative;
+  display: flex;
+  min-height: 46rem;
+  flex-direction: column;
+  padding: 22rem 2.8rem 2.8rem;
+  overflow: hidden;
+  border: $border-ink;
+  border-radius: .2rem;
+  background: $color-principal-light;
+  color: $color-text-alternative;
+  box-shadow: $shadow-hard;
+  transition: transform .2s ease, box-shadow .2s ease;
+  opacity: 0;
+  transform: translateY(1.2rem);
+
+  &--visible { animation: project-card-entry .55s cubic-bezier(.2, .8, .2, 1) both; }
+
+  &:hover {
+    transform: translate(-.3rem, -.3rem);
+    box-shadow: .9rem .9rem 0 $color-black;
+  }
+
+  @keyframes project-card-entry {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .section { opacity: 1; transform: none; }
+  }
+
+  &__index { width: fit-content; margin: 0 0 1rem; padding: .1rem .8rem; background: $color-yellow; border: .2rem solid $color-black; color: $color-black; font-size: 1.05rem; font-weight: 700; letter-spacing: .12em; transform: rotate(-1.5deg); }
+  &__title { margin-bottom: 1rem; font-size: clamp(3rem, 3.4vw, 4rem); line-height: 1.02; letter-spacing: .01em; }
+
+  &__description {
+    display: -webkit-box;
+    margin-bottom: 2rem;
+    overflow: hidden;
+    color: $color-text-gray;
+    font-size: 1.45rem;
+    line-height: 1.65;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+  }
+
+  &__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    border-bottom: .3rem solid $color-black;
+    background: $color-secondary-dark;
+    transition: transform .35s ease;
+  }
+
+  &:hover &__image { transform: scale(1.015); }
+
+  &__open {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    padding: 1.2rem 0 0;
+    border: 0;
+    border-top: .3rem solid $color-black;
+    background: transparent;
+    color: $color-text-alternative;
+    font: inherit;
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-align: left;
+    cursor: pointer;
+    transition: color .16s ease;
+
+    span { color: $color-secondary; transition: transform .16s ease; }
+    &:hover { color: $color-secondary; }
+    &:hover span { transform: translate(.2rem, -.2rem); }
+  }
+
+  @media (max-width: 900px) {
+    &__index { font-size: 1.4rem; }
+    &__description { font-size: 1.6rem; }
+    &__open { min-height: 44px; font-size: 1.5rem; }
+  }
+
+  @media (max-width: 760px) {
+    min-height: 44rem;
+    padding: 21rem 2.2rem 2.2rem;
+    &__image { height: 17rem; }
+  }
+}

@@ -1,0 +1,33 @@
+@import "src/tokens";
+
+.proyect-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.4rem;
+    padding: 10rem clamp(2rem, 7vw, 10rem);
+    background: $color-secondary;
+    color: $color-white;
+    border-top: .3rem solid $color-black;
+
+    &__intro {
+      grid-column: 1 / -1;
+      max-width: 92rem;
+      margin-bottom: 2.5rem;
+      text-transform: uppercase;
+
+      p { display: inline-block; margin-bottom: 1.6rem; padding: .3rem 1rem; border: .3rem solid $color-black; background: $color-yellow; color: $color-black; font-size: 1.2rem; font-weight: 700; letter-spacing: .16em; transform: rotate(-1.5deg); }
+      h2 { margin-bottom: 1.5rem; }
+      span { display: block; max-width: 56rem; color: $color-white; font-size: 1.6rem; line-height: 1.7; }
+    }
+
+    @media (max-width: 900px) {
+      &__intro p { font-size: 1.4rem; }
+    }
+
+    @media (max-width: 760px) {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+}

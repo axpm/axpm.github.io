@@ -1,0 +1,40 @@
+@import "src/tokens";
+
+.language-selector {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  z-index: 111;
+
+  &__group {
+    display: flex;
+    gap: .2rem;
+    padding: .35rem;
+    border: .3rem solid $color-black;
+    border-radius: 99rem;
+    background: $color-yellow;
+    box-shadow: .3rem .3rem 0 $color-black;
+  }
+
+  &__button {
+    min-width: 3.8rem;
+    min-height: 3.4rem;
+    padding: .4rem .8rem;
+    border: 0;
+    border-radius: 99rem;
+    background: transparent;
+    color: $color-black;
+    font-size: 1.15rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: color .16s ease, background .16s ease;
+
+    &:hover { color: $color-text-alternative; }
+    &--active { background: $color-secondary-dark; color: $color-white; }
+    &--active:hover { color: $color-white; }
+  }
+
+  @media (max-width: 900px) {
+    &__button { min-width: 44px; min-height: 44px; font-size: 1.4rem; }
+  }
+}

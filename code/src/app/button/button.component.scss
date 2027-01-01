@@ -1,0 +1,53 @@
+@import "src/tokens";
+
+.button {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+
+  &.move-up { animation: button-entry .4s ease-out both; }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: .8rem;
+    padding: .9rem 1.2rem;
+    border: .3rem solid $color-black;
+    border-radius: .6rem;
+    background: $color-yellow;
+    box-shadow: .3rem .3rem 0 $color-black;
+    color: $color-text-alternative;
+    font-size: 1.3rem;
+    font-weight: 700;
+    transition: border-color .16s ease, color .16s ease;
+
+    span { color: $color-secondary; transition: transform .16s ease; }
+    &:hover { border-color: $color-secondary; color: $color-secondary; }
+    &:hover span { transform: translate(.15rem, -.15rem); }
+  }
+
+  &__icon {
+    display: grid;
+    width: 4.4rem;
+    height: 4.4rem;
+    place-items: center;
+    border: .1rem solid rgba(255, 253, 247, .25);
+    border-radius: 50%;
+    background: transparent;
+    transition: background .16s ease, border-color .16s ease;
+
+    img { width: 1.8rem; height: 1.8rem; filter: brightness(0) invert(1); }
+    &:hover { border-color: var(--color); background: var(--color); }
+    &:hover img { filter: brightness(0) invert(1); }
+  }
+
+  @media (max-width: 900px) {
+    &__link { min-height: 44px; font-size: 1.5rem; }
+    &__icon { min-width: 44px; min-height: 44px; }
+  }
+}
+
+@keyframes button-entry {
+  from { opacity: 0; transform: translateY(.8rem); }
+  to { opacity: 1; transform: translateY(0); }
+}

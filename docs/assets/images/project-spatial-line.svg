@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<g id="k"><path d="M0-100L87-50V50L0 100L-87 50V-50Z"/><path d="M-87-50L0 0L87-50M0 0V100"/></g>
+</defs>
+<rect width="1200" height="360" fill="#f5f1e8"/>
+<g transform="translate(600 280) scale(1 .5) rotate(45)" stroke="#191817" stroke-opacity=".22" stroke-width="2"><path d="M-360-360V360M-300-360V360M-240-360V360M-180-360V360M-120-360V360M-60-360V360M0-360V360M60-360V360M120-360V360M180-360V360M240-360V360M300-360V360M360-360V360M-360-360H360M-360-300H360M-360-240H360M-360-180H360M-360-120H360M-360-60H360M-360 0H360M-360 60H360M-360 120H360M-360 180H360M-360 240H360M-360 300H360M-360 360H360"/></g>
+<g stroke="#191817" stroke-width="2.5" fill="#fffdf7">
+<use href="#k" transform="translate(500 240) scale(.6)"/>
+<use href="#k" transform="translate(600 240) scale(.6)"/>
+<use href="#k" transform="translate(700 240) scale(.6)"/>
+<use href="#k" transform="translate(550 166) scale(.6)"/>
+</g>
+<path d="M548 106L583 126L548 146L513 126Z" fill="#e51f26" transform="translate(2 20)"/>
+<g stroke="#191817" stroke-width="2.5" stroke-dasharray="2 9"><path d="M880 150V220M320 150V200"/></g>
+<g stroke="#191817" stroke-width="2.5" fill="none"><use href="#k" transform="translate(880 90) scale(.42)"/><use href="#k" transform="translate(320 100) scale(.32)"/></g>
+</svg>

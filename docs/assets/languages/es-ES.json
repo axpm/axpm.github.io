@@ -1,0 +1,233 @@
+{
+  "menu": {
+    "frontpage": "Inicio",
+    "experience": "Experiencia",
+    "studies": "Formación y Certificaciones",
+    "languages_tools": "Idiomas y Herramientas",
+    "proyects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "frontpage": {
+    "profile_alt": "Alejandro Prieto Macías",
+    "name": "Alejandro Prieto Macías",
+    "role": "AI & Data Engineer · Mática Partners",
+    "current_position": "Ingeniero de IA y Datos",
+    "current_company": "Mática Partners",
+    "location": "Madrid, España",
+    "focus": "IA aplicada · Ingeniería de datos",
+    "about_me": "Graduado en Ingeniería Informática por la Universidad Carlos III de Madrid y residente en Madrid. Trabajo en Mática Partners como AI & Data Engineer, desarrollando soluciones con LLMs, arquitecturas RAG y agentes autónomos. Anteriormente trabajé como Data Engineer creando pipelines de datos y participando en migraciones cloud en AWS, Google Cloud y Databricks.",
+    "linkedin": "https://www.linkedin.com/in/Alejandro-Prieto-Macias/",
+    "linkedin_alt": "LinkedIn",
+    "linkedin_img": "assets/icons/linkedin.svg",
+    "linkedin_color": "rgb(14, 118, 168)",
+    "github": "https://github.com/axpm",
+    "github_alt": "GitHub",
+    "github_img": "assets/icons/github.svg",
+    "github_color": "rgb(23, 21, 21)",
+    "email": "mailto:prietomaciasalejandro@gmail.com",
+    "email_alt": "Email",
+    "email_img": "assets/icons/email.svg",
+    "email_color": "rgb(199, 22, 16)"
+  },
+  "experience_section": {
+    "title_experience": "Experiencia",
+    "experiences": [
+      {
+        "title": "Mática Partners SL — AI & Data Engineer",
+        "content": "Madrid, España (Híbrido). Liderazgo de una iniciativa de IA en el sector Sports Retail aplicando LLMs y agentes autónomos para extraer insights accionables en tiempo real a partir de datos comerciales. Arquitectura e implementación de un pipeline RAG en un framework multi-agente, desarrollo de un agente especializado para consultar Databricks de forma autónoma y orquestación con ADK, LangGraph y A2A con observabilidad mediante Arize Phoenix y Langfuse. Herramientas: ADK, LangGraph, A2A, Arize Phoenix, Langfuse, Databricks Genie, Python, Databricks y Docker.",
+        "more_info": "Mática Partners",
+        "more_info_link": "https://www.matica.ai",
+        "color": "rgb(100, 100, 0)",
+        "date": "2025 - Actualidad"
+      },
+      {
+        "title": "Mática Partners SL — Data Engineer",
+        "content": "Madrid, España (Híbrido). Diseño e implementación de flujos de procesamiento y pipelines de ingesta end-to-end desde múltiples fuentes, construcción de features y KPIs y gestión de almacenamiento en la nube. Proyecto de migración de un stack basado en Redshift, Airflow y BigQuery a Databricks, PySpark y Data Lake en S3. Sectores: Comunicación, Educación y Sports Retail. Herramientas: AWS, Google Cloud, Python, PySpark, Docker, Databricks, Airflow, Tableau, Superset y Clickhouse.",
+        "more_info": "Mática Partners",
+        "more_info_link": "https://www.matica.ai",
+        "color": "rgb(100, 100, 50)",
+        "date": "Septiembre 2021 - 2025"
+      },
+      {
+        "title": "Everis SLU (NTT Data) — Prácticas como Desarrollador Salesforce",
+        "content": "Madrid, España (Mayormente remoto). Formación en el entorno de Salesforce, análisis de requisitos y desarrollo de objetos e interfaz de usuario en Salesforce.",
+        "more_info": "Más información",
+        "more_info_link": "",
+        "color": "rgb(100, 100, 100)",
+        "date": "Marzo 2021 - Junio 2021"
+      }
+    ],
+    "title_studies": "Formación y Certificaciones",
+    "studies": [
+      {
+        "title": "Universidad Carlos III de Madrid — Grado en Ingeniería Informática",
+        "content": "Leganés, Madrid. Nota media: 8,37. Beca de Excelencia (2020-2021) de la Comunidad de Madrid. Trabajo de Fin de Grado: diseño de una herramienta para la interacción física con objetos virtuales utilizando software Open Source, JavaScript y Arduino.",
+        "more_info": "Repositorio del TFG",
+        "more_info_link": "https://github.com/axpm/threejs-VR-Tangible",
+        "color": "rgb(100, 200, 0)",
+        "date": "Septiembre 2017 - Julio 2021"
+      },
+      {
+        "title": "AWS Certified Solutions Architect",
+        "content": "AWS Training — Formación online.",
+        "more_info": "",
+        "more_info_link": "",
+        "color": "rgb(0, 120, 200)",
+        "date": "Noviembre 2025"
+      },
+      {
+        "title": "Google Cloud Associate Cloud Engineer",
+        "content": "Google Cloud — Formación online.",
+        "more_info": "",
+        "more_info_link": "",
+        "color": "rgb(66, 133, 244)",
+        "date": "Septiembre 2023"
+      },
+      {
+        "title": "AWS Certified Developer",
+        "content": "AWS Training — Formación online.",
+        "more_info": "",
+        "more_info_link": "",
+        "color": "rgb(255, 153, 0)",
+        "date": "Noviembre 2022"
+      },
+      {
+        "title": "AWS Certified Cloud Practitioner",
+        "content": "AWS Training — Formación online.",
+        "more_info": "",
+        "more_info_link": "",
+        "color": "rgb(255, 153, 0)",
+        "date": "Noviembre 2021"
+      },
+      {
+        "title": "Formación complementaria — Udemy",
+        "content": "PySpark Course (8h, junio 2021), Advanced CSS and Sass (20h, julio 2020) y JavaScript (40h, junio 2020).",
+        "more_info": "",
+        "more_info_link": "",
+        "color": "rgb(120, 80, 200)",
+        "date": "Junio 2020 - Junio 2021"
+      }
+    ]
+  },
+  "info_section": {
+    "title_languages": "Idiomas",
+    "languages": [
+      {
+        "name": "Español (Nativo)",
+        "stars": 5
+      },
+      {
+        "name": "Inglés (C1)",
+        "stars": 4
+      },
+      {
+        "name": "Italiano (B2)",
+        "stars": 3
+      }
+    ],
+    "title_tools": "Herramientas y Tecnologías",
+    "tools": [
+      {
+        "name": "IA",
+        "items": "RAG, LLMs, Prompt Engineering, Claude, Gemini, LangChain, Embeddings, Vector Databases"
+      },
+      {
+        "name": "Agentes",
+        "items": "ADK, A2A, LangGraph, Arize Phoenix, Databricks Genie, Langfuse"
+      },
+      {
+        "name": "AWS",
+        "items": "S3, Redshift, Lambda, Glue Jobs, Glue Workflows, Secrets Manager, EC2, SQS, SNS, CloudWatch, IAM, VPC, Step Functions, ECR, CodeArtifact"
+      },
+      {
+        "name": "Google Cloud",
+        "items": "BigQuery, Storage, Secrets Manager, Artifact Registry, GKE, Composer"
+      },
+      {
+        "name": "Visualización de Datos",
+        "items": "Superset, Tableau, Splunk"
+      },
+      {
+        "name": "Otras herramientas",
+        "items": "Docker, Databricks, Airflow, MongoDB, ElasticSearch, mySQL, API REST"
+      },
+      {
+        "name": "Programación",
+        "items": "Python, PySpark, JavaScript, Java, C++, LaTeX"
+      }
+    ]
+  },
+  "proyect_section": {
+    "proyects": [
+      {
+        "id": "project-1",
+        "identifier": "project-1",
+        "title": "Sports Retail — Proyecto de IA Multi-Agente",
+        "content": "Iniciativa de IA en Mática Partners (2025 - Actualidad) para el sector sports retail aplicando LLMs y agentes autónomos con el objetivo de extraer insights accionables en tiempo real desde datos comerciales. Incluye un pipeline RAG dentro de un framework multi-agente, un agente especializado para consultar Databricks de forma autónoma y orquestación con ADK, LangGraph y A2A con observabilidad en Arize Phoenix y Langfuse.",
+        "img_path": "assets/images/project-agents-brand.svg",
+        "img_alt": "Ilustración original de una red de agentes de inteligencia artificial",
+        "btn": "Ver detalles",
+        "link": ""
+      },
+      {
+        "id": "project-2",
+        "identifier": "project-2",
+        "title": "Migración de Plataforma Cloud de Datos",
+        "content": "Proyecto de ingeniería de datos en Mática Partners (2021 - 2025) centrado en la migración desde una arquitectura basada en Redshift, Airflow y BigQuery hacia Databricks, PySpark y un Data Lake sobre S3, junto con el diseño de pipelines de ingesta end-to-end, features y KPIs.",
+        "img_path": "assets/images/project-dataplatform-brand.svg",
+        "img_alt": "Ilustración original de una arquitectura de datos por capas",
+        "btn": "Ver detalles",
+        "link": ""
+      },
+      {
+        "id": "project-3",
+        "identifier": "project-3",
+        "title": "TFG: Interacción física con objetos virtuales",
+        "content": "Trabajo de Fin de Grado en la Universidad Carlos III de Madrid (2021). Diseño de una herramienta para la interacción física con objetos virtuales empleando software Open Source, JavaScript y Arduino. Código disponible en github.com/axpm/threejs-VR-Tangible.",
+        "img_path": "assets/images/project-spatial-brand.svg",
+        "img_alt": "Ilustración original de un objeto tridimensional en un espacio virtual",
+        "btn": "Ver detalles",
+        "link": "https://github.com/axpm/threejs-VR-Tangible"
+      },
+      {
+        "id": "project-4",
+        "identifier": "project-4",
+        "title": "Detección de COVID-19 mediante IA (CSIC)",
+        "content": "Proyecto extracurricular realizado en colaboración con el CSIC en Madrid (marzo de 2020) enfocado en la detección de COVID-19 mediante técnicas de inteligencia artificial.",
+        "img_path": "assets/images/project-research-brand.svg",
+        "img_alt": "Ilustración original de una señal de investigación científica",
+        "btn": "Ver detalles",
+        "link": ""
+      }
+    ],
+    "button_close": "Cerrar"
+  },
+  "contact_section": {
+    "title": "Contacto",
+    "name_placeholder": "Tu nombre",
+    "mail_placeholder": "Tu correo",
+    "text_placeholder": "Escribe aquí tu texto",
+    "send_button": "Enviar"
+  },
+  "footer": {
+    "linkedin": "https://www.linkedin.com/in/Alejandro-Prieto-Macias/",
+    "linkedin_alt": "LinkedIn",
+    "linkedin_img": "assets/icons/linkedin.svg",
+    "linkedin_color": "rgb(14, 118, 168)",
+    "github": "https://github.com/axpm",
+    "github_alt": "GitHub",
+    "github_img": "assets/icons/github.svg",
+    "github_color": "rgb(23, 21, 21)",
+    "email": "mailto:prietomaciasalejandro@gmail.com",
+    "email_alt": "Email",
+    "email_img": "assets/icons/email.svg",
+    "email_color": "rgb(199, 22, 16)",
+    "creator": "Creado por:",
+    "creator_Alba": "akua21",
+    "creator_Alba_Link": "https://www.github.com/akua21",
+    "creator_Ale": "Pheithar",
+    "creator_Ale_Link": "https://www.github.com/Pheithar",
+    "creator_Alex": "axpm",
+    "creator_Alex_Link": "https://www.github.com/axpm"
+  }
+}

@@ -51,8 +51,9 @@ body{
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
+    font-family: $font-display;
     font-weight: 400;
+    text-transform: uppercase;
 }
 
 .frontpage__masthead,
@@ -72,8 +73,8 @@ h1, h2, h3, h4, h5, h6 {
     font-family: "IBM Plex Mono", "Courier New", monospace;
 }
 ::selection {
-    background-color: $color-secondary;
-    color: #fffdf7;
+    background-color: $color-black;
+    color: $color-yellow;
 }
 .avoidScroll{
     overflow: hidden;
@@ -163,22 +164,25 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .h1-font{
-    font-size: clamp(3.8rem, 7vw, 7.2rem);
-    line-height: .98;
-    letter-spacing: -.055em;
-    font-weight: 900;
-    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
+    font-size: clamp(4.4rem, 8vw, 9rem);
+    line-height: .95;
+    letter-spacing: .005em;
+    font-weight: 400;
+    font-family: $font-display;
+    text-transform: uppercase;
     text-wrap: balance;
 }
 .h2-font{
-    font-size: clamp(2.2rem, 3vw, 3.2rem);
-    line-height: 1.15;
-    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
-    letter-spacing: -.045em;
+    font-size: clamp(2.6rem, 3.4vw, 3.8rem);
+    line-height: 1.05;
+    font-family: $font-display;
+    letter-spacing: .01em;
+    text-transform: uppercase;
 }
 .h3-font{
-    font-size: clamp(2rem, 2.5vw, 2.6rem);
-    line-height: 1.2;
+    font-size: clamp(2.6rem, 3vw, 3.4rem);
+    line-height: 1.05;
+    letter-spacing: .01em;
 }
 .p-font{
     font-size: clamp(1.6rem, 1.7vw, 1.8rem);

@@ -28,7 +28,8 @@
 
     <aside class="frontpage__profile" [attr.aria-label]="language === 'en-US' ? 'Professional profile' : 'Perfil profesional'">
       <div class="frontpage__visual" aria-hidden="true">
-        <img src="assets/images/apm-poster-cover.webp" width="1344" height="756" alt="">
+        <img src="assets/images/avatar-apm.svg" width="400" height="300" alt="">
+        <span class="frontpage__bubble">{{language === 'en-US' ? 'Hello!' : '¡Hola!'}}</span>
       </div>
       <p class="frontpage__profile-label">{{language === 'en-US' ? 'CURRENT POSITION' : 'PUESTO ACTUAL'}}</p>
       <h2>{{text.current_position}}</h2>

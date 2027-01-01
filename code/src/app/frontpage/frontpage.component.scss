@@ -3,8 +3,8 @@
 .frontpage {
   width: 100%;
   padding: 2.4rem clamp(2rem, 7vw, 10rem) 2rem;
-  background: $color-secondary-dark;
-  color: $color-white;
+  background: $color-yellow;
+  color: $color-black;
 
   &__masthead {
     display: flex;
@@ -12,8 +12,8 @@
     justify-content: space-between;
     min-height: 4rem;
     padding-right: 12rem;
-    border-bottom: .1rem solid $color-secondary;
-    color: rgba(255, 253, 247, .72);
+    border-bottom: .3rem solid $color-black;
+    color: $color-black;
     font-size: 1.1rem;
     font-weight: 800;
     letter-spacing: .12em;
@@ -26,7 +26,7 @@
     gap: clamp(4rem, 9vw, 12rem);
     width: min(120rem, 100%);
     margin: 0 auto;
-    padding: clamp(7rem, 11vw, 14rem) 0;
+    padding: clamp(6rem, 8vw, 10rem) 0;
   }
 
   &__copy { max-width: 72rem; }
@@ -36,22 +36,22 @@
     align-items: center;
     gap: 1rem;
     margin-bottom: 2rem;
-    color: rgba(255, 253, 247, .68);
+    color: $color-black;
     font-size: 1.2rem;
     font-weight: 800;
     letter-spacing: .15em;
 
-    span { color: $color-secondary-contrast; }
+    span { padding: .1rem .7rem; background: $color-black; color: $color-yellow; }
   }
 
   &__username {
     max-width: 80rem;
     margin-bottom: 2rem;
-    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
-    font-size: clamp(5rem, 8.4vw, 11rem);
+    font-family: $font-display;
+    font-size: clamp(6.4rem, 9vw, 12.5rem);
     font-weight: 400;
-    line-height: .91;
-    letter-spacing: -.065em;
+    line-height: 1.1;
+    letter-spacing: .005em;
     text-transform: uppercase;
     text-wrap: balance;
   }
@@ -67,7 +67,7 @@
 
   &__aboutme {
     max-width: 66rem;
-    color: rgba(255, 253, 247, .72);
+    color: $color-black;
     font-size: 1.65rem;
     line-height: 1.8;
   }
@@ -79,29 +79,30 @@
     align-items: center;
     gap: 1.5rem;
     padding: 1.35rem 1.8rem;
-    border: .1rem solid $color-white;
+    border: .3rem solid $color-black;
     border-radius: .3rem;
-    background: $color-white;
-    color: $color-black;
+    background: $color-black;
+    color: $color-yellow;
+    box-shadow: .4rem .4rem 0 $color-secondary;
     font-size: 1.35rem;
     font-weight: 800;
     text-decoration: none;
-    transition: background .18s ease, border-color .18s ease;
+    transition: background .18s ease, box-shadow .18s ease, transform .18s ease;
 
     span { transition: transform .18s ease; }
-    &:hover { border-color: $color-secondary; background: $color-secondary; color: $color-white; }
+    &:hover { background: $color-secondary; color: $color-white; box-shadow: .4rem .4rem 0 $color-black; transform: translate(-.1rem, -.1rem); }
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
   &__secondary-link {
     padding: 1rem 0;
-    border-bottom: .1rem solid $color-secondary;
-    color: $color-white;
+    border-bottom: .3rem solid $color-black;
+    color: $color-black;
     font-size: 1.35rem;
     font-weight: 700;
     text-decoration: none;
 
-    &:hover { border-color: $color-white; color: $color-white; }
+    &:hover { border-color: $color-secondary; color: $color-secondary; }
   }
 
   &__socials {
@@ -110,11 +111,11 @@
     gap: 2rem;
     margin-top: 3.5rem;
     padding-top: 1.8rem;
-    border-top: .1rem solid rgba(255, 253, 247, .24);
+    border-top: .3rem solid $color-black;
 
-    a { color: rgba(255, 253, 247, .72); font-size: 1.25rem; font-weight: 700; text-decoration: none; }
-    span { padding-left: .3rem; color: $color-secondary-contrast; }
-    a:hover { color: $color-white; }
+    a { color: $color-black; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+    span { padding-left: .3rem; color: $color-secondary; }
+    a:hover { color: $color-secondary; }
   }
 
   &__scroll {
@@ -123,15 +124,15 @@
     justify-content: center;
     gap: 1rem;
     padding: 1.3rem;
-    border-top: .1rem solid rgba(255, 253, 247, .24);
-    color: rgba(255, 253, 247, .68);
+    border-top: .3rem solid $color-black;
+    color: $color-black;
     font-size: 1.1rem;
     font-weight: 800;
     letter-spacing: .12em;
     text-decoration: none;
     text-transform: uppercase;
 
-    span { color: $color-secondary-contrast; }
+    span { color: $color-secondary; }
   }
 
   @media (max-width: 900px) {
@@ -153,7 +154,7 @@
     &__masthead { padding: 6rem 0 0; font-size: 1.4rem; }
     &__masthead span:last-child { display: none; }
     &__layout { gap: 4rem; padding: 6rem 0 4rem; }
-    &__username { font-size: clamp(3.6rem, 12vw, 6rem); }
+    &__username { font-size: clamp(5.2rem, 19vw, 8rem); }
   }
 
 }

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none" stroke="#191817" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<g id="lf" fill="#19b04b"><path d="M-22 14C-24-12-6-24 22-22C24 2 8 18-22 14Z"/><path d="M-16 10L12-12"/></g>
+<g id="st"><path d="M0-17C2-6 6-2 17 0C6 2 2 6 0 17C-2 6-6 2-17 0C-6-2-2-6 0-17Z" fill="#fffdf7" stroke-width="4"/></g>
+</defs>
+<rect width="1200" height="360" fill="#ff6b63" stroke="none"/>
+<path d="M336 128C340 70 400 52 440 60C478 68 500 105 506 135" stroke-width="30"/><path d="M336 128C340 70 400 52 440 60C478 68 500 105 506 135" stroke="#2b2a28" stroke-width="20"/>
+<path d="M290 170C300 150 330 140 352 136L352 252C320 246 292 230 288 205Z" fill="#2b2a28"/>
+<path d="M350 150C360 130 420 125 500 128C570 120 612 140 613 205C612 260 560 290 520 292C470 298 390 290 352 268Z" fill="#2b2a28"/>
+<path d="M405 180C405 162 425 158 440 156L550 150C588 148 598 180 598 205C596 255 560 268 540 268C520 268 508 256 498 248C488 240 478 244 470 248C448 260 430 256 420 248C408 238 405 210 405 180Z" fill="#fffdf7"/>
+<ellipse cx="450" cy="224" rx="21" ry="26" fill="#19b04b"/><ellipse cx="548" cy="212" rx="21" ry="26" fill="#19b04b"/>
+<ellipse cx="450" cy="226" rx="10" ry="14" fill="#191817"/><ellipse cx="548" cy="214" rx="10" ry="14" fill="#191817"/>
+<circle cx="454" cy="220" r="3" fill="#fffdf7" stroke="none"/><circle cx="552" cy="208" r="3" fill="#fffdf7" stroke="none"/>
+<path d="M425 190Q445 178 465 184M528 172Q548 164 568 172"/>
+<path d="M669 119L777 58L885 119L777 175Z" fill="#fffdf7"/>
+<path d="M669 119L777 175V303L669 242Z" fill="#e3202a"/>
+<path d="M777 175L885 119V242L777 303Z" fill="#1f6fd6"/>
+<use href="#lf" transform="translate(290 96) scale(1.2) rotate(30)"/><use href="#lf" transform="translate(929 165) scale(1.1) rotate(-50)"/>
+<use href="#st" transform="translate(641 86)"/>
+<circle cx="637" cy="274" r="8" fill="#fffdf7"/><circle cx="686" cy="297" r="3" fill="#191817"/>
+<path d="M259 140V156M251 148H267M580 96L573 114M596 118L610 112M881 70Q905 80 912 100M907 233L925 231M902 252L922 262M889 279L896 291M310 290Q320 310 334 318M335 280Q340 305 360 316"/>
+</svg>

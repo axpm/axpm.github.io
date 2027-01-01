@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none" stroke="#191817" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<rect width="1200" height="360" fill="#ff6b63" stroke="none"/>
+<path d="M330 128C330 30 530 30 530 128" stroke-width="32"/><path d="M330 128C330 44 530 44 530 128" stroke="#3a3835" stroke-width="18"/>
+<rect x="255" y="140" width="50" height="80" rx="16" fill="#191817"/>
+<rect x="290" y="100" width="300" height="170" rx="62" fill="#ffe000"/>
+<path d="M322 128Q340 112 372 108" stroke="#fffdf7" stroke-width="6"/>
+<rect x="318" y="134" width="244" height="100" rx="42" fill="#fffdf7"/>
+<circle cx="390" cy="184" r="30" fill="#19b04b"/><circle cx="490" cy="184" r="30" fill="#19b04b"/>
+<circle cx="398" cy="190" r="14" fill="#191817" stroke="none"/><circle cx="498" cy="190" r="14" fill="#191817" stroke="none"/>
+<circle cx="403" cy="184" r="4" fill="#fffdf7" stroke="none"/><circle cx="503" cy="184" r="4" fill="#fffdf7" stroke="none"/>
+<path d="M360 146Q388 128 416 140M462 140Q490 128 518 146" stroke-width="5"/>
+<path d="M850 70L936 120V220L850 270L764 220V120Z" fill="#fffdf7"/>
+<path d="M764 120L850 170V270L764 220Z" fill="#e51f26"/>
+<path d="M850 170L936 120V220L850 270Z" fill="#19b04b"/>
+<path d="M850 70L936 120L850 170L764 120Z" fill="#fffdf7"/>
+<path d="M778 150V196M794 160V206" stroke="#fffdf7" stroke-width="5"/>
+<path d="M862 200V250" stroke="#fffdf7" stroke-width="5"/>
+<path d="M660 90Q690 70 720 90M670 128Q700 110 724 126" stroke-width="5"/>
+<path d="M620 240l14 16M640 232l-4 22M980 80l16 12M1000 100l16-2M990 260l16-8" stroke-width="5"/>
+<g fill="#191817" stroke="none"><circle cx="160" cy="80" r="7"/><circle cx="1080" cy="300" r="7"/><circle cx="200" cy="300" r="6"/></g>
+<circle cx="120" cy="200" r="11" fill="#ffe000"/><circle cx="1070" cy="120" r="11" fill="#fffdf7"/>
+</svg>

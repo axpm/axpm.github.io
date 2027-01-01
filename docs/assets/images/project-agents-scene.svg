@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+<defs><filter id="sh" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="9" dy="9" stdDeviation="0" flood-color="#191817"/></filter></defs>
+<rect width="1200" height="360" fill="#ffe000"/>
+<g fill="#191817"><rect x="40" y="169" width="360" height="22" rx="11"/><rect x="800" y="169" width="360" height="22" rx="11"/><rect x="120" y="129" width="260" height="22" rx="11"/><rect x="820" y="129" width="260" height="22" rx="11"/></g>
+<g fill="#e51f26"><rect x="200" y="89" width="180" height="22" rx="11"/><rect x="820" y="89" width="180" height="22" rx="11"/><rect x="240" y="249" width="140" height="22" rx="11"/><rect x="820" y="249" width="140" height="22" rx="11"/></g>
+<g fill="#fffdf7"><rect x="160" y="209" width="220" height="22" rx="11"/><rect x="820" y="209" width="220" height="22" rx="11"/></g>
+<circle cx="600" cy="180" r="170" fill="#191817" transform="translate(9 9)"/>
+<circle cx="600" cy="180" r="170" fill="#e51f26"/>
+<circle cx="600" cy="180" r="118" fill="#fffdf7"/>
+<path d="M600 180L770 180M600 180L685 327M600 180L515 327M600 180L430 180M600 180L515 33M600 180L685 33" stroke="#191817" stroke-width="10" stroke-linecap="round"/>
+<g filter="url(#sh)"><circle cx="770" cy="180" r="32" fill="#ffe000"/><circle cx="685" cy="327" r="32" fill="#fffdf7"/><circle cx="515" cy="327" r="32" fill="#ffe000"/><circle cx="430" cy="180" r="32" fill="#fffdf7"/><circle cx="515" cy="33" r="32" fill="#ffe000"/><circle cx="685" cy="33" r="32" fill="#fffdf7"/></g>
+<g fill="#191817"><circle cx="770" cy="180" r="11"/><circle cx="685" cy="327" r="11"/><circle cx="515" cy="327" r="11"/><circle cx="430" cy="180" r="11"/><circle cx="515" cy="33" r="11"/><circle cx="685" cy="33" r="11"/></g>
+<circle cx="600" cy="180" r="62" fill="#191817"/><circle cx="600" cy="180" r="26" fill="#ffe000"/>
+</svg>

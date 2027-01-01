@@ -10,7 +10,8 @@
     min-height: 32rem;
     padding: clamp(5rem, 8vw, 9rem) clamp(2rem, 12vw, 17rem);
     overflow: hidden;
-    background: $color-secondary;
+    border-top: .3rem solid $color-black;
+    background: $color-yellow;
     color: $color-black;
 
     &::before {
@@ -20,20 +21,20 @@
       width: min(48%, 66rem);
       background: url("../../assets/images/apm-abstract-forms.svg") center / cover no-repeat;
       content: "";
-      opacity: .38;
+      filter: grayscale(1);
+      opacity: .14;
       pointer-events: none;
     }
 
-    > p { position: relative; z-index: 1; margin-bottom: 1.8rem; color: $color-white; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+    > p { position: relative; z-index: 1; display: inline-block; margin-bottom: 1.8rem; padding: .3rem 1rem; border: .3rem solid $color-black; background: $color-white; color: $color-black; font-size: 1.2rem; font-weight: 700; letter-spacing: .16em; transform: rotate(-1.5deg); }
 
     h2 {
       position: relative;
       z-index: 1;
       max-width: 90rem;
-      font-size: clamp(4rem, 7vw, 8rem);
-      font-weight: 900;
-      line-height: .95;
-      letter-spacing: -.065em;
+      font-size: clamp(6rem, 11vw, 14rem);
+      line-height: .9;
+      letter-spacing: .005em;
     }
 
     h2 span { display: block; }
@@ -47,15 +48,15 @@
     gap: 2rem;
     margin-top: 2.5rem;
     padding: 1.2rem 0;
-    border-bottom: .1rem solid rgba(255, 253, 247, .72);
-    color: $color-white;
+    border-bottom: .3rem solid $color-black;
+    color: $color-black;
     font-size: 1.3rem;
     font-weight: 900;
     text-decoration: none;
     transition: color .16s ease;
 
-    span { color: $color-white; font-size: 1.8rem; transition: transform .16s ease; }
-    &:hover { color: $color-white; }
+    span { color: $color-secondary; font-size: 1.8rem; transition: transform .16s ease; }
+    &:hover { color: $color-secondary; }
     &:hover span { transform: translate(.2rem, -.2rem); }
   }
 
@@ -63,11 +64,11 @@
     position: absolute;
     right: 8%;
     bottom: -14rem;
-    color: rgba(25, 24, 23, .12);
-    font-size: clamp(19rem, 34vw, 45rem);
-    font-weight: 950;
+    color: rgba(25, 24, 23, .1);
+    font-family: $font-display;
+    font-size: clamp(22rem, 38vw, 50rem);
     line-height: .8;
-    letter-spacing: -.12em;
+    letter-spacing: .02em;
     pointer-events: none;
   }
 
@@ -80,8 +81,8 @@
     padding: 2.5rem clamp(2rem, 7vw, 10rem);
   }
 
-  &__monogram { color: $color-white; font-size: 2.8rem; font-weight: 950; letter-spacing: -.08em; text-decoration: none; }
-  &__monogram span { color: $color-secondary; }
+  &__monogram { color: $color-white; font-family: $font-display; font-size: 3.6rem; letter-spacing: .02em; text-decoration: none; }
+  &__monogram span { color: $color-yellow; }
 
   &__rrss { display: flex; gap: .5rem; }
 

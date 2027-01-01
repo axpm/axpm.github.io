@@ -12,9 +12,10 @@
     align-items: center;
     gap: .8rem;
     padding: .9rem 1.2rem;
-    border: .1rem solid $color-principal-dark;
+    border: .3rem solid $color-black;
     border-radius: .6rem;
-    background: $color-principal-light;
+    background: $color-yellow;
+    box-shadow: .3rem .3rem 0 $color-black;
     color: $color-text-alternative;
     font-size: 1.3rem;
     font-weight: 700;

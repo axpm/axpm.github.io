@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none" stroke="#191817" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<g id="sp"><path d="M0 0C-30-34-76-30-96 0C-64 22-26 24 0 0Z" fill="#19b04b"/><path d="M0 0C-10-40 10-80 40-94C50-60 30-20 0 0Z" fill="#19b04b"/><circle r="20" fill="#e51f26"/><circle r="8" fill="#ffe000" stroke="none"/></g>
+<g id="st"><path d="M0-22C2-8 8-2 22 0C8 2 2 8 0 22C-2 8-8 2-22 0C-8-2-2-8 0-22Z" fill="#ffe000" stroke-width="6"/></g>
+</defs>
+<rect width="1200" height="360" fill="#f6e7cf" stroke="none"/>
+<use href="#st" transform="translate(130 80)"/><use href="#st" transform="translate(1080 90) scale(.8)"/><use href="#st" transform="translate(1100 230)"/><use href="#st" transform="translate(110 220) scale(.8)"/>
+<path d="M740 150L704.3 178L721.2 220L676.4 226.4L670 271.2L628 254.3L600 290L572 254.3L530 271.2L523.6 226.4L478.8 220L495.7 178L460 150L495.7 122L478.8 80L523.6 73.6L530 28.8L572 45.7L600 10L628 45.7L670 28.8L676.4 73.6L721.2 80L704.3 122Z" fill="#ffe000"/>
+<path d="M600 72L668 111L600 150L532 111Z" fill="#fffdf7"/>
+<path d="M532 111L600 150V228L532 189Z" fill="#e51f26"/>
+<path d="M668 111V189L600 228V150Z" fill="#1f6fd6"/>
+<path d="M556 100L600 90M548 160L574 176M548 178L574 194M624 176L650 160" stroke-width="6" stroke="#fffdf7"/>
+<use href="#sp" transform="translate(340 292)"/><use href="#sp" transform="translate(860 292) scale(-1 1)"/>
+<path d="M335 292L410 282V334L335 344L360 318Z" fill="#e7dcc0"/><path d="M865 292L790 282V334L865 344L840 318Z" fill="#e7dcc0"/>
+<path d="M400 272Q600 288 800 272V326Q600 342 400 326Z" fill="#fffdf7"/>
+<text x="600" y="318" text-anchor="middle" font-family="Anton, Impact, 'Arial Black', sans-serif" font-size="34" font-weight="900" letter-spacing="3" fill="#191817" stroke="none">VIRTUAL</text>
+</svg>

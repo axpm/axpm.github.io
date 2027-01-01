@@ -18,9 +18,10 @@
         width: min(80rem, 100%);
         max-height: min(82rem, calc(100svh - 4.8rem));
         padding: clamp(2.4rem, 6vw, 6rem);
-        border-radius: 1rem;
+        border: $border-ink;
+        border-radius: .4rem;
         overflow-y: auto;
-        box-shadow: 0 3rem 8rem rgba(0, 0, 0, .3);
+        box-shadow: 1rem 1rem 0 $color-yellow;
         animation: modal-rise-in .3s cubic-bezier(.2, .8, .2, 1) both;
 
         &__close {
@@ -32,9 +33,9 @@
             width: 4.4rem;
             height: 4.4rem;
             place-items: center;
-            border: .1rem solid $color-principal-dark;
+            border: .3rem solid $color-black;
             border-radius: 50%;
-            background: $color-principal-light;
+            background: $color-yellow;
             color: $color-text-alternative;
             font-size: 3rem;
             line-height: 1;
@@ -45,7 +46,7 @@
         }
 
         &__eyebrow { margin: 0 5rem 2rem 0; color: $color-secondary; font-size: 1.3rem; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
-        &__image { display: block; width: 100%; max-height: 38rem; margin-bottom: 3rem; object-fit: cover; background: $color-principal; }
+        &__image { display: block; border: .3rem solid $color-black; width: 100%; max-height: 38rem; margin-bottom: 3rem; object-fit: cover; background: $color-principal; }
         &__title { max-width: 68rem; margin-bottom: 2rem; font-size: clamp(3rem, 5vw, 5rem); text-transform: uppercase; }
         &__text { color: $color-text-gray; }
         &__link {
@@ -54,8 +55,10 @@
             gap: .8rem;
             margin-top: 2.4rem;
             padding: 1rem 1.4rem;
-            border: .1rem solid $color-principal-dark;
+            border: .3rem solid $color-black;
             border-radius: .6rem;
+            background: $color-yellow;
+            box-shadow: .3rem .3rem 0 $color-black;
             color: $color-text-alternative;
             font-size: 1.35rem;
             font-weight: 800;

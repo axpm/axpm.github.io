@@ -13,10 +13,10 @@
     width: 5.2rem;
     height: 5.2rem;
     place-items: center;
-    border: .1rem solid rgba(255, 253, 247, .2);
+    border: .3rem solid $color-black;
     border-radius: 50%;
-    background: $color-secondary-dark;
-    color: $color-white;
+    background: $color-yellow;
+    color: $color-black;
     cursor: pointer;
     transition: background .16s ease;
 
@@ -35,7 +35,7 @@
       display: inline-block;
       width: 2rem;
       height: .2rem;
-      background-color: $color-white;
+      background-color: $color-black;
       transition: transform .2s ease, top .2s ease, background-color .2s ease;
     }
 
@@ -61,7 +61,7 @@
     width: min(38rem, 100vw);
     flex-direction: column;
     padding: 10rem 3.5rem 3rem;
-    border-right: .1rem solid $color-principal-dark;
+    border-right: .3rem solid $color-black;
     background: $color-principal-light;
     color: $color-text-alternative;
     box-shadow: 1.2rem 0 4rem rgba(25, 24, 23, .12);
@@ -86,10 +86,10 @@
     width: fit-content;
     margin-bottom: 2rem;
     color: $color-text-alternative;
-    font-size: 2.8rem;
-    font-weight: 900;
+    font-family: $font-display;
+    font-size: 4rem;
     text-decoration: none;
-    letter-spacing: -.06em;
+    letter-spacing: .02em;
 
     span { color: $color-secondary; }
   }

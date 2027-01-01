@@ -10,10 +10,10 @@
     display: flex;
     gap: .2rem;
     padding: .35rem;
-    border: .1rem solid $color-principal-dark;
+    border: .3rem solid $color-black;
     border-radius: 99rem;
-    background: $color-principal-light;
-    box-shadow: 0 .4rem 1.4rem rgba(25, 24, 23, .08);
+    background: $color-yellow;
+    box-shadow: .3rem .3rem 0 $color-black;
   }
 
   &__button {
@@ -23,7 +23,7 @@
     border: 0;
     border-radius: 99rem;
     background: transparent;
-    color: $color-text-gray;
+    color: $color-black;
     font-size: 1.15rem;
     font-weight: 800;
     cursor: pointer;

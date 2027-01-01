@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="9" dy="9" stdDeviation="0" flood-color="#191817"/></filter>
+<clipPath id="lens"><circle cx="560" cy="180" r="136"/></clipPath>
+<g id="v"><g stroke="#191817" stroke-width="9" stroke-linecap="round"><path d="M0-1V-1M0-70V-46M0 70V46M-70 0H-46M70 0H46M-50-50L-33-33M50 50L33 33M-50 50L-33 33M50-50L33-33"/></g>
+<g fill="#191817"><circle cx="0" cy="-74" r="11"/><circle cy="74" r="11"/><circle cx="-74" r="11"/><circle cx="74" r="11"/><circle cx="-53" cy="-53" r="10"/><circle cx="53" cy="53" r="10"/><circle cx="-53" cy="53" r="10"/><circle cx="53" cy="-53" r="10"/></g>
+<circle r="44" fill="#e51f26"/><circle r="16" fill="#fff3a6"/></g>
+</defs>
+<rect width="1200" height="360" fill="#fff3a6"/>
+<g fill="#e51f26"><circle cx="110" cy="90" r="16"/><circle cx="240" cy="270" r="22"/><circle cx="330" cy="70" r="10"/><circle cx="90" cy="250" r="9"/><circle cx="410" cy="300" r="13"/></g>
+<g fill="#ffe000"><circle cx="170" cy="180" r="12"/><circle cx="300" cy="190" r="9"/><circle cx="1000" cy="90" r="14"/><circle cx="1110" cy="250" r="20"/><circle cx="930" cy="290" r="10"/><circle cx="1070" cy="160" r="8"/></g>
+<g fill="#191817"><circle cx="980" cy="200" r="9"/><circle cx="240" cy="120" r="8"/><circle cx="830" cy="60" r="8"/></g>
+<g filter="url(#sh)"><path d="M660 270L790 345" stroke="#191817" stroke-width="40" stroke-linecap="round"/><circle cx="560" cy="180" r="150" fill="#191817"/></g>
+<path d="M660 270L790 345" stroke="#ffe000" stroke-width="16" stroke-linecap="round"/>
+<circle cx="560" cy="180" r="136" fill="#fffdf7"/>
+<g clip-path="url(#lens)">
+<g fill="#ffe000" opacity=".6"><circle cx="470" cy="110" r="30"/><circle cx="660" cy="250" r="36"/></g>
+<use href="#v" transform="translate(560 180) scale(1.15)"/>
+<use href="#v" transform="translate(455 285) scale(.5)"/>
+<use href="#v" transform="translate(665 95) scale(.42)"/>
+</g>
+<path d="M470 100Q500 64 550 56" stroke="#fffdf7" stroke-width="12" stroke-linecap="round"/>
+</svg>

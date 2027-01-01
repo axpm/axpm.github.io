@@ -12,7 +12,7 @@
     &__intro {
         width: min(120rem, 100%);
 
-        > p { margin-bottom: 1rem; color: $color-secondary; font-size: 1.2rem; font-weight: 900; letter-spacing: .16em; }
+        > p { display: inline-block; margin-bottom: 1.4rem; padding: .3rem 1rem; border: .3rem solid $color-black; background: $color-yellow; color: $color-black; font-size: 1.2rem; font-weight: 700; letter-spacing: .16em; transform: rotate(-1.5deg); }
         h2 { max-width: 85rem; margin-bottom: 1.6rem; text-transform: uppercase; }
         > span { display: block; max-width: 58rem; color: $color-text-gray; font-size: 1.6rem; line-height: 1.7; }
     }
@@ -35,26 +35,36 @@
                 flex: 1 1 32rem;
                 min-width: 0;
                 padding: 3rem;
-                border: .1rem solid $color-principal-dark;
+                border: $border-ink;
                 border-radius: .4rem;
-                background: $color-principal;
-                transition: border-color .18s ease, box-shadow .18s ease;
+                background: $color-principal-light;
+                box-shadow: $shadow-hard;
+                transition: transform .18s ease, box-shadow .18s ease;
+
+                &:nth-child(4n+1) { background: $color-yellow-soft; }
+                &:nth-child(4n+3) { background: $color-green-soft; }
+                &:nth-child(4n+4) { background: #ffc9c5; }
 
                 &:hover {
-                  border-color: $color-secondary;
-                  box-shadow: 0 .8rem 2.4rem rgba(25, 24, 23, .06);
+                  transform: translate(-.2rem, -.2rem);
+                  box-shadow: .8rem .8rem 0 $color-black;
                 }
 
-                h3 { padding-right: 3.5rem; font-weight: 800; }
-                &__index { position: absolute; top: 2.5rem; right: 2.5rem; color: $color-secondary; font-size: 1.4rem; font-weight: 900; }
-                &__text { color: $color-text-gray; }
+                h3 { padding-right: 4.5rem; }
+                &__index { position: absolute; top: 2rem; right: 2rem; padding: .1rem .7rem; background: $color-black; color: $color-yellow; font-size: 1.3rem; font-weight: 700; }
+                &__text { color: $color-black; }
                 &__date {
+                  display: inline-block;
                   margin-top: 2rem;
-                  color: $color-secondary;
+                  padding: .3rem 1rem;
+                  border: .2rem solid $color-black;
+                  background: $color-white;
+                  color: $color-black;
                   font-size: 1.3rem;
-                  font-weight: 800;
+                  font-weight: 700;
                   letter-spacing: .08em;
                   text-transform: uppercase;
+                  transform: rotate(-1.5deg);
                 }
 
                 &__button {
@@ -70,13 +80,11 @@
         align-items: baseline;
         justify-content: space-between;
         padding-bottom: 1.4rem;
-        border-bottom: .1rem solid $color-principal-dark;
-        font-size: clamp(2.4rem, 3vw, 3.2rem);
-        font-weight: 900;
-        letter-spacing: -.05em;
-        text-transform: uppercase;
+        border-bottom: .3rem solid $color-black;
+        font-size: clamp(3.2rem, 4vw, 4.6rem);
+        letter-spacing: .01em;
 
-        span { color: $color-secondary; font-size: 1.2rem; letter-spacing: .1em; }
+        span { color: $color-secondary; font-size: 1.4rem; letter-spacing: .1em; }
     }
 
     @media (max-width: 900px) {

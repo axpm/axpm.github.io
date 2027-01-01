@@ -1,4 +1,12 @@
 @font-face {
+  font-family: "Anton";
+  src: url("assets/fonts/anton/Anton-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Archivo Black";
   src: url("assets/fonts/archivo-black/ArchivoBlack-Regular.ttf") format("truetype");
   font-style: normal;
